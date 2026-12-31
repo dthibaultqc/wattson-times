@@ -360,7 +360,7 @@
     {
       "section": "Véhicules et production",
       "titre": "L'équipe d'approvisionnement est allée au Japon début novembre et passe des commandes urgentes d'équipements; objectifs rapportés",
-      "chapo": "L'équipe d'approvisionnement est allée au Japon début novembre et passe des commandes urgentes d'équipements; objectifs rapportés : production de volume fin 2028 à Grimes County, 1 M de plaquettes/mois en 2032 (~700 000 mémoire, >300)",
+      "chapo": "Production de volume fin 2028 à Grimes County, 1 M de plaquettes/mois en 2032 (~700 000 mémoire, >300).",
       "texte": [
         "L'équipe d'approvisionnement est allée au Japon début novembre et passe des commandes urgentes d'équipements; objectifs rapportés : production de volume fin 2028 à Grimes County, 1 M de plaquettes/mois en 2032 (~700 000 mémoire, >300 000 logique). Pourquoi c'est significatif : premier signe concret d'achats d'outillage, au-delà des déclarations de Musk. Nikkei Asia"
       ],
@@ -514,7 +514,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "Annonce possible dès décembre, ou glissement début 2027",
-      "chapo": "Annonce possible dès décembre, ou glissement début 2027. Négociations sur le ratio d'échange (SpaceX absorberait Tesla) et la gouvernance; enjeu principal : isoler les activités chinoises de Tesla des contrats de.",
+      "chapo": "Négociations sur le ratio d'échange (SpaceX absorberait Tesla) et la gouvernance; enjeu principal : isoler les activités chinoises de Tesla des contrats de défense de SpaceX.",
       "texte": [
         "Annonce possible dès décembre, ou glissement début 2027. Négociations sur le ratio d'échange (SpaceX absorberait Tesla) et la gouvernance; enjeu principal : isoler les activités chinoises de Tesla des contrats de défense de SpaceX. Il faudrait 50 % de toutes les actions en circulation de Tesla (en 2025, une proposition n'avait recueilli que 39,4 %). L'assemblée annuelle du 3 déc. ne porte pas sur la fusion. Aucun commentaire des deux sociétés. Teslarati, 13 nov. · The Verge"
       ],
@@ -543,7 +543,7 @@
     {
       "section": "xAI et Grok",
       "titre": "JAX/SGLang abandonnés, pile RL et inférence réécrite en C/C++; préentraînement terminé, modèle en RL, « soft",
-      "chapo": "JAX/SGLang abandonnés, pile RL et inférence réécrite en C/C++; préentraînement terminé, modèle en RL, « soft rollout to Bot users later this week »; « not yet incredible ».",
+      "chapo": "Rollout to Bot users later this week »; « not yet incredible ».",
       "texte": [
         "Historique des délais : « finish training this week » (13 sept.), « taken longer than expected » (30 oct.), déploiement limité « cette semaine » (10 nov.). Statut au 14 nov. : aucune page modèle, aucune entrée API ni benchmark officiel; Grok 4.7 reste le dernier modèle publié. Les affirmations d'un déploiement « en cours » viennent seulement de réponses automatiques de @grok, non fiables. @elonmusk, 10 nov. · Alt Tab Daily, historique"
       ],
@@ -625,7 +625,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Campus de plus de 24 G$ US à Starbase (centrale au gaz sur place) et de ~50 G$ US dans le comté de Cochise (Arizona), audiences le 9 déc",
-      "chapo": "Campus de plus de 24 G$ US à Starbase (centrale au gaz sur place) et de ~50 G$ US dans le comté de Cochise (Arizona), audiences le 9 déc.; contrat SINGULUS pour une ligne de cellules solaires HJT à Bastrop (première ligne >60 M€,)",
+      "chapo": "CNA, 74 G$ · SINGULUS, 10 nov.",
       "texte": [
         "Campus de plus de 24 G$ US à Starbase (centrale au gaz sur place) et de ~50 G$ US dans le comté de Cochise (Arizona), audiences le 9 déc.; contrat SINGULUS pour une ligne de cellules solaires HJT à Bastrop (première ligne >60 M€, livraison S1 2027; capacité visée >100 GW/an) pour les satellites StarMind. CNA, 74 G$ · SINGULUS, 10 nov."
       ],
@@ -683,7 +683,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Ce vol ajoute « up to 26 Tb/s » de capacité; Musk",
-      "chapo": "Ce vol ajoute « up to 26 Tb/s » de capacité; Musk : les vols futurs porteront « over 50 Tb/s » (14 nov., 2 h 11 HNE).",
+      "chapo": "Les vols futurs porteront « over 50 Tb/s » (14 nov., 2 h 11 HNE).",
       "texte": [
         "@Starlink · @elonmusk"
       ],
@@ -815,7 +815,7 @@
     {
       "section": "Neuralink",
       "titre": "Début de l'excavation du Phoenix Airport Loop et du tunnel Morgan's Wonderland à San Antonio; prolongement autorisé à Las Vegas",
-      "chapo": "Début de l'excavation du Phoenix Airport Loop et du tunnel Morgan's Wonderland à San Antonio; prolongement autorisé à Las Vegas. All Things Elon, 12 nov. · TPR, 11 nov.",
+      "chapo": "Les travaux commencent à Phoenix et à San Antonio, et Las Vegas obtient l'autorisation de prolonger le tunnel. All Things Elon, 12 nov. · TPR, 11 nov.",
       "texte": [
         "Début de l'excavation du Phoenix Airport Loop et du tunnel Morgan's Wonderland à San Antonio; prolongement autorisé à Las Vegas. All Things Elon, 12 nov. · TPR, 11 nov."
       ],

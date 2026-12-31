@@ -381,7 +381,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Musk confirme que les limites ont été resserrées pour des raisons de coût",
-      "chapo": "Musk confirme que les limites ont été resserrées pour des raisons de coût. Le 1er nov. à 15 h 34 HNE, en réponse à une demande de réinitialisation des quotas : « The cost of serving Grok Bot was unsustainably high.",
+      "chapo": "À 15 h 34 HNE, en réponse à une demande de réinitialisation des quotas : « The cost of serving Grok Bot was unsustainably high relative to revenue »",
       "texte": [
         "Musk confirme que les limites ont été resserrées pour des raisons de coût. Le 1er nov. à 15 h 34 HNE, en réponse à une demande de réinitialisation des quotas : « The cost of serving Grok Bot was unsustainably high relative to revenue ». À 16 h 37, il suggère de passer à un forfait d'utilisation supérieur. Ça confirme la cause de la hausse soudaine des compteurs hebdomadaires signalée dans le rapport précédent (classée rumeur). Aucun chiffre de coût ni de nouveau quota n'est publié. @elonmusk, 15 h 34 · @elonmusk, 16 h 37 Annonce officielle— Musk dit aussi (1er nov., 18 h 20 HNE) que l'équipe déploie « a few dozen fixes, features » sept jours sur sept. Le 2 nov., il relaie une vidéo des nouveautés de Grok Bot : cartes et pages produits, suivi de commandes, paiements, modes personnalisés, Team Bots, contacts dans le Vault. @elonmusk, 1er nov. · @elonmusk, 2 nov., 20 h 05"
       ],
@@ -488,7 +488,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Toujours aucune date de SpaceX",
-      "chapo": "Toujours aucune date de SpaceX. Les deux étages ont fait leur mise à feu statique (Booster 22 le 25 oct., Ship 42 le 27 oct.). La licence de la FAA pour le retour au site et la double capture n'est pas émise. Le NET.",
+      "chapo": "Les deux étages ont fait leur mise à feu statique (Booster 22 le 25 oct., Ship 42 le 27 oct.).",
       "texte": [
         "Toujours aucune date de SpaceX. Les deux étages ont fait leur mise à feu statique (Booster 22 le 25 oct., Ship 42 le 27 oct.). La licence de la FAA pour le retour au site et la double capture n'est pas émise. Le NET le plus récent est le 12 nov., selon les données de planification de la FAA; le 8 nov. est dépassé. Historique des délais : « dans 4 à 6 semaines » le 10 oct. et « avant l'Action de grâce américaine » (26 nov.); « le mois prochain » le 20 oct. Tesla News Wire, 2 nov. · Starlust"
       ],
@@ -691,7 +691,7 @@
     {
       "section": "Neuralink",
       "titre": "Un participant atteint de SLA a atteint 75 mots/min avec 5,8 % d'erreur sur un vocabulaire de 125 000 mots, dès sa première semaine",
-      "chapo": "Un participant atteint de SLA a atteint 75 mots/min avec 5,8 % d'erreur sur un vocabulaire de 125 000 mots, dès sa première semaine. Résultat d'un seul participant, sans publication révisée par les pairs et sans.",
+      "chapo": "Résultat d'un seul participant, sans publication révisée par les pairs et sans préciser s'il s'agit d'un pic ou d'une moyenne.",
       "texte": [
         "Un participant atteint de SLA a atteint 75 mots/min avec 5,8 % d'erreur sur un vocabulaire de 125 000 mots, dès sa première semaine. Résultat d'un seul participant, sans publication révisée par les pairs et sans préciser s'il s'agit d'un pic ou d'une moyenne. Compsmag, 2 nov."
       ],

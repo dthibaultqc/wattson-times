@@ -20,7 +20,7 @@
   "manchette": {
     "section": "Tesla et FSD",
     "titre": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build courante en Amérique du Nord, à 32,7 % de la",
-    "chapo": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build courante en Amérique du Nord, à 32,7 % de la flotte suivie par TeslaFi (32,2 % hier), avec environ 20 installations le jour de la vérification : le déploiement est à plat.",
+    "chapo": "Flotte suivie par TeslaFi (32,2 % hier), avec environ 20 installations le jour de la vérification : le déploiement est à plat.",
     "texte": [
       "2026.38.6 monte à 5,3 % (3,6 % hier) et 2026.38.6.1 à 0,9 %. En Europe, 2026.39.6 (FSD 14.2.2.6) est à 0,7 %. Une build 2025.38.14 datée du 30 oct. apparaît aussi (0,6 %), sans notes de version publiées à ce jour. NotATeslaApp, liste des mises à jour, 1er nov."
     ],
@@ -348,7 +348,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "La date de planification de la FAA passe du 8 au 12 nov",
-      "chapo": "La date de planification de la FAA passe du 8 au 12 nov. au plus tôt. Ce sont des diapos de planification de l'espace aérien, pas une date de SpaceX. La licence pour le retour au site et la double capture (booster et.)",
+      "chapo": "Ce sont des diapos de planification de l'espace aérien, pas une date de SpaceX.",
       "texte": [
         "La date de planification de la FAA passe du 8 au 12 nov. au plus tôt. Ce sont des diapos de planification de l'espace aérien, pas une date de SpaceX. La licence pour le retour au site et la double capture (booster et vaisseau) n'apparaît toujours pas sur la page Starship de la FAA. Le 12 nov. est la donnée la plus récente; le 8 nov. du rapport précédent est donc dépassé. Historique des délais : Musk avait dit « avant l'Action de grâce américaine » (le 26 nov.) et « dans 4 à 6 semaines » le 10 oct., puis « le mois prochain » au webcast des résultats du 20 oct.; des reportages antérieurs évoquaient le 19 oct. The Space Road · Starlust · FAA, page Starship"
       ],

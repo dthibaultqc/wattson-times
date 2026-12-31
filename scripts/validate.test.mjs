@@ -51,6 +51,9 @@ fails((d) => { d.manchette.texte = ["; suite"]; }, "ponctuation");
 fails((d) => { d.manchette.titre = "Round Rock (rappel"; }, "parenthèse");
 fails((d) => { d.articles[0].titre = "Titre"; d.manchette.chapo = "Autre chapô."; }, "double");
 fails((d) => { d.tsla = { prix: 391.54, dateCloture: "2026-12-21" }; }, "source TSLA");
+fails((d) => { d.manchette.chapo = "Titre et la suite."; }, "commence par le titre");
+fails((d) => { d.manchette.titre = "M".repeat(111); d.manchette.chapo = "Chapô distinct."; }, "110 caractères");
+fails((d) => { d.manchette.texte = ["Déploiement élargi ;)"]; }, "émoticône");
 
 const ok = validateEdition(base, "test.json");
 if (ok.length) {

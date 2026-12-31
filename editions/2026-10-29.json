@@ -45,7 +45,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "« Autopilot » devient « Self-Driving » dans l'interface",
-      "chapo": "« Autopilot » devient « Self-Driving » dans l'interface. L'onglet Contrôles > Autopilot est renommé Self-Driving, et « Autopilot Features » devient « Self-Driving Features » (choix entre TACC, Autosteer et FSD). La.",
+      "chapo": "L'onglet Contrôles > Autopilot est renommé Self-Driving, et « Autopilot Features » devient « Self-Driving Features » (choix entre TACC, Autosteer et FSD).",
       "texte": [
         "« Autopilot » devient « Self-Driving » dans l'interface. L'onglet Contrôles > Autopilot est renommé Self-Driving, et « Autopilot Features » devient « Self-Driving Features » (choix entre TACC, Autosteer et FSD). La version des cartes s'affiche maintenant sous forme abrégée (ex. NA-2025.44), et les cartes 3D de sites Supercharger s'étendent à l'Europe. Aucune auto n'avait encore cette build dans l'échantillon TeslaFi au moment de la vérification. Pourquoi c'est significatif : c'est un signe concret, dans le logiciel même, de l'abandon progressif de la marque Autopilot. NotATeslaApp, 2026.2.3.17"
       ],
@@ -64,7 +64,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de",
-      "chapo": "Ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de badge Model Y L et des changements du mode Service.",
+      "chapo": "Badge Model Y L et des changements du mode Service.",
       "texte": [
         "Aucune nouvelle version FSD n'y est rattachée pour l'instant. NotATeslaApp, 2026.38.6"
       ],
@@ -202,7 +202,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y",
-      "chapo": "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y. Le 21 oct., on parlait de 449 Cybercab et 362 Model Y. EV.com, 28 oct.",
+      "chapo": "Le 21 oct., on parlait de 449 Cybercab et 362 Model Y.",
       "texte": [
         "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y. Le 21 oct., on parlait de 449 Cybercab et 362 Model Y. EV.com, 28 oct."
       ],
@@ -298,7 +298,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées",
-      "chapo": "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées. Ça suit +4,04 % le 27 oct. (407,46 $). En préouverture le 29 oct., vers 6 h : 402,33 $. Les sources s'accordent à quelques.",
+      "chapo": "En préouverture le 29 oct., vers 6 h : 402,33 $.",
       "texte": [
         "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées. Ça suit +4,04 % le 27 oct. (407,46 $). En préouverture le 29 oct., vers 6 h : 402,33 $. Les sources s'accordent à quelques cents près (ChartExchange donne 404,33 $ au tout dernier échange). Yahoo Finance · StockAnalysis"
       ],
@@ -341,7 +341,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu",
-      "chapo": "Nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu. Le modèle les applique pendant qu'il rédige. Offert à tous les clients de l'API. @grok,.",
+      "chapo": "Le modèle les applique pendant qu'il rédige.",
       "texte": [
         "Nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu. Le modèle les applique pendant qu'il rédige. Offert à tous les clients de l'API. @grok, 28 oct., 19 h 20"
       ],

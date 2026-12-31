@@ -630,7 +630,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Toujours aucune date officielle",
-      "chapo": "Toujours aucune date officielle. Selon Starship Desk, la diapositive FAA/CADENA du 25 nov. ne liste plus le vol 16 (Starlink 30-1), qui figurait au 10 déc. dans les présentations du 8 oct. au 5 nov. NSF et des dépôts.",
+      "chapo": "Selon Starship Desk, la diapositive FAA/CADENA du 25 nov.",
       "texte": [
         "Toujours aucune date officielle. Selon Starship Desk, la diapositive FAA/CADENA du 25 nov. ne liste plus le vol 16 (Starlink 30-1), qui figurait au 10 déc. dans les présentations du 8 oct. au 5 nov. NSF et des dépôts FCC suggèrent un lancement depuis Starbase plutôt que le LC-39A. Spéculation : un vol en janvier est plausible (estimation de NSF), rien d’officiel. Starship Desk, 25 nov."
       ],
@@ -649,7 +649,7 @@
     {
       "section": "xAI et Grok",
       "titre": "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles",
-      "chapo": "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles. Ce cadre découle du modèle d’entente de la NTIA du 23 nov. : 100/20 Mb/s et forfait à bas prix,.",
+      "chapo": "Ce cadre découle du modèle d’entente de la NTIA du 23 nov.",
       "texte": [
         "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles. Ce cadre découle du modèle d’entente de la NTIA du 23 nov. : 100/20 Mb/s et forfait à bas prix, l’abonnement mensuel restant payant (Elon a relayé le 24 nov.). Elon : Starlink approuvé dans 30 des 54 pays d’Afrique (24 nov.). Starlink Mobile : 3 M+ abonnés Beeline au Kazakhstan moins de deux mois après le lancement (25 nov.). Quartz, 25 nov. · @elonmusk, 24 nov. · @Starlink, 25 nov."
       ],
@@ -712,7 +712,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Toujours aucune sortie générale au 27 nov",
-      "chapo": "Toujours aucune sortie générale au 27 nov. La page de nouvelles et la doc API de SpaceXSI ont encore Grok 4.7 (21 sept.) comme modèle le plus récent : ni identifiant, ni prix. Le « encore une semaine ou deux » d’Elon.",
+      "chapo": "La page de nouvelles et la doc API de SpaceXSI ont encore Grok 4.7 (21 sept.) comme modèle le plus récent : ni identifiant, ni prix.",
       "texte": [
         "Toujours aucune sortie générale au 27 nov. La page de nouvelles et la doc API de SpaceXSI ont encore Grok 4.7 (21 sept.) comme modèle le plus récent : ni identifiant, ni prix. Le « encore une semaine ou deux » d’Elon (17 nov.) mène à environ le 1er déc. Historique : « finit l’entraînement cette semaine » (13 sept.), « plus long que prévu » (30 oct.), soft rollout « later this week » (10 nov.). SpaceXSI, nouvelles · SpaceXSI, notes de version API"
       ],

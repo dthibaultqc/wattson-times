@@ -133,7 +133,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Mise à jour approuvée de Tesla Assisted Driving (TAD) pour HW4 et plus",
-      "chapo": "Mise à jour approuvée de Tesla Assisted Driving (TAD) pour HW4 et plus. Avertissements plus précoces; « full strike » si le conducteur n'est pas attentif pendant une manœuvre; mains sur le volant au-dessus de 130.",
+      "chapo": "Avertissements plus précoces; « full strike » si le conducteur n'est pas attentif pendant une manœuvre; mains sur le volant au-dessus de 130 km/h; confirmation à la molette pour dépasser la vitesse maximale affichée.",
       "texte": [
         "Mise à jour approuvée de Tesla Assisted Driving (TAD) pour HW4 et plus. Avertissements plus précoces; « full strike » si le conducteur n'est pas attentif pendant une manœuvre; mains sur le volant au-dessus de 130 km/h; confirmation à la molette pour dépasser la vitesse maximale affichée. Tests RDW sur piste et route, « aucun effet indésirable ou non intentionnel ». Dix États membres ont adopté l'approbation néerlandaise (Belgique, Danemark, Estonie, Finlande, Croatie, Lettonie, Lituanie, Slovénie, Slovaquie, Tchéquie). L'approbation UE-wide est toujours devant le TCMV; les discussions restent confidentielles. Sans effet au Canada (Transports Canada n'a annoncé aucune équivalence ni service non supervisé). RDW, 16 nov. · Electrek, 18 nov."
       ],
@@ -473,7 +473,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "SpaceX précise maintenant que le brûlage de retour s'est arrêté tôt « due to low fuel mass, with the root cause under investigation »",
-      "chapo": "SpaceX précise maintenant que le brûlage de retour s'est arrêté tôt « due to low fuel mass, with the root cause under investigation ». Le GNC a ensuite déclenché un abort automatique (le booster n'était pas dans le.)",
+      "chapo": "Le GNC a ensuite déclenché un abort automatique (le booster n'était pas dans le corridor de capture) et l'a dérouté au large; le brûlage d'atterrissage s'est exécuté, les moteurs se sont coupés en vol stationnaire au-dessus du golfe, puis le système de terminaison de vol s'est déclenché.",
       "texte": [
         "SpaceX précise maintenant que le brûlage de retour s'est arrêté tôt « due to low fuel mass, with the root cause under investigation ». Le GNC a ensuite déclenché un abort automatique (le booster n'était pas dans le corridor de capture) et l'a dérouté au large; le brûlage d'atterrissage s'est exécuté, les moteurs se sont coupés en vol stationnaire au-dessus du golfe, puis le système de terminaison de vol s'est déclenché. Le 19 nov., SpaceX parle d'un « safe abort » correctement exécuté; des équipes de récupération et d'environnement sont sur place. Pourquoi c'est significatif : le vaisseau est désormais récupérable au pas, mais le Super Heavy V3 n'a toujours pas réussi sa première capture; le vol n'est donc pas encore entièrement réutilisable. Page officielle Flight 15 · @SpaceX, 19 nov."
       ],
@@ -526,7 +526,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Toujours aucune date ni prix au Canada",
-      "chapo": "Toujours aucune date ni prix au Canada. Les précommandes sur invitation restent limitées aux É.-U. (999 $ US avec un an de forfait itinérant illimité, expéditions visées à la midécembre). La promo canadienne de 30 % (Résidentiel.)",
+      "chapo": "Les précommandes sur invitation restent limitées aux É.-U.",
       "texte": [
         "Toujours aucune date ni prix au Canada. Les précommandes sur invitation restent limitées aux É.-U. (999 $ US avec un an de forfait itinérant illimité, expéditions visées à la midécembre). La promo canadienne de 30 % (Résidentiel et forfait itinérant, nouveaux clients seulement, jusqu'au 30 nov.) est inchangée depuis le rapport précédent. FastSat.ca, points vérifiés le 20 nov."
       ],
