@@ -161,7 +161,7 @@ a { color: #111111; }
 .masthead {
   font-family: "UnifrakturMaguntia", Georgia, serif;
   font-weight: 400;
-  font-size: clamp(2.35rem, 6vw, 4.65rem);
+  font-size: clamp(3.29rem, 8.4vw, 6.51rem);
   line-height: 1.02;
   margin: 6px 0;
   color: var(--ink);
@@ -218,7 +218,7 @@ a { color: #111111; }
 .manchette {
   font-family: "Playfair Display", Georgia, serif;
   font-weight: 900;
-  font-size: clamp(2.15rem, 5.1vw, 4.35rem);
+  font-size: clamp(1.72rem, 4.08vw, 3.48rem);
   line-height: 1.03;
   letter-spacing: -.02em;
   margin: 0 auto;
