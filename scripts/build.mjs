@@ -31,10 +31,6 @@ function pct(n) {
   const sign = n > 0 ? "+" : n < 0 ? "−" : "";
   return `${sign}${Math.abs(n).toFixed(2).replace(".", ",")} %`;
 }
-function accentTitle(title) {
-  return esc(title).replace(/(\d+(?:,\d+)?\s*%)/, '<span class="volt-accent">$1</span>');
-}
-
 function loadEditions() {
   const dir = path.join(ROOT, "editions");
   return fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))
@@ -42,9 +38,6 @@ function loadEditions() {
 }
 
 function layout({ title, body, une = false, edition = false }) {
-  const motion = edition
-    ? `<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion-ok")</script>`
-    : "";
   return `<!DOCTYPE html>
 <html lang="fr-CA">
 <head>
@@ -53,7 +46,6 @@ function layout({ title, body, une = false, edition = false }) {
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(title)}</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-${motion}
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
@@ -104,9 +96,25 @@ function topbar(editions, edition) {
       ${prevLink}
       <span class="ed-current">Éd. n° ${edition.numero}</span>
       ${nextLink}
-      <button class="replay-btn spark-target" type="button" id="replayBtn">Rejouer</button>
     </div>
   </nav>`;
+}
+
+function bourse(edition) {
+  const t = edition.tsla;
+  if (!t) return `<div></div>`;
+  const lines = [];
+  if (t.symbole) lines.push(`<div class="bourse-sym">${esc(t.symbole)}</div>`);
+  if (typeof t.prix === "number" && t.dateCloture) {
+    lines.push(`<div class="bourse-px">${esc(money(t.prix))}</div>`);
+    lines.push(`<div>Clôture du ${esc(dateLong(t.dateCloture))}</div>`);
+  }
+  if (typeof t.variationPct === "number") lines.push(`<div>Variation ${esc(pct(t.variationPct))}</div>`);
+  if (t.source?.nom && t.source?.url && t.source?.date) {
+    lines.push(`<div>Source : <a href="${esc(t.source.url)}" rel="noopener noreferrer">${esc(t.source.nom)}</a>, ${esc(t.source.date)}</div>`);
+  }
+  if (!lines.length) return `<div></div>`;
+  return `<aside class="bourse" aria-label="Cours de bourse">${lines.join("")}</aside>`;
 }
 
 function masthead(edition) {
@@ -114,45 +122,17 @@ function masthead(edition) {
   return `<header class="masthead-wrap">
     <div class="ears">
       <div class="ear-box"><strong>Veille sourcée</strong>Tesla, xAI, SpaceX</div>
-      <div class="watt-emblem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2L4 13.5h6.5L9.5 22 20 10.5h-6.5L13.5 2z"/></svg><span>Sous haute tension</span></div>
+      ${bourse(edition)}
       <div class="ear-box right"><strong>Parution</strong>Mardi et vendredi, 6 h (heure de l'Est)</div>
     </div>
     <h1 class="masthead">Le Wattson Times</h1>
     <p class="tagline">L’écosystème Musk, avec un regard canadien et québécois</p>
     <div class="folio-bar">
-      <span class="edition-pill"><span class="live-dot" aria-hidden="true"></span> Musk Radar · Édition n° ${edition.numero}${special}</span>
+      <span class="edition-pill">Musk Radar · Édition n° ${edition.numero}${special}</span>
       <span>${esc(dateLong(edition.date))}</span>
       <span>${esc(edition.lieu || "Québec")}</span>
     </div>
   </header>`;
-}
-
-function tickerItems(edition) {
-  const t = edition.tsla;
-  if (!t) return [];
-  const items = [];
-  if (t.symbole) items.push(`<div class="hv-item"><span class="hv-sym">${esc(t.symbole)}</span></div>`);
-  if (typeof t.prix === "number" && t.dateCloture) {
-    items.push(`<div class="hv-item"><span class="hv-sym">Clôture</span><span class="hv-val">${esc(money(t.prix))}</span><span class="hv-delta muted">${esc(dateLong(t.dateCloture))}</span></div>`);
-  }
-  if (typeof t.variationPct === "number") {
-    const dir = t.variationPct > 0 ? "up" : t.variationPct < 0 ? "down" : "muted";
-    items.push(`<div class="hv-item"><span class="hv-sym">Variation</span><span class="hv-delta ${dir}">${esc(pct(t.variationPct))}</span></div>`);
-  }
-  if (t.source?.nom && t.source?.url && t.source?.date) {
-    items.push(`<div class="hv-item"><span class="hv-sym">Source</span><a class="hv-val" href="${esc(t.source.url)}" rel="noopener noreferrer">${esc(t.source.nom)}</a><span class="hv-delta muted">${esc(t.source.date)}</span></div>`);
-  }
-  return items;
-}
-
-function ticker(edition) {
-  const items = tickerItems(edition);
-  if (!items.length) return "";
-  const dup = items.map((item) => item.replace('class="hv-item"', 'class="hv-item hv-dup" aria-hidden="true"')).join("");
-  return `<section class="hv-band" aria-label="Ligne haute tension">
-    <div class="hv-label"><span class="bolt-icon" aria-hidden="true">⚡</span><span>Ligne haute tension</span></div>
-    <div class="hv-track-wrap" tabindex="0"><div class="hv-track">${items.join("")}${dup}</div></div>
-  </section>`;
 }
 
 function lead(edition) {
@@ -162,19 +142,12 @@ function lead(edition) {
   return `<section class="lead-section" id="manchette">
     <div class="lead-header">
       <div class="kicker-row"><span class="kicker">${esc(m.section)}</span>${stamp(m.certitude)}</div>
-      <div class="arc-stage">
-        <svg class="arc-svg" viewBox="0 0 1100 110" preserveAspectRatio="none" aria-hidden="true">
-          <path class="arc-glow" d="M 8 56 L 96 42 L 152 68 L 244 26 L 312 72 L 420 30 L 492 64 L 610 22 L 690 70 L 798 34 L 876 66 L 984 28 L 1092 54 M 244 26 L 280 8 M 610 22 L 642 4 M 690 70 L 724 94"/>
-          <path class="arc-core" d="M 8 56 L 96 42 L 152 68 L 244 26 L 312 72 L 420 30 L 492 64 L 610 22 L 690 70 L 798 34 L 876 66 L 984 28 L 1092 54 M 244 26 L 280 8 M 610 22 L 642 4 M 690 70 L 724 94"/>
-          <path class="arc-white" d="M 8 56 L 96 42 L 152 68 L 244 26 L 312 72 L 420 30 L 492 64 L 610 22 L 690 70 L 798 34 L 876 66 L 984 28 L 1092 54"/>
-        </svg>
-        <h2 class="manchette">${accentTitle(m.titre)}</h2>
-      </div>
-      <p class="deck ink-reveal">${esc(m.chapo)}</p>
+      <h2 class="manchette">${esc(m.titre)}</h2>
+      <p class="deck">${esc(m.chapo)}</p>
     </div>
     <div class="lead-grid">
-      <div class="ink-reveal"><div class="lead-copy">${paras}</div>${sources(m.sources)}</div>
-      <div class="lead-aside ink-reveal canada-desktop">${canadaBox(edition, "")}${versions}</div>
+      <div><div class="lead-copy">${paras}</div>${sources(m.sources)}</div>
+      <div class="lead-aside canada-desktop">${canadaBox(edition, "")}${versions}</div>
     </div>
   </section>`;
 }
@@ -232,7 +205,6 @@ function pager(editions, edition) {
 function editionPage(editions, edition, { home = false } = {}) {
   const body = `${topbar(editions, edition)}
     ${masthead(edition)}
-    ${ticker(edition)}
     ${lead(edition)}
     ${canadaBox(edition, "canada-mobile")}
     <div class="fold-line" aria-hidden="true"><span class="fold-label">Pli de la une</span></div>
@@ -314,8 +286,8 @@ function aboutPage() {
     <p>Chaque article cite ses sources, avec le nom, le lien et la date. Une source sans date dans le Radar porte la date de l’édition, soit le jour où elle a été consultée.</p>
     <h2>Estimations</h2>
     <p>Un chiffre calculé, et non publié tel quel par la source, est marqué ESTIMATION dans le texte.</p>
-    <h2>Ligne haute tension</h2>
-    <p>Le bandeau reprend uniquement le cours TSLA enregistré dans l’édition affichée, avec sa date de clôture et sa source. Il n’interroge aucune API boursière.</p>
+    <h2>Cours de bourse</h2>
+    <p>L’encadré boursier reprend uniquement le cours TSLA enregistré dans l’édition affichée, avec sa date de clôture et sa source. Il n’interroge aucune API boursière.</p>
   </main>`;
   return layout({ title: "À propos — Le Wattson Times", body });
 }

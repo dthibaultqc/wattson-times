@@ -1,14 +1,4 @@
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const sheet = document.getElementById("sheet");
-
-function playEntrance() {
-  if (!sheet || reduced) return;
-  document.documentElement.classList.remove("motion-ok");
-  void sheet.offsetWidth;
-  document.documentElement.classList.add("motion-ok");
-}
-
-document.getElementById("replayBtn")?.addEventListener("click", playEntrance);
 
 const tabs = document.querySelectorAll(".region-tab");
 const cols = document.querySelectorAll(".region-col");
@@ -68,32 +58,4 @@ if (rail) {
   };
   rail.addEventListener("pointerup", endDrag);
   rail.addEventListener("pointercancel", endDrag);
-}
-
-if (!reduced) {
-  let lastSpark = 0;
-  const colors = ["#0057FF", "#FFD426", "#3B82F6", "#F5B700"];
-  document.querySelectorAll(".spark-target").forEach((el) => {
-    el.addEventListener("mouseenter", (e) => {
-      const now = Date.now();
-      if (now - lastSpark < 120) return;
-      lastSpark = now;
-      const rect = el.getBoundingClientRect();
-      const originX = e.clientX || rect.left + rect.width / 2;
-      const originY = e.clientY || rect.top + rect.height / 2;
-      for (let i = 0; i < 4; i++) {
-        const s = document.createElement("span");
-        s.className = "spark";
-        const angle = (Math.PI * 2 * i) / 4 + (Math.random() - 0.5) * 0.6;
-        const dist = 12 + Math.random() * 14;
-        s.style.left = originX + "px";
-        s.style.top = originY + "px";
-        s.style.background = colors[i % colors.length];
-        s.style.setProperty("--dx", Math.cos(angle) * dist + "px");
-        s.style.setProperty("--dy", Math.sin(angle) * dist + "px");
-        document.body.appendChild(s);
-        setTimeout(() => s.remove(), 400);
-      }
-    });
-  });
 }
