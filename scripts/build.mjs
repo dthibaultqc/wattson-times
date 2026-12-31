@@ -65,7 +65,7 @@ function story(article, id) {
   return `<article class="story" id="${esc(id)}">${stamp(article.certitude)}<h3>${esc(article.titre)}</h3>${article.chapo ? `<p><em>${esc(article.chapo)}</em></p>` : ""}${paras}${sources(article.sources)}</article>`;
 }
 function canadaBox(edition, cls) {
-  const items = edition.auCanada.items.map((it) => `<li>${it.certitude ? stamp(it.certitude) : ""}${esc(it.texte)}</li>`).join("");
+  const items = edition.auCanada.items.map((it) => `<li>${it.certitude ? stamp(it.certitude) + " " : ""}${esc(it.texte)}</li>`).join("");
   return `<aside class="canada ${cls}"><h2>${esc(edition.auCanada.titre || "Au Canada")}</h2><p class="sub">${esc(edition.auCanada.sousTitre || "")}</p><ul>${items}</ul></aside>`;
 }
 
@@ -137,7 +137,7 @@ function kiosque(editions) {
   const cards = [...editions].reverse().map((ed) => `<a class="mini" href="/editions/${ed.date}">
     <div class="m-title">Le Wattson Times</div>
     <div class="m-folio">Musk Radar · n° ${ed.numero}<br>${esc(dateLong(ed.date))}</div>
-    <p class="m-hed">${esc(ed.manchette.titre)}</p>
+    <p class="m-hed">${esc(ed.titreCourt || ed.manchette.titre)}</p>
   </a>`).join("");
   return `<section class="kiosque"><h2>Le kiosque</h2>
     <div class="kiosque-bar"><button type="button" data-kiosque-prev aria-label="Éditions précédentes">←</button><button type="button" data-kiosque-next aria-label="Éditions suivantes">→</button></div>
@@ -156,10 +156,10 @@ function editionPage(editions, edition, { home = false } = {}) {
   const body = `${masthead(edition)}
     ${lead(edition)}
     ${canadaBox(edition, "canada-mobile")}
+    ${home ? kiosque(editions) : ""}
     ${columns(edition)}
     ${home ? "" : pager(editions, edition)}
-    ${legend()}
-    ${home ? kiosque(editions) : ""}`;
+    ${legend()}`;
   const title = home
     ? `Le Wattson Times — Musk Radar, ${dateLong(edition.date)}`
     : `Musk Radar · Édition n° ${edition.numero} · ${dateLong(edition.date)}`;

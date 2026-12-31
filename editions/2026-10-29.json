@@ -17,7 +17,7 @@
     "titre": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build FSD courante en Amérique du Nord",
     "chapo": "Aucune nouvelle version FSD dans la fenêtre.",
     "texte": [
-      "Aucune nouvelle version FSD dans la fenêtre. Selon les données TeslaFi relayées par NotATeslaApp, 3 466 autos l'avaient (28 % de l'échantillon) avec environ 730 à 760 installations par jour; la page d'accueil du site affichait 29,1 % le 29 oct. au matin. Pourquoi c'est significatif : le déploiement est large mais encore graduel, donc l'absence de la mise à jour sur une auto canadienne n'est pas anormale. NotATeslaApp, 2026.38.5.11 · NotATeslaApp, liste des mises à jour, 29 oct."
+      "Selon les données TeslaFi relayées par NotATeslaApp, 3 466 autos l'avaient (28 % de l'échantillon) avec environ 730 à 760 installations par jour; la page d'accueil du site affichait 29,1 % le 29 oct. au matin. Pourquoi c'est significatif : le déploiement est large mais encore graduel, donc l'absence de la mise à jour sur une auto canadienne n'est pas anormale. NotATeslaApp, 2026.38.5.11 · NotATeslaApp, liste des mises à jour, 29 oct."
     ],
     "certitude": "fait_confirme",
     "regions": [
@@ -40,7 +40,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "« Autopilot » devient « Self-Driving » dans l'interface",
-      "chapo": "« Autopilot » devient « Self-Driving » dans l'interface.",
+      "chapo": "« Autopilot » devient « Self-Driving » dans l'interface. L'onglet Contrôles > Autopilot est renommé Self-Driving, et « Autopilot Features » devient « Self-Driving Features » (choix entre TACC, Autosteer et FSD). La.",
       "texte": [
         "« Autopilot » devient « Self-Driving » dans l'interface. L'onglet Contrôles > Autopilot est renommé Self-Driving, et « Autopilot Features » devient « Self-Driving Features » (choix entre TACC, Autosteer et FSD). La version des cartes s'affiche maintenant sous forme abrégée (ex. NA-2025.44), et les cartes 3D de sites Supercharger s'étendent à l'Europe. Aucune auto n'avait encore cette build dans l'échantillon TeslaFi au moment de la vérification. Pourquoi c'est significatif : c'est un signe concret, dans le logiciel même, de l'abandon progressif de la marque Autopilot. NotATeslaApp, 2026.2.3.17"
       ],
@@ -58,10 +58,10 @@
     },
     {
       "section": "Tesla et FSD",
-      "titre": "ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de",
-      "chapo": "ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de badge Model Y L et des changements du mode Service.",
+      "titre": "Ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de",
+      "chapo": "Ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de badge Model Y L et des changements du mode Service.",
       "texte": [
-        "ajoute les « FSD Streaks » (séries sans intervention) aux anciens Model S/X Intel HW3, plus une animation de badge Model Y L et des changements du mode Service. Aucune nouvelle version FSD n'y est rattachée pour l'instant. NotATeslaApp, 2026.38.6"
+        "Aucune nouvelle version FSD n'y est rattachée pour l'instant. NotATeslaApp, 2026.38.6"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -80,7 +80,7 @@
       "titre": "Québec : un utilisateur rapporte que la dernière version de FSD ne tourne plus à droite au feu rouge quand un panneau l'interdit",
       "chapo": "Aucune confirmation de Tesla ni de données.",
       "texte": [
-        "Aucune confirmation de Tesla ni de données. @kosmatos, 28 oct., 20 h 09"
+        "@kosmatos, 28 oct., 20 h 09"
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -99,7 +99,7 @@
       "titre": "Mode Halloween « Trick or Treat »",
       "chapo": "Tesla rappelle la fonction (Toybox > Halloween Mode > Trick or Treat), arrivée avec 2026.38.5.x.",
       "texte": [
-        "Tesla rappelle la fonction (Toybox > Halloween Mode > Trick or Treat), arrivée avec 2026.38.5.x. @Tesla, 28 oct., 20 h 45"
+        "@Tesla, 28 oct., 20 h 45"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -118,7 +118,7 @@
       "titre": "L'Italie appuie une approbation rapide de FSD dans l'UE",
       "chapo": "Matteo Salvini, vice-premier ministre et ministre des Transports, dit avoir eu une conversation « très positive et constructive » avec Musk et que l'Italie « soutient une approbation rapide de Tesla Assisted Driving dans l'UE ».",
       "texte": [
-        "Matteo Salvini, vice-premier ministre et ministre des Transports, dit avoir eu une conversation « très positive et constructive » avec Musk et que l'Italie « soutient une approbation rapide de Tesla Assisted Driving dans l'UE ». @matteosalvinimi, 29 oct., 4 h 21"
+        "@matteosalvinimi, 29 oct., 4 h 21"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -134,10 +134,10 @@
     },
     {
       "section": "Tesla et FSD",
-      "titre": "Un résumé de X évoque un vote possible en décembre au comité technique de l'UE sur les véhicules à moteur (TCMV), où le poids démographique de…",
+      "titre": "Un résumé de X évoque un vote possible en décembre au comité technique de l'UE sur les véhicules à moteur (TCMV), où le poids démographique de",
       "chapo": "Aucune date officielle n'a été trouvée.",
       "texte": [
-        "Aucune date officielle n'a été trouvée. X, résumé « Italy Backs Swift EU Approval », 29 oct."
+        "X, résumé « Italy Backs Swift EU Approval », 29 oct."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -153,10 +153,10 @@
     },
     {
       "section": "Robotaxi et Cybercab",
-      "titre": "zone agrandie le 26 oct., d'environ 25 à environ 254 milles carrés (Heights, Montrose, Midtown, centre-ville,",
-      "chapo": "zone agrandie le 26 oct., d'environ 25 à environ 254 milles carrés (Heights, Montrose, Midtown, centre-ville, Bellaire), toujours en Model Y sans personne à l'avant.",
+      "titre": "Zone agrandie le 26 oct., d'environ 25 à environ 254 milles carrés (Heights, Montrose, Midtown, centre-ville)",
+      "chapo": "Zone agrandie le 26 oct., d'environ 25 à environ 254 milles carrés (Heights, Montrose, Midtown, centre-ville, Bellaire), toujours en Model Y sans personne à l'avant.",
       "texte": [
-        "zone agrandie le 26 oct., d'environ 25 à environ 254 milles carrés (Heights, Montrose, Midtown, centre-ville, Bellaire), toujours en Model Y sans personne à l'avant. Musk l'a relayé le 28 oct. Houston Chronicle · @elonmusk, 28 oct., 13 h 49"
+        "Musk l'a relayé le 28 oct. Houston Chronicle · @elonmusk, 28 oct., 13 h 49"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -180,7 +180,7 @@
       "titre": "Une partie de la zone n'est pas desservie",
       "chapo": "Ethan McKanna (Robotaxi Tracker, ex-employé de Tesla) montre l'app qui refuse une prise en charge au centre-ville, à l'intérieur du polygone, et un trajet de 40 min pour deux coins de rue.",
       "texte": [
-        "Ethan McKanna (Robotaxi Tracker, ex-employé de Tesla) montre l'app qui refuse une prise en charge au centre-ville, à l'intérieur du polygone, et un trajet de 40 min pour deux coins de rue. Electrek, 28 oct."
+        "Electrek, 28 oct."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -197,7 +197,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y",
-      "chapo": "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y.",
+      "chapo": "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y. Le 21 oct., on parlait de 449 Cybercab et 362 Model Y. EV.com, 28 oct.",
       "texte": [
         "1 051 véhicules autonomes Tesla immatriculés, soit 544 Cybercab et 507 Model Y. Le 21 oct., on parlait de 449 Cybercab et 362 Model Y. EV.com, 28 oct."
       ],
@@ -215,10 +215,10 @@
     },
     {
       "section": "Robotaxi et Cybercab",
-      "titre": "Les trajets publics en Cybercab restent limités à Austin; Dallas est annoncé pour novembre, et d'autres villes ainsi que le service 24/7 d'ici la…",
+      "titre": "Les trajets publics en Cybercab restent limités à Austin; Dallas est annoncé pour novembre, et d'autres villes ainsi que le service 24/7 d'ici la",
       "chapo": "Ce sont des cibles de Tesla.",
       "texte": [
-        "Ce sont des cibles de Tesla. Teslarati, 26 oct."
+        "Teslarati, 26 oct."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -235,9 +235,9 @@
     {
       "section": "Recharge et énergie",
       "titre": "Sainte-Anne-des-Monts (Gaspésie) est le seul gagnant canadien des 36 sites du vote Supercharger, publié par @TeslaCharging le 28 oct",
-      "chapo": "vers 18 h 35.",
+      "chapo": "Vers 18 h 35.",
       "texte": [
-        "vers 18 h 35. Aucune adresse, aucun nombre de bornes ni aucune date d'ouverture. Une nouvelle ronde de vote est ouverte, avec 53 sites canadiens au scrutin selon Drive Tesla Canada. Pourquoi c'est significatif : ça comble un trou sur la route 132, côté nord de la Gaspésie, mais un gagnant du vote peut prendre des mois, voire des années, à ouvrir. The Electric Standard, 28 oct. · Tesla North, 28 oct. · @DriveTeslaca, 28 oct., 18 h 57 · Vote Supercharger (Tesla)"
+        "Aucune adresse, aucun nombre de bornes ni aucune date d'ouverture. Une nouvelle ronde de vote est ouverte, avec 53 sites canadiens au scrutin selon Drive Tesla Canada. Pourquoi c'est significatif : ça comble un trou sur la route 132, côté nord de la Gaspésie, mais un gagnant du vote peut prendre des mois, voire des années, à ouvrir. The Electric Standard, 28 oct. · Tesla North, 28 oct. · @DriveTeslaca, 28 oct., 18 h 57 · Vote Supercharger (Tesla)"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -268,11 +268,6 @@
           "nom": "Vote Supercharger",
           "url": "https://www.tesla.com/fr_fr/supercharger-voting/overview",
           "date": "2026-10-29"
-        },
-        {
-          "nom": "(Tesla)",
-          "url": "https://www.tesla.com/fr_fr/supercharger-voting/overview",
-          "date": "2026-10-29"
         }
       ]
     },
@@ -298,7 +293,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées",
-      "chapo": "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées.",
+      "chapo": "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées. Ça suit +4,04 % le 27 oct. (407,46 $). En préouverture le 29 oct., vers 6 h : 402,33 $. Les sources s'accordent à quelques.",
       "texte": [
         "404,22 $ US (−0,80 %), intervalle 397,18 $ à 410,85 $, environ 35,5 M d'actions échangées. Ça suit +4,04 % le 27 oct. (407,46 $). En préouverture le 29 oct., vers 6 h : 402,33 $. Les sources s'accordent à quelques cents près (ChartExchange donne 404,33 $ au tout dernier échange). Yahoo Finance · StockAnalysis"
       ],
@@ -324,7 +319,7 @@
       "titre": "Rien de nouveau de source officielle dans la fenêtre",
       "chapo": "Les nouvelles qui circulent sur X (« Optimus Academy » de 10 000 à 20 000 robots, collecte de données humaines par capture de mouvement) reprennent l'appel du T3 du 21 oct.",
       "texte": [
-        "Les nouvelles qui circulent sur X (« Optimus Academy » de 10 000 à 20 000 robots, collecte de données humaines par capture de mouvement) reprennent l'appel du T3 du 21 oct. et des offres d'emploi existantes. Ce sont des Annonces officielles déjà connues, pas des nouveautés. Musk vise des livraisons aux clients d'ici la fin de 2027, avec une production « plutôt cahoteuse » selon ses mots. Business Insider, 22 oct."
+        "Et des offres d'emploi existantes. Ce sont des Annonces officielles déjà connues, pas des nouveautés. Musk vise des livraisons aux clients d'ici la fin de 2027, avec une production « plutôt cahoteuse » selon ses mots. Business Insider, 22 oct."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -340,10 +335,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu",
-      "chapo": "nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu.",
+      "titre": "Nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu",
+      "chapo": "Nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu. Le modèle les applique pendant qu'il rédige. Offert à tous les clients de l'API. @grok,.",
       "texte": [
-        "nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu. Le modèle les applique pendant qu'il rédige. Offert à tous les clients de l'API. @grok, 28 oct., 19 h 20"
+        "Nouveau paramètre guidelines dans les requêtes texte, pour encadrer la façon dont Grok traite certaines catégories de contenu. Le modèle les applique pendant qu'il rédige. Offert à tous les clients de l'API. @grok, 28 oct., 19 h 20"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -360,9 +355,9 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Ship 42 a terminé ses essais statiques",
-      "chapo": "un tir de six moteurs de pleine durée, plus un tir d'un seul Raptor pour simuler la manœuvre de désorbitation.",
+      "chapo": "Un tir de six moteurs de pleine durée, plus un tir d'un seul Raptor pour simuler la manœuvre de désorbitation.",
       "texte": [
-        "un tir de six moteurs de pleine durée, plus un tir d'un seul Raptor pour simuler la manœuvre de désorbitation. @SpaceX, 28 oct., 12 h 10"
+        "@SpaceX, 28 oct., 12 h 10"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -381,7 +376,7 @@
       "titre": "« Starship 42 will be the first tower catch »",
       "chapo": "Ship 42 serait le premier vaisseau attrapé par la tour.",
       "texte": [
-        "Ship 42 serait le premier vaisseau attrapé par la tour. @elonmusk, 28 oct., 22 h 37. La capture du vaisseau (et pas seulement du booster) n'a jamais été tentée. Les échéanciers que Musk avait évoqués pour cette étape ont déjà glissé."
+        "@elonmusk, 28 oct., 22 h 37. La capture du vaisseau (et pas seulement du booster) n'a jamais été tentée. Les échéanciers que Musk avait évoqués pour cette étape ont déjà glissé."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -400,7 +395,7 @@
       "titre": "Vol 15 au plus tôt le 8 nov., en attente de l'approbation de la FAA",
       "chapo": "Aucune date officielle de SpaceX.",
       "texte": [
-        "Aucune date officielle de SpaceX. The Space Tap · Tesla Oracle, 28 oct."
+        "The Space Tap · Tesla Oracle, 28 oct."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -421,7 +416,7 @@
     },
     {
       "section": "SpaceX et Starlink",
-      "titre": "Starlink Mobile (connexion directe au cellulaire) offre gratuitement le service aux clients d'Orange et de Telefónica touchés par la collision de…",
+      "titre": "Starlink Mobile (connexion directe au cellulaire) offre gratuitement le service aux clients d'Orange et de Telefónica touchés par la collision de",
       "chapo": "@Starlink, 28 oct., 19 h 37.",
       "texte": [
         "@Starlink, 28 oct., 19 h 37"
@@ -443,7 +438,7 @@
       "titre": "Premiers chiffres de l'essai VOICE sur la restauration de la parole (SLA)",
       "chapo": "75 mots par minute avec 5,8 % d'erreurs sur un vocabulaire de 125 000 mots, dès la première semaine.",
       "texte": [
-        "75 mots par minute avec 5,8 % d'erreurs sur un vocabulaire de 125 000 mots, dès la première semaine. Présenté au congrès NEALS 2026 par le chercheur principal, le Dr Nader Pouratian (UT Southwestern). Le dispositif reste expérimental et n'est pas approuvé par la FDA. Pourquoi c'est significatif : à titre de comparaison, l'implant de Stanford publié dans Nature en 2023 atteignait 62 mots par minute à 23,8 % d'erreurs sur le même vocabulaire. Mais il s'agit ici d'un seul participant, sans article révisé par les pairs. @neuralink, 28 oct., 16 h 02 · Tesla North, 28 oct. · Résumé, Muscle & Nerve"
+        "Présenté au congrès NEALS 2026 par le chercheur principal, le Dr Nader Pouratian (UT Southwestern). Le dispositif reste expérimental et n'est pas approuvé par la FDA. Pourquoi c'est significatif : à titre de comparaison, l'implant de Stanford publié dans Nature en 2023 atteignait 62 mots par minute à 23,8 % d'erreurs sur le même vocabulaire. Mais il s'agit ici d'un seul participant, sans article révisé par les pairs. @neuralink, 28 oct., 16 h 02 · Tesla North, 28 oct. · Résumé, Muscle & Nerve"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -475,9 +470,9 @@
     {
       "section": "The Boring Company",
       "titre": "Centre d'opérations à Bastrop (Texas)",
-      "chapo": "les tunneliers sont pilotés à distance à Las Vegas et à Nashville (excavation en cours) et à San Antonio (mise en service, pas encore d'excavation).",
+      "chapo": "Les tunneliers sont pilotés à distance à Las Vegas et à Nashville (excavation en cours) et à San Antonio (mise en service, pas encore d'excavation).",
       "texte": [
-        "les tunneliers sont pilotés à distance à Las Vegas et à Nashville (excavation en cours) et à San Antonio (mise en service, pas encore d'excavation). @boringcompany, 28 oct., 19 h 30. Pour rappel, l'ouverture du Music City Loop à Nashville a été reportée au printemps 2027 (Tennessean, 28 oct.)."
+        "@boringcompany, 28 oct., 19 h 30. Pour rappel, l'ouverture du Music City Loop à Nashville a été reportée au printemps 2027 (Tennessean, 28 oct.)."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -521,5 +516,6 @@
         "certitude": "fait_confirme"
       }
     ]
-  }
+  },
+  "titreCourt": "FSD v14.3.13 reste la build courante"
 }

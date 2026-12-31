@@ -8,6 +8,7 @@ const base = {
   numero: 1,
   date: "2026-10-29",
   periode: "du 28 au 29 octobre",
+  titreCourt: "Titre court",
   manchette: {
     section: "À la une",
     titre: "Titre",
@@ -44,6 +45,11 @@ fails((d) => { delete d.manchette.certitude; }, "certitude");
 fails((d) => { d.manchette.texte = ["Note pour David."]; }, "David");
 fails((d) => { d.manchette.texte = ["Ta voiture roule."]; }, "tutoiement");
 fails((d) => { d.manchette.texte = ["Préparé par Stela."]; }, "Stela");
+fails((d) => { d.manchette.titre = "reprise partielle"; }, "minuscule");
+fails((d) => { d.manchette.chapo = "Titre"; }, "chapô répète");
+fails((d) => { d.manchette.texte = ["; suite"]; }, "ponctuation");
+fails((d) => { d.manchette.titre = "Round Rock (rappel"; }, "parenthèse");
+fails((d) => { d.articles[0].titre = "Titre"; d.manchette.chapo = "Autre chapô."; }, "double");
 
 const ok = validateEdition(base, "test.json");
 if (ok.length) {

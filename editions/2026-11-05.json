@@ -14,10 +14,10 @@
   },
   "manchette": {
     "section": "Tesla et FSD",
-    "titre": "patch incrémental de la branche FSD v14",
-    "chapo": "patch incrémental de la branche FSD v14.3.13 (HW4) / v14.3 Lite (HW3).",
+    "titre": "Patch incrémental de la branche FSD v14",
+    "chapo": "Patch incrémental de la branche FSD v14.3.13 (HW4) / v14.3 Lite (HW3).",
     "texte": [
-      "patch incrémental de la branche FSD v14.3.13 (HW4) / v14.3 Lite (HW3). Notes FSD inchangées par rapport à 2026.38.5.11. Déploiement très limité : 10 véhicules, 0,1 % de la flotte suivie, 5 à 10 installations le jour de la vérification. Pourquoi c'est significatif : ce n'est pas une nouvelle version FSD; c'est une rebuild mineure sur la même stack. NotATeslaApp, notes 2026.38.5.12, 4 nov. · NotATeslaApp, liste des mises à jour, 5 nov."
+      "Notes FSD inchangées par rapport à 2026.38.5.11. Déploiement très limité : 10 véhicules, 0,1 % de la flotte suivie, 5 à 10 installations le jour de la vérification. Pourquoi c'est significatif : ce n'est pas une nouvelle version FSD; c'est une rebuild mineure sur la même stack. NotATeslaApp, notes 2026.38.5.12, 4 nov. · NotATeslaApp, liste des mises à jour, 5 nov."
     ],
     "certitude": "fait_confirme",
     "regions": [
@@ -47,7 +47,7 @@
       "titre": "2026.38.5.11 (FSD v14.3.13) reste dominante à 33,9 % de la flotte suivie (0 installation le jour de la vérif.). Branche sans nouveauté FSD",
       "chapo": "2026.38.6 à 23,0 % (170 installations le jour), 2026.38.6.1 à 1,9 %, 2026.38.6.2 toujours à 0 %.",
       "texte": [
-        "2026.38.6 à 23,0 % (170 installations le jour), 2026.38.6.1 à 1,9 %, 2026.38.6.2 toujours à 0 %. Branche 2026.38 au total : 85,6 %. NotATeslaApp, 5 nov."
+        "Branche 2026.38 au total : 85,6 %. NotATeslaApp, 5 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -63,10 +63,10 @@
     },
     {
       "section": "Tesla et FSD",
-      "titre": "approbation de changements au système d'aide à la conduite Tesla",
-      "chapo": "approbation de changements au système d'aide à la conduite Tesla.",
+      "titre": "Approbation de changements au système d'aide à la conduite Tesla",
+      "chapo": "Approbation de changements au système d'aide à la conduite Tesla. Nouveau nom affiché : Tesla Assisted Driving (TAD) (remplace « FSD Supervised » à l'écran et dans le manuel). HW4 et plus. Marge de vitesse max.",
       "texte": [
-        "approbation de changements au système d'aide à la conduite Tesla. Nouveau nom affiché : Tesla Assisted Driving (TAD) (remplace « FSD Supervised » à l'écran et dans le manuel). HW4 et plus. Marge de vitesse max réduite de +50 % à +10 %; au démarrage, la marge revient à 0 % et d'autres fonctions liées à la vitesse sont désactivées par défaut. Le conducteur reste responsable; le type approval existant demeure valide. Neuf États membres déjà informés (Belgique, Croatie, Tchéquie, Danemark, Estonie, Lettonie, Lituanie, Slovaquie, Slovénie). Processus UE (TCMV) toujours en cours, confidentiel. Aucun impact au Canada : le FSD au Canada reste « Supervised », niveau 2. RDW, 3 nov. · Electrek, 3 nov."
+        "Approbation de changements au système d'aide à la conduite Tesla. Nouveau nom affiché : Tesla Assisted Driving (TAD) (remplace « FSD Supervised » à l'écran et dans le manuel). HW4 et plus. Marge de vitesse max réduite de +50 % à +10 %; au démarrage, la marge revient à 0 % et d'autres fonctions liées à la vitesse sont désactivées par défaut. Le conducteur reste responsable; le type approval existant demeure valide. Neuf États membres déjà informés (Belgique, Croatie, Tchéquie, Danemark, Estonie, Lettonie, Lituanie, Slovaquie, Slovénie). Processus UE (TCMV) toujours en cours, confidentiel. Aucun impact au Canada : le FSD au Canada reste « Supervised », niveau 2. RDW, 3 nov. · Electrek, 3 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -94,9 +94,9 @@
     {
       "section": "Tesla et FSD",
       "titre": "Relais d'un témoignage FSD (Alex Tabarrok) le 3 nov",
-      "chapo": "à 12 h 44 HNE; pas de donnée de flotte ni de nouvelle build.",
+      "chapo": "À 12 h 44 HNE; pas de donnée de flotte ni de nouvelle build.",
       "texte": [
-        "à 12 h 44 HNE; pas de donnée de flotte ni de nouvelle build. @Tesla, 3 nov."
+        "@Tesla, 3 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -115,7 +115,7 @@
       "titre": "Aucune nouvelle ville dans la fenêtre",
       "chapo": "Fort Worth (ouvert le 2 nov., hors fenêtre) reste la dernière expansion; @robotaxi n'a publié qu'un post mineur le 4 nov.",
       "texte": [
-        "Fort Worth (ouvert le 2 nov., hors fenêtre) reste la dernière expansion; @robotaxi n'a publié qu'un post mineur le 4 nov. (fonctionnalité sièges Model Y). @robotaxi, 4 nov., 18 h 24 HNE"
+        "(fonctionnalité sièges Model Y). @robotaxi, 4 nov., 18 h 24 HNE"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -137,9 +137,9 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "Tournée Cybercab Europe démarre aujourd'hui 5 nov",
-      "chapo": "à Auto Zürich (jusqu'au 8), puis 11 autres arrêts dans 9 pays jusqu'à Bruxelles (8–17 janv.) et Vienne (14–17 janv.).",
+      "chapo": "À Auto Zürich (jusqu'au 8), puis 11 autres arrêts dans 9 pays jusqu'à Bruxelles (8–17 janv.) et Vienne (14–17 janv.).",
       "texte": [
-        "à Auto Zürich (jusqu'au 8), puis 11 autres arrêts dans 9 pays jusqu'à Bruxelles (8–17 janv.) et Vienne (14–17 janv.). Exposition seulement; aucun trajet public, aucune vente, aucun calendrier Robotaxi Europe. Aucune tournée canadienne. La cible Cybercab à Dallas en novembre tient toujours, sans date précise de Tesla dans la fenêtre. TeslaNorth / NotATeslaApp, annonce du 2 nov."
+        "Exposition seulement; aucun trajet public, aucune vente, aucun calendrier Robotaxi Europe. Aucune tournée canadienne. La cible Cybercab à Dallas en novembre tient toujours, sans date précise de Tesla dans la fenêtre. TeslaNorth / NotATeslaApp, annonce du 2 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -184,7 +184,7 @@
       "titre": "Aucune ouverture Supercharger au Canada dans la fenêtre. @TeslaCharging a annoncé",
       "chapo": "Oberkrämer (Allemagne, 4 bornes, 3 nov.); Castaic CA (12), Santa Ana CA (16, 4 nov.); Petaling Jaya (Malaisie, 4) et Tampines Mall Singapour (4, 5 nov.).",
       "texte": [
-        "Oberkrämer (Allemagne, 4 bornes, 3 nov.); Castaic CA (12), Santa Ana CA (16, 4 nov.); Petaling Jaya (Malaisie, 4) et Tampines Mall Singapour (4, 5 nov.). @TeslaCharging"
+        "@TeslaCharging"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -214,7 +214,7 @@
       "titre": "Chantiers Québec toujours actifs selon le bilan canadien d'octobre publié le 2 nov. (juste avant la fenêtre)",
       "chapo": "Montréal–Saint-Léonard (Jean-Talon Est, 12 V4 / 325 kW), Deschambault (16 V4 / 325 kW), plus Brownsburg listé en construction.",
       "texte": [
-        "Montréal–Saint-Léonard (Jean-Talon Est, 12 V4 / 325 kW), Deschambault (16 V4 / 325 kW), plus Brownsburg listé en construction. Aucune date d'ouverture officielle. Saint-Léonard est un chantier de l'est de Montréal. EVcharts, bilan octobre, 2 nov."
+        "Aucune date d'ouverture officielle. Saint-Léonard est un chantier de l'est de Montréal. EVcharts, bilan octobre, 2 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -225,20 +225,15 @@
           "nom": "EVcharts, bilan",
           "url": "https://evcharts.com/2026/11/02/canadian-supercharger-network-update-october-2026/",
           "date": "2026-11-05"
-        },
-        {
-          "nom": "octobre, 2 nov.",
-          "url": "https://evcharts.com/2026/11/02/canadian-supercharger-network-update-october-2026/",
-          "date": "2026-11-05"
         }
       ]
     },
     {
       "section": "Bourse et entreprise",
-      "titre": "à 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov",
-      "chapo": "à 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov.",
+      "titre": "À 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov",
+      "chapo": "À 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov. à 385,19 $ US (−3,34 %; haut 392,04 $, bas 375,50 $; ~47,7 M). Préouverture 5 nov. vers 378,91 $ US (−1,63 %). Yahoo Finance, 5 nov.",
       "texte": [
-        "à 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov. à 385,19 $ US (−3,34 %; haut 392,04 $, bas 375,50 $; ~47,7 M). Préouverture 5 nov. vers 378,91 $ US (−1,63 %). Yahoo Finance, 5 nov."
+        "À 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov. à 385,19 $ US (−3,34 %; haut 392,04 $, bas 375,50 $; ~47,7 M). Préouverture 5 nov. vers 378,91 $ US (−1,63 %). Yahoo Finance, 5 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -260,7 +255,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "141,31 $ US (+3,62 %); 4 nov",
-      "chapo": "141,31 $ US (+3,62 %); 4 nov.",
+      "chapo": "141,31 $ US (+3,62 %); 4 nov. 135,92 $ US (−3,81 %; haut 140,50 $, bas 133,14 $; ~135 M d'actions). Préouverture 5 nov. vers 134,54 $ US. StockAnalysis, SPCX",
       "texte": [
         "141,31 $ US (+3,62 %); 4 nov. 135,92 $ US (−3,81 %; haut 140,50 $, bas 133,14 $; ~135 M d'actions). Préouverture 5 nov. vers 134,54 $ US. StockAnalysis, SPCX"
       ],
@@ -283,10 +278,10 @@
     },
     {
       "section": "Bourse et entreprise",
-      "titre": "est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la",
-      "chapo": "est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la crainte d'un resserrement réglementaire pour les sociétés de Musk.",
+      "titre": "Est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la",
+      "chapo": "Est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la crainte d'un resserrement réglementaire pour les sociétés de Musk.",
       "texte": [
-        "est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la crainte d'un resserrement réglementaire pour les sociétés de Musk. Corrélation boursière observée, causalité non établie. Résumé X, 4–5 nov."
+        "Corrélation boursière observée, causalité non établie. Résumé X, 4–5 nov."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -302,10 +297,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "appels téléphoniques et shopping mis de l'avant",
-      "chapo": "appels téléphoniques et shopping mis de l'avant.",
+      "titre": "Appels téléphoniques et shopping mis de l'avant",
+      "chapo": "Appels téléphoniques et shopping mis de l'avant. Le 4 nov. à 10 h 00 HNE : « Grok Bot will research purchase ideas, bring back a selection, order them, track the purchases and return anything you don't want ». Le 5.",
       "texte": [
-        "appels téléphoniques et shopping mis de l'avant. Le 4 nov. à 10 h 00 HNE : « Grok Bot will research purchase ideas, bring back a selection, order them, track the purchases and return anything you don't want ». Le 5 nov. à 2 h 59 HNE : « Grok Bot can call your dentist on the phone! ». Relais intensifs de démos utilisateurs (cartes/pages, appels avec question midcall, usage ~0,2 % pour un appel de 85 s selon un témoignage). @elonmusk, 4 nov. 10 h · @elonmusk, 5 nov. 2 h 59"
+        "Appels téléphoniques et shopping mis de l'avant. Le 4 nov. à 10 h 00 HNE : « Grok Bot will research purchase ideas, bring back a selection, order them, track the purchases and return anything you don't want ». Le 5 nov. à 2 h 59 HNE : « Grok Bot can call your dentist on the phone! ». Relais intensifs de démos utilisateurs (cartes/pages, appels avec question midcall, usage ~0,2 % pour un appel de 85 s selon un témoignage). @elonmusk, 4 nov. 10 h · @elonmusk, 5 nov. 2 h 59"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -328,11 +323,6 @@
           "date": "2026-11-05"
         },
         {
-          "nom": "@elonmusk,",
-          "url": "https://x.com/elonmusk/status/2118251808179323102",
-          "date": "2026-11-05"
-        },
-        {
           "nom": "4 nov.",
           "url": "https://theijf.org/article/federal-contract-with-starlink-increased-more-than-ten-fold-could-run-until-2029",
           "date": "2026-11-05"
@@ -344,7 +334,7 @@
       "titre": "Starlink Mobile × Qualcomm (4 nov.)",
       "chapo": "SpaceX sélectionne les plateformes Dragonwing (QRU100 / QDU100 + logiciel L1) pour les stations de base 5G terrestres du réseau Starlink Mobile aux É.-U.",
       "texte": [
-        "SpaceX sélectionne les plateformes Dragonwing (QRU100 / QDU100 + logiciel L1) pour les stations de base 5G terrestres du réseau Starlink Mobile aux É.-U. Déploiement prévu à partir de 2027; entente pluriannuelle, dizaines de milliers de sites évoqués; termes financiers non divulgués. Qualcomm décrit ça comme sa plus grande initiative 5G à ce jour. Complète le spectre acquis en octobre et les pourparlers Boost Mobile (toujours non confirmés). Marché américain seulement. @Starlink, 4 nov., 8 h 32 HNE · Qualcomm, communiqué, 4 nov. · CNBC, 4 nov., 8 h 30 HNE"
+        "Déploiement prévu à partir de 2027; entente pluriannuelle, dizaines de milliers de sites évoqués; termes financiers non divulgués. Qualcomm décrit ça comme sa plus grande initiative 5G à ce jour. Complète le spectre acquis en octobre et les pourparlers Boost Mobile (toujours non confirmés). Marché américain seulement. @Starlink, 4 nov., 8 h 32 HNE · Qualcomm, communiqué, 4 nov. · CNBC, 4 nov., 8 h 30 HNE"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -363,11 +353,6 @@
         },
         {
           "nom": "communiqué, 4 nov.",
-          "url": "https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi",
-          "date": "2026-11-05"
-        },
-        {
-          "nom": "Qualcomm,",
           "url": "https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi",
           "date": "2026-11-05"
         },
@@ -391,9 +376,9 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Mise à niveau gratuite de l'antenne pour les tout premiers clients Starlink encore sur kit Gen1",
-      "chapo": "nouveau kit Standard, montage gratuit, installation gratuite optionnelle, sur invitation par courriel.",
+      "chapo": "Nouveau kit Standard, montage gratuit, installation gratuite optionnelle, sur invitation par courriel.",
       "texte": [
-        "nouveau kit Standard, montage gratuit, installation gratuite optionnelle, sur invitation par courriel. Musk le 4 nov. à 10 h 02 HNE : « Free new dish for all early Starlink customers ». Ne touche pas le Mini/Roam. @elonmusk, 4 nov. · Sawyer Merritt / article support Starlink"
+        "Musk le 4 nov. à 10 h 02 HNE : « Free new dish for all early Starlink customers ». Ne touche pas le Mini. @elonmusk, 4 nov. · Sawyer Merritt / article support Starlink"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -417,11 +402,6 @@
         },
         {
           "nom": "Starlink",
-          "url": "https://x.com/SawyerMerritt/status/2117745806996340890",
-          "date": "2026-11-05"
-        },
-        {
-          "nom": "Starlink",
           "url": "https://www.starlink.com/ca/service-plans",
           "date": "2026-11-05"
         },
@@ -437,7 +417,7 @@
       "titre": "Contrat fédéral canadien Starlink",
       "chapo": "Shared Services Canada / SpaceX Canada Corp.",
       "texte": [
-        "Shared Services Canada / SpaceX Canada Corp. désormais à 28 941 731 $ CA (était 2,26 M$ CA à la signature en nov. 2023). Plus grosse hausse : +17,2 M$ CA au T4 2025-26. Échéance actuelle : 31 mars 2027, avec possibilité d'extensions jusqu'en 2029 selon les analyses. Aucun détail public sur les forfaits ou les ministères utilisateurs. Contexte politique : le premier ministre Carney a dit le 30 oct. ne pas vouloir « accrocher » les défenses canadiennes à ce système. Investigative Journalism Foundation, 4 nov. · TeslaNorth, 4 nov."
+        "Désormais à 28 941 731 $ CA (était 2,26 M$ CA à la signature en nov. 2023). Plus grosse hausse : +17,2 M$ CA au T4 2025-26. Échéance actuelle : 31 mars 2027, avec possibilité d'extensions jusqu'en 2029 selon les analyses. Aucun détail public sur les forfaits ou les ministères utilisateurs. Contexte politique : le premier ministre Carney a dit le 30 oct. ne pas vouloir « accrocher » les défenses canadiennes à ce système. Investigative Journalism Foundation, 4 nov. · TeslaNorth, 4 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -463,25 +443,15 @@
           "nom": "Starlink",
           "url": "https://www.starlink.com/ca/service-plans",
           "date": "2026-11-05"
-        },
-        {
-          "nom": "4 nov.",
-          "url": "https://theijf.org/article/federal-contract-with-starlink-increased-more-than-ten-fold-could-run-until-2029",
-          "date": "2026-11-05"
-        },
-        {
-          "nom": "Canada",
-          "url": "https://www.starlink.com/ca/service-plans",
-          "date": "2026-11-05"
         }
       ]
     },
     {
       "section": "SpaceX et Starlink",
       "titre": "USSF-432 (Falcon 9, Vandenberg SLC-4E)",
-      "chapo": "reporté; cible officielle SpaceX désormais vendredi 6 nov., fenêtre 19 h 46–23 h 46 HNE (16 h 46–20 h 46 PT), backup 7 nov.",
+      "chapo": "Reporté; cible officielle SpaceX désormais vendredi 6 nov., fenêtre 19 h 46–23 h 46 HNE (16 h 46–20 h 46 PT), backup 7 nov.",
       "texte": [
-        "reporté; cible officielle SpaceX désormais vendredi 6 nov., fenêtre 19 h 46–23 h 46 HNE (16 h 46–20 h 46 PT), backup 7 nov. 8e vol du booster; atterrissage droneship OCISLY. @SpaceX page USSF-432"
+        "8e vol du booster; atterrissage droneship OCISLY. @SpaceX page USSF-432"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -497,10 +467,10 @@
     },
     {
       "section": "SpaceX et Starlink",
-      "titre": "toujours aucune date officielle SpaceX",
-      "chapo": "toujours aucune date officielle SpaceX.",
+      "titre": "Toujours aucune date officielle SpaceX",
+      "chapo": "Toujours aucune date officielle SpaceX. NET 12 nov. (données de planification CADENA / FAA) vs 8 nov. encore cité par certains trackers. Licence FAA pour retour au site et double capture non émise. Historique des.",
       "texte": [
-        "toujours aucune date officielle SpaceX. NET 12 nov. (données de planification CADENA / FAA) vs 8 nov. encore cité par certains trackers. Licence FAA pour retour au site et double capture non émise. Historique des délais : « 4 à 6 semaines » (10 oct.), « avant Thanksgiving » (26 nov.), « le mois prochain » (20 oct.). Les deux étages ont fait leur static fire (B22 le 25 oct., S42 le 27 oct.). SpaceX France, 4 nov. · Wikipedia Flight 15"
+        "Toujours aucune date officielle SpaceX. NET 12 nov. (données de planification CADENA / FAA) vs 8 nov. encore cité par certains trackers. Licence FAA pour retour au site et double capture non émise. Historique des délais : « 4 à 6 semaines » (10 oct.), « avant Thanksgiving » (26 nov.), « le mois prochain » (20 oct.). Les deux étages ont fait leur static fire (B22 le 25 oct., S42 le 27 oct.). SpaceX France, 4 nov. · Wikipedia Flight 15"
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -530,7 +500,7 @@
       "titre": "0 post dans la fenêtre. Air Tahiti Nui signe pour Starlink sur sa flotte 787-9 (3 nov.). @Starlink, 3",
       "chapo": "0 post dans la fenêtre.",
       "texte": [
-        "0 post dans la fenêtre. Air Tahiti Nui signe pour Starlink sur sa flotte 787-9 (3 nov.). @Starlink, 3 nov."
+        "Air Tahiti Nui signe pour Starlink sur sa flotte 787-9 (3 nov.). @Starlink, 3 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -556,10 +526,10 @@
     },
     {
       "section": "SpaceX et Starlink",
-      "titre": "Starlink Mini et Roam au Canada",
-      "chapo": "aucun changement de prix ni de forfait dans la fenêtre.",
+      "titre": "Starlink Mini au Canada",
+      "chapo": "Aucun changement de prix ni de forfait dans la fenêtre.",
       "texte": [
-        "aucun changement de prix ni de forfait dans la fenêtre. Starlink Canada"
+        "Starlink Canada"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -573,11 +543,6 @@
         },
         {
           "nom": "Starlink",
-          "url": "https://www.starlink.com/ca/service-plans",
-          "date": "2026-11-05"
-        },
-        {
-          "nom": "Canada",
           "url": "https://www.starlink.com/ca/service-plans",
           "date": "2026-11-05"
         }
@@ -605,9 +570,10 @@
         "certitude": "fait_confirme"
       },
       {
-        "texte": "Pour le Starlink Mini au Canada Roam : aucun changement de forfait; l'upgrade gratuit Gen1→Standard ne s'applique pas au Mini; le contrat fédéral à ~29 M$ CA et le partenariat Qualcomm/Starlink Mobile sont des dossiers É.-U.",
+        "texte": "Pour le Starlink Mini au Canada : aucun changement de forfait; l'upgrade gratuit Gen1→Standard ne s'applique pas au Mini; le contrat fédéral à ~29 M$ CA et le partenariat Qualcomm/Starlink Mobile sont des dossiers É.-U.",
         "certitude": "fait_confirme"
       }
     ]
-  }
+  },
+  "titreCourt": "Build 2026.38.5.12, même FSD v14.3.13"
 }

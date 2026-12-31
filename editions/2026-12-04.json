@@ -15,9 +15,9 @@
   "manchette": {
     "section": "À la une",
     "titre": "À l'assemblée, aucun accord de fusion Tesla–SpaceX n'est conclu",
-    "chapo": "à l'assemblée du 3 déc., la présidente Robyn Denholm dit qu'aucun accord n'est conclu (« we cannot guarantee that we will »). CNBC (sources) : les deux camps visent une annonce avant Noël. TSLA : 410,65 $ US à la clôture du 4 déc., −3,3…",
+    "chapo": "À l'assemblée du 3 déc., la présidente Robyn Denholm dit qu'aucun accord n'est conclu (« we cannot guarantee that we will »). CNBC (sources) : les deux camps visent une annonce avant Noël. TSLA : 410,65 $ US à la clôture du 4 déc., −3,3",
     "texte": [
-      "à l'assemblée du 3 déc., la présidente Robyn Denholm dit qu'aucun accord n'est conclu (« we cannot guarantee that we will »). CNBC (sources) : les deux camps visent une annonce avant Noël. TSLA : 410,65 $ US à la clôture du 4 déc., −3,3 % sur la journée."
+      "% sur la journée."
     ],
     "certitude": "rumeur_non_confirme",
     "regions": [
@@ -57,7 +57,7 @@
       "titre": "FSD v15.0.2 (2026.38.6.12) est sorti le 2 déc. Teslascope (consulté le 4 déc., ~17 h HNE)",
       "chapo": "7 installs (3 le 3 déc., 4 le 4 déc.), 100 % Model Y AI4, 100 % É.-U., tous venant de 2026.38.6.11.",
       "texte": [
-        "7 installs (3 le 3 déc., 4 le 4 déc.), 100 % Model Y AI4, 100 % É.-U., tous venant de 2026.38.6.11. v15.0.1 reste à 31 installs (dernier install le 27 nov.). Distribution v15 : < 1 % de la flotte suivie. Notes de version identiques à v15.0.1 selon Tesla Oracle et Not a Tesla App (encodeur de vision partagé FSD/ Robotaxi/Optimus, « 25x » sur le taux d'intervention critique, Reality View, choix d'options d'arrivée). Toujours aucune Model 3 ni auto canadienne confirmée dans Teslascope. Pourquoi c'est significatif : le canal v15 avance par petits pas (2 builds en 2 semaines) sans élargir le modèle ou le pays. Teslascope, 2026.38.6.12, 4 déc. · Teslascope, 2026.38.6.11, 4 déc. · Teslascope, liste, 4 déc."
+        "V15.0.1 reste à 31 installs (dernier install le 27 nov.). Distribution v15 : < 1 % de la flotte suivie. Notes de version identiques à v15.0.1 selon Tesla Oracle et Not a Tesla App (encodeur de vision partagé FSD/ Robotaxi/Optimus, « 25x » sur le taux d'intervention critique, Reality View, choix d'options d'arrivée). Toujours aucune Model 3 ni auto canadienne confirmée dans Teslascope. Pourquoi c'est significatif : le canal v15 avance par petits pas (2 builds en 2 semaines) sans élargir le modèle ou le pays. Teslascope, 2026.38.6.12, 4 déc. · Teslascope, 2026.38.6.11, 4 déc. · Teslascope, liste, 4 déc."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -94,10 +94,10 @@
     },
     {
       "section": "Tesla et FSD",
-      "titre": "Après qu'un ingénieur FSD a évoqué d'autres améliorations de stationnement dans la prochaine version, Elon écrit que la mise à jour sera «…",
+      "titre": "Après qu'un ingénieur FSD a évoqué d'autres améliorations de stationnement dans la prochaine version, Elon écrit que la mise à jour sera «",
       "chapo": "Aucun jour, aucun modèle précisé.",
       "texte": [
-        "Aucun jour, aucun modèle précisé. Historique des délais d'Elon sur v15 : « wide release next month » (21 nov.), puis « Holiday Update » ; aucune date ferme depuis. Tesla Oracle (3 déc.) juge qu'il faudra « another week or so » pour un déploiement plus large aux É.-U. et au Canada ; c'est son interprétation, non une annonce de Tesla. Not a Tesla App, 2 déc. · Tesla Oracle, 3 déc."
+        "Historique des délais d'Elon sur v15 : « wide release next month » (21 nov.), puis « Holiday Update » ; aucune date ferme depuis. Tesla Oracle (3 déc.) juge qu'il faudra « another week or so » pour un déploiement plus large aux É.-U. et au Canada ; c'est son interprétation, non une annonce de Tesla. Not a Tesla App, 2 déc. · Tesla Oracle, 3 déc."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -127,7 +127,7 @@
       "titre": "2026.44.3.2 (sortie le 2 déc.)",
       "chapo": "Pays des installs Teslascope : É.-U.",
       "texte": [
-        "Pays des installs Teslascope : É.-U. 22,45 %, R.-U. 14,29 %, Allemagne 12,24 %, Suisse 10,20 %, Canada non listé dans les premiers rangs. Contenu : FSD v14.3.13 pour HW4 (dont Model 3), v14.3 Lite pour HW3, préconditionnement manuel de la batterie et détection de présence de l'utilisateur. 2026.44.3.1 monte à 126 installs (Teslascope, 3,5 % de la flotte) ; 2026.44.1 reste à 16,7 %, dont 5,07 % au Canada. Teslascope, 2026.44.3.2, 4 déc. · Not a Tesla App, notes 2026.44.3.2 · Teslascope, 2026.44.3.1, 4 déc."
+        "22,45 %, R.-U. 14,29 %, Allemagne 12,24 %, Suisse 10,20 %, Canada non listé dans les premiers rangs. Contenu : FSD v14.3.13 pour HW4 (dont Model 3), v14.3 Lite pour HW3, préconditionnement manuel de la batterie et détection de présence de l'utilisateur. 2026.44.3.1 monte à 126 installs (Teslascope, 3,5 % de la flotte) ; 2026.44.1 reste à 16,7 %, dont 5,07 % au Canada. Teslascope, 2026.44.3.2, 4 déc. · Not a Tesla App, notes 2026.44.3.2 · Teslascope, 2026.44.3.1, 4 déc."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -163,7 +163,7 @@
       "titre": "1,7 million de clients ont payé ou sont abonnés à FSD (Supervised) ; v15 « 25x improved critical intervention",
       "chapo": "1,7 million de clients ont payé ou sont abonnés à FSD (Supervised) ; v15 « 25x improved critical intervention rate » ; FSD disponible dans « 25 % des pays » d'Europe.",
       "texte": [
-        "1,7 million de clients ont payé ou sont abonnés à FSD (Supervised) ; v15 « 25x improved critical intervention rate » ; FSD disponible dans « 25 % des pays » d'Europe. Elon : FSD « sept fois plus sûr » que la conduite manuelle, « 99 % confiant » que le FSD non supervisé fonctionnera partout sur Terre l'an prochain, l'approbation gouvernementale étant la seule limite ; FSD pour HW3 : transfert de licence vers une nouvelle auto confirmé (« Yes »). Rappel historique : les promesses d'autonomie non supervisée d'Elon ont glissé année après année ; la cible 2027 est une annonce, pas un fait. @Tesla, 3 déc., 16 h 33 · @Tesla, 3 déc., 16 h 34 · Not a Tesla App, 4 déc."
+        "Elon : FSD « sept fois plus sûr » que la conduite manuelle, « 99 % confiant » que le FSD non supervisé fonctionnera partout sur Terre l'an prochain, l'approbation gouvernementale étant la seule limite ; FSD pour HW3 : transfert de licence vers une nouvelle auto confirmé (« Yes »). Rappel historique : les promesses d'autonomie non supervisée d'Elon ont glissé année après année ; la cible 2027 est une annonce, pas un fait. @Tesla, 3 déc., 16 h 33 · @Tesla, 3 déc., 16 h 34 · Not a Tesla App, 4 déc."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -184,16 +184,6 @@
           "nom": "Not a Tesla App, 4 déc.",
           "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
           "date": "2026-12-04"
-        },
-        {
-          "nom": "Not a Tesla",
-          "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-          "date": "2026-12-04"
-        },
-        {
-          "nom": "App, 4 déc.",
-          "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -202,7 +192,7 @@
       "titre": "Prix FSD (Supervised) au Canada inchangé",
       "chapo": "99 $ CA/mois (page Tesla Canada, support : abonnement résiliable, non prorata).",
       "texte": [
-        "99 $ CA/mois (page Tesla Canada, support : abonnement résiliable, non prorata). La page tesla.com/en_ca/fsd a refusé la requête automatisée ; confirmation via la page de support et une recherche du 4 déc. Tesla Canada, support FSD"
+        "La page tesla.com/en_ca/fsd a refusé la requête automatisée ; confirmation via la page de support et une recherche du 4 déc. Tesla Canada, support FSD"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -218,10 +208,10 @@
     },
     {
       "section": "Tesla et FSD",
-      "titre": "Tesla aurait abandonné la puce AI4.5 pour des problèmes de bande passante mémoire ; le plan serait d'adapter AI5/AI6 aux véhicules, sans décision…",
+      "titre": "Tesla aurait abandonné la puce AI4.5 pour des problèmes de bande passante mémoire ; le plan serait d'adapter AI5/AI6 aux véhicules, sans décision",
       "chapo": "Elon avait dit en novembre avoir réduit l'AI4.5 de 32 à 24 Go.",
       "texte": [
-        "Elon avait dit en novembre avoir réduit l'AI4.5 de 32 à 24 Go. À l'assemblée, Elon dit que les autos restent sur AI4 pour l'instant, que le logiciel y est environ 10 fois plus efficace qu'au début de l'an dernier (« start of last year », selon Not a Tesla App), et que l'AI4 sera remplacé par AI5 « plusieurs années » plus tard. Reuters via Investing.com, 2 déc."
+        "À l'assemblée, Elon dit que les autos restent sur AI4 pour l'instant, que le logiciel y est environ 10 fois plus efficace qu'au début de l'an dernier (« start of last year », selon Not a Tesla App), et que l'AI4 sera remplacé par AI5 « plusieurs années » plus tard. Reuters via Investing.com, 2 déc."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -245,7 +235,7 @@
       "titre": "La France votera en faveur de Tesla Assisted Driving (exFSD Supervised) au TCMV du 15 déc",
       "chapo": "(point 4, « with possible vote », 10 h 40–11 h 10 à Bruxelles), annonce du ministre des Transports Philippe Tabarot le 4 déc.",
       "texte": [
-        "(point 4, « with possible vote », 10 h 40–11 h 10 à Bruxelles), annonce du ministre des Transports Philippe Tabarot le 4 déc. Raisons : essais UTAC en août–sept. et corrections de Tesla (limites de vitesse, surveillance du conducteur, code de la route français, cartographie), validées par le RDW. Le vote exige 15 États sur 27 et 65 % de la population ; 12 États l'ont déjà reconnu (28,6–28,7 %). iTransports calcule 13 États / 43,9 % avec la France (ESTIMATION d'iTransports, non vérifiée de mon côté) : il manque encore l'Allemagne (18,5 %) ou l'Espagne ou la Pologne, plus un État. Le comité n'a pas voté à ses deux réunions précédentes (dont le 6 oct.) : historique de report à garder en tête. Elon a dit à l'assemblée espérer l'approbation de l'UE « ce moisci ». Reuters via Yahoo, 4 déc. · iTransports, 4 déc. · Agenda TCMV, 24 nov."
+        "Raisons : essais UTAC en août–sept. et corrections de Tesla (limites de vitesse, surveillance du conducteur, code de la route français, cartographie), validées par le RDW. Le vote exige 15 États sur 27 et 65 % de la population ; 12 États l'ont déjà reconnu (28,6–28,7 %). iTransports calcule 13 États / 43,9 % avec la France (ESTIMATION d'iTransports, non vérifiée de mon côté) : il manque encore l'Allemagne (18,5 %) ou l'Espagne ou la Pologne, plus un État. Le comité n'a pas voté à ses deux réunions précédentes (dont le 6 oct.) : historique de report à garder en tête. Elon a dit à l'assemblée espérer l'approbation de l'UE « ce moisci ». Reuters via Yahoo, 4 déc. · iTransports, 4 déc. · Agenda TCMV, 24 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -272,9 +262,9 @@
     {
       "section": "Tesla et FSD",
       "titre": "Chine : Tesla a commencé le 4 déc",
-      "chapo": "à pousser « Tesla Assisted Driving » (basé sur FSD v14, mains sur le volant, pas de péages) aux propriétaires AI4/HW4, forfait de 64 000 ¥ ; activation annoncée en 2 à 6 semaines.",
+      "chapo": "À pousser « Tesla Assisted Driving » (basé sur FSD v14, mains sur le volant, pas de péages) aux propriétaires AI4/HW4, forfait de 64 000 ¥ ; activation annoncée en 2 à 6 semaines.",
       "texte": [
-        "à pousser « Tesla Assisted Driving » (basé sur FSD v14, mains sur le volant, pas de péages) aux propriétaires AI4/HW4, forfait de 64 000 ¥ ; activation annoncée en 2 à 6 semaines. Electrek parle d'approbation « partielle ». Pertinence Canada : aucune annonce pour le Canada ; c'est le marché le plus souvent cité pour la fusion (voir §3). CarNewsChina, 4 déc. · Electrek, 4 déc."
+        "Electrek parle d'approbation « partielle ». Pertinence Canada : aucune annonce pour le Canada ; c'est le marché le plus souvent cité pour la fusion (voir §3). CarNewsChina, 4 déc. · Electrek, 4 déc."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -299,7 +289,7 @@
       "titre": "Clôtures TSLA (Yahoo Finance)",
       "chapo": "424,46 $ US (1ᵉʳ déc.), 424,59 (2 déc.), 424,76 (3 déc.), 410,65 $ US (4 déc., −3,32 %).",
       "texte": [
-        "424,46 $ US (1ᵉʳ déc.), 424,59 (2 déc.), 424,76 (3 déc.), 410,65 $ US (4 déc., −3,32 %). ESTIMATION : +2,7 % depuis la clôture de 400,00 du 27 nov. ; −3,2 % depuis la clôture du 1ᵉʳ déc. Yahoo attribue la baisse du 4 déc. à l'absence d'accord annoncé (le titre avait gagné ~11 % en une semaine sur l'espoir d'une fusion) ; les reportages mentionnent aussi la nouvelle AI4.5 et un repli technologique général, sans pouvoir isoler la cause : attribution non établie. Yahoo Finance, TSLA, 4 déc. · Yahoo Finance, 4 déc., 11 h 18 HNE"
+        "ESTIMATION : +2,7 % depuis la clôture de 400,00 du 27 nov. ; −3,2 % depuis la clôture du 1ᵉʳ déc. Yahoo attribue la baisse du 4 déc. à l'absence d'accord annoncé (le titre avait gagné ~11 % en une semaine sur l'espoir d'une fusion) ; les reportages mentionnent aussi la nouvelle AI4.5 et un repli technologique général, sans pouvoir isoler la cause : attribution non établie. Yahoo Finance, TSLA, 4 déc. · Yahoo Finance, 4 déc., 11 h 18 HNE"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -323,7 +313,7 @@
       "titre": "Résultats de l'assemblée (8-K du 3 déc.)",
       "chapo": "Musk réélu (2 778,8 M pour / 127,9 M contre), Denholm (2 194,5 M / 709,7 M, soit environ 24 % de contre : le plus faible appui des trois), Straubel (2 719,5 M / 186,0 M).",
       "texte": [
-        "Musk réélu (2 778,8 M pour / 127,9 M contre), Denholm (2 194,5 M / 709,7 M, soit environ 24 % de contre : le plus faible appui des trois), Straubel (2 719,5 M / 186,0 M). Rémunération consultative approuvée (2 514,2 M / 388,1 M). PwC ratifié (3 189,5 M / 93,5 M). Pas de proposition d'actionnaires ni de vote de fusion. SEC, 8-K Tesla, 3 déc."
+        "Rémunération consultative approuvée (2 514,2 M / 388,1 M). PwC ratifié (3 189,5 M / 93,5 M). Pas de proposition d'actionnaires ni de vote de fusion. SEC, 8-K Tesla, 3 déc."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -339,10 +329,10 @@
     },
     {
       "section": "Bourse et entreprise",
-      "titre": "le comité spécial « fait des progrès », mais « we have not yet reached agreement, and we cannot guarantee",
-      "chapo": "le comité spécial « fait des progrès », mais « we have not yet reached agreement, and we cannot guarantee that we will » ; le sujet n'a pas été discuté ensuite.",
+      "titre": "Le comité spécial « fait des progrès », mais « we have not yet reached agreement, and we cannot guarantee",
+      "chapo": "Le comité spécial « fait des progrès », mais « we have not yet reached agreement, and we cannot guarantee that we will » ; le sujet n'a pas été discuté ensuite.",
       "texte": [
-        "le comité spécial « fait des progrès », mais « we have not yet reached agreement, and we cannot guarantee that we will » ; le sujet n'a pas été discuté ensuite. Reuters via Investing.com, 3 déc. · CNBC, 3 déc., 16 h 36 HNE"
+        "Reuters via Investing.com, 3 déc. · CNBC, 3 déc., 16 h 36 HNE"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -371,7 +361,7 @@
       "titre": "Les comités spéciaux sont en « heated negotiations » et visent une annonce avant Noël",
       "chapo": "Aucun communiqué, aucun dépôt SEC.",
       "texte": [
-        "Aucun communiqué, aucun dépôt SEC. Le 1ᵉʳ déc., le WSJ parlait de « fin d'année ou peu après » : la cible se précise légèrement, sans confirmation de l'une ou l'autre société. Obstacles cités : ratio d'échange (le WSJ évoquait une prime d'environ 20 %, soit un peu moins de 500 $ US par action selon DW), vote d'une majorité des actions en circulation, enjeux de sécurité nationale et Chine. Capitalisations rapportées par CNBC : SpaceX 1,9 billion $ US, Tesla 1,7 billion. Pour départager : CNBC (sources) est plus fiable que les blogues ; Reuters et Tesla confirment seulement l'existence des comités et l'absence d'accord. CNBC, 3 déc. · DW, 3 déc."
+        "Le 1ᵉʳ déc., le WSJ parlait de « fin d'année ou peu après » : la cible se précise légèrement, sans confirmation de l'une ou l'autre société. Obstacles cités : ratio d'échange (le WSJ évoquait une prime d'environ 20 %, soit un peu moins de 500 $ US par action selon DW), vote d'une majorité des actions en circulation, enjeux de sécurité nationale et Chine. Capitalisations rapportées par CNBC : SpaceX 1,9 billion $ US, Tesla 1,7 billion. Pour départager : CNBC (sources) est plus fiable que les blogues ; Reuters et Tesla confirment seulement l'existence des comités et l'absence d'accord. CNBC, 3 déc. · DW, 3 déc."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -393,10 +383,10 @@
     },
     {
       "section": "Bourse et entreprise",
-      "titre": "plus de 1 000 Cybercabs au Texas, flotte à 10 millions de miles autonomes, service dans 8 villes (Austin,",
-      "chapo": "plus de 1 000 Cybercabs au Texas, flotte à 10 millions de miles autonomes, service dans 8 villes (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando) ; Las Vegas et l'Arizona annoncés (aucune date).",
+      "titre": "Plus de 1 000 Cybercabs au Texas, flotte à 10 millions de miles autonomes, service dans 8 villes (Austin)",
+      "chapo": "Plus de 1 000 Cybercabs au Texas, flotte à 10 millions de miles autonomes, service dans 8 villes (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando) ; Las Vegas et l'Arizona annoncés (aucune date).",
       "texte": [
-        "plus de 1 000 Cybercabs au Texas, flotte à 10 millions de miles autonomes, service dans 8 villes (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando) ; Las Vegas et l'Arizona annoncés (aucune date). Premières livraisons de Cybercab à des clients « ce mois-ci » (quelques unités), montée en 2027. Musk : zéro blessé dans la flotte Robotaxi. Cybertruck : « we haven't shut down the line yet » ; Roadster : livraisons en 2028 (promesse déjà glissée à plusieurs reprises). @Tesla, 3 déc., 16 h 36 · Not a Tesla App, 4 déc."
+        "Premières livraisons de Cybercab à des clients « ce mois-ci » (quelques unités), montée en 2027. Musk : zéro blessé dans la flotte Robotaxi. Cybertruck : « we haven't shut down the line yet » ; Roadster : livraisons en 2028 (promesse déjà glissée à plusieurs reprises). @Tesla, 3 déc., 16 h 36 · Not a Tesla App, 4 déc."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -412,25 +402,15 @@
           "nom": "Not a Tesla App, 4 déc.",
           "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
           "date": "2026-12-04"
-        },
-        {
-          "nom": "Not a Tesla",
-          "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-          "date": "2026-12-04"
-        },
-        {
-          "nom": "App, 4 déc.",
-          "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-          "date": "2026-12-04"
         }
       ]
     },
     {
       "section": "xAI et Grok",
-      "titre": "le 1ᵉʳ déc., SpaceX signe le contrat-cadre avec un affilié d'Apollo pour des pods GPU et équipements pour ses",
-      "chapo": "le 1ᵉʳ déc., SpaceX signe le contrat-cadre avec un affilié d'Apollo pour des pods GPU et équipements pour ses centres de données, achat par le bailleur jusqu'à environ 51,3 G$ US, baux d'environ 5 ans par tranches, intérêt moyen pondéré…",
+      "titre": "Le 1ᵉʳ déc., SpaceX signe le contrat-cadre avec un affilié d'Apollo pour des pods GPU et équipements pour ses",
+      "chapo": "Le 1ᵉʳ déc., SpaceX signe le contrat-cadre avec un affilié d'Apollo pour des pods GPU et équipements pour ses centres de données, achat par le bailleur jusqu'à environ 51,3 G$ US, baux d'environ 5 ans par tranches, intérêt moyen pondéré",
       "texte": [
-        "le 1ᵉʳ déc., SpaceX signe le contrat-cadre avec un affilié d'Apollo pour des pods GPU et équipements pour ses centres de données, achat par le bailleur jusqu'à environ 51,3 G$ US, baux d'environ 5 ans par tranches, intérêt moyen pondéré ~8,28 %, loyers de capital attendus d'environ 43,6 G$ US, 15 % payés avant chaque tranche (~7,7 G$ US au total), option d'achat à valeur nominale en fin de bail. Engagement annoncé le 26 oct. Pourquoi c'est significatif : financement hors bilan classique de la capacité de calcul (Colossus, orbite) ; c'est aussi un facteur dans les discussions de ratio d'échange. SEC, 8-K SpaceX, 1er déc."
+        "~8,28 %, loyers de capital attendus d'environ 43,6 G$ US, 15 % payés avant chaque tranche (~7,7 G$ US au total), option d'achat à valeur nominale en fin de bail. Engagement annoncé le 26 oct. Pourquoi c'est significatif : financement hors bilan classique de la capacité de calcul (Colossus, orbite) ; c'est aussi un facteur dans les discussions de ratio d'échange. SEC, 8-K SpaceX, 1er déc."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -446,10 +426,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "le site est à Cochise County (Arizona), près de Bisbee/Cochise (jusqu'à 6 GW, ~747 acres, filiale Tombstone Resources)",
-      "chapo": "le site est à Cochise County (Arizona), près de Bisbee/Cochise (jusqu'à 6 GW, ~747 acres, filiale Tombstone Resources).",
+      "titre": "Le site est à Cochise County (Arizona), près de Bisbee/Cochise (jusqu'à 6 GW, ~747 acres, filiale Tombstone Resources)",
+      "chapo": "Le site est à Cochise County (Arizona), près de Bisbee/Cochise (jusqu'à 6 GW, ~747 acres, filiale Tombstone Resources). Commission de zonage : audience le mer. 9 déc., 14 h (heure de l'Arizona, 16 h HNE), permis.",
       "texte": [
-        "le site est à Cochise County (Arizona), près de Bisbee/Cochise (jusqu'à 6 GW, ~747 acres, filiale Tombstone Resources). Commission de zonage : audience le mer. 9 déc., 14 h (heure de l'Arizona, 16 h HNE), permis SU26-22 ; le personnel du comté recommande l'approbation avec 13 conditions ; la procureure générale de l'Arizona demande d'attendre les revues d'État et fédérales, SpaceX demande de garder la date. Décision finale sauf appel aux superviseurs. (Le site xAI de Southaven, Mississippi, est un dossier distinct.) Tucson Daily Brief, mis à jour le 3 déc., 20 h 28"
+        "Le site est à Cochise County (Arizona), près de Bisbee/Cochise (jusqu'à 6 GW, ~747 acres, filiale Tombstone Resources). Commission de zonage : audience le mer. 9 déc., 14 h (heure de l'Arizona, 16 h HNE), permis SU26-22 ; le personnel du comté recommande l'approbation avec 13 conditions ; la procureure générale de l'Arizona demande d'attendre les revues d'État et fédérales, SpaceX demande de garder la date. Décision finale sauf appel aux superviseurs. (Le site xAI de Southaven, Mississippi, est un dossier distinct.) Tucson Daily Brief, mis à jour le 3 déc., 20 h 28"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -468,7 +448,7 @@
       "titre": "NET 16 déc., d'après une diapositive de planification CADENA du 3 déc. ; SpaceX n'a publié ni fenêtre ni",
       "chapo": "NET 16 déc., d'après une diapositive de planification CADENA du 3 déc.",
       "texte": [
-        "NET 16 déc., d'après une diapositive de planification CADENA du 3 déc. ; SpaceX n'a publié ni fenêtre ni profil de mission. Rappel du vol 15 (13–14 nov., déjà connu) : vaisseau en orbite, 26 Starlink V3 déployés, rattrapage du vaisseau par la tour ; booster non rattrapé (cause de l'arrêt anticipé du boostback « sous enquête »). Tesla North, 3 déc. · SpaceX, vol 15"
+        "SpaceX n'a publié ni fenêtre ni profil de mission. Rappel du vol 15 (13–14 nov., déjà connu) : vaisseau en orbite, 26 Starlink V3 déployés, rattrapage du vaisseau par la tour ; booster non rattrapé (cause de l'arrêt anticipé du boostback « sous enquête »). Tesla North, 3 déc. · SpaceX, vol 15"
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -489,10 +469,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "décollage le 4 déc. à ~7 h 56 HNE depuis le SLC-40 (cible 7 h 55), premier étage récupéré à LZ-40 (post 8 h",
-      "chapo": "décollage le 4 déc.",
+      "titre": "Décollage le 4 déc. à ~7 h 56 HNE depuis le SLC-40 (cible 7 h 55), premier étage récupéré à LZ-40 (post 8 h)",
+      "chapo": "Décollage le 4 déc.",
       "texte": [
-        "décollage le 4 déc. à ~7 h 56 HNE depuis le SLC-40 (cible 7 h 55), premier étage récupéré à LZ-40 (post 8 h 03), déploiement complet confirmé à 9 h 57 HNE. @SpaceX, 4 déc., 6 h 36 · @SpaceX, 4 déc., 9 h 57"
+        "À ~7 h 56 HNE depuis le SLC-40 (cible 7 h 55), premier étage récupéré à LZ-40 (post 8 h 03), déploiement complet confirmé à 9 h 57 HNE. @SpaceX, 4 déc., 6 h 36 · @SpaceX, 4 déc., 9 h 57"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -513,10 +493,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "toujours non sorti au 4 déc. ; les notes de version listent encore Grok 4.7 comme modèle le plus récent, sans",
-      "chapo": "toujours non sorti au 4 déc.",
+      "titre": "Toujours non sorti au 4 déc. ; les notes de version listent encore Grok 4.7 comme modèle le plus récent, sans",
+      "chapo": "Toujours non sorti au 4 déc.",
       "texte": [
-        "toujours non sorti au 4 déc. ; les notes de version listent encore Grok 4.7 comme modèle le plus récent, sans identifiant ni prix. Le « une semaine ou deux » d'Elon (17 nov.) est échu depuis le 1ᵉʳ déc. (3 jours de retard). Ne reprend pas l'historique complet du 1er déc. Notes de version SpaceXSI"
+        "Les notes de version listent encore Grok 4.7 comme modèle le plus récent, sans identifiant ni prix. Le « une semaine ou deux » d'Elon (17 nov.) est échu depuis le 1ᵉʳ déc. (3 jours de retard). Ne reprend pas l'historique complet du 1er déc. Notes de version SpaceXSI"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -527,20 +507,15 @@
           "nom": "version SpaceXSI",
           "url": "https://docs.grok.com/developers/release-notes",
           "date": "2026-12-04"
-        },
-        {
-          "nom": "Notes de",
-          "url": "https://docs.grok.com/developers/release-notes",
-          "date": "2026-12-04"
         }
       ]
     },
     {
       "section": "xAI et Grok",
-      "titre": "le 3 déc., @Starlink ouvre les précommandes du Mini 2 aux clients Residential Max aux É.-U., avec 50 % de",
-      "chapo": "le 3 déc., @Starlink ouvre les précommandes du Mini 2 aux clients Residential Max aux É.-U., avec 50 % de rabais 6 mois pour les nouveaux clients inscrits avant le 26 déc.",
+      "titre": "Le 3 déc., @Starlink ouvre les précommandes du Mini 2 aux clients Residential Max aux É.-U., avec 50 % de",
+      "chapo": "Le 3 déc., @Starlink ouvre les précommandes du Mini 2 aux clients Residential Max aux É.-U., avec 50 % de rabais 6 mois pour les nouveaux clients inscrits avant le 26 déc.",
       "texte": [
-        "le 3 déc., @Starlink ouvre les précommandes du Mini 2 aux clients Residential Max aux É.-U., avec 50 % de rabais 6 mois pour les nouveaux clients inscrits avant le 26 déc. « dans certaines régions ». Toujours ni prix ni date pour le Mini 2 au Canada. Forfaits Roam Canada affichés : 100 Go 75 $, 300 Go 110 $, illimité 200 $ CA/mois (recherche web, non vérifiée sur la page officielle). @Starlink, 3 déc., 14 h 28 · Starlink Canada, forfaits"
+        "« dans certaines régions ». Toujours ni prix ni date pour le Mini 2 au Canada. Forfaits Roam Canada affichés : 100 Go 75 $, 300 Go 110 $, illimité 200 $ CA/mois (recherche web, non vérifiée sur la page officielle). @Starlink, 3 déc., 14 h 28 · Starlink Canada, forfaits"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -565,7 +540,7 @@
       "titre": "« First Neuralink Blindsight implant coming soon »",
       "chapo": "Aucune date ni précision.",
       "texte": [
-        "Aucune date ni précision. Voir §6. @elonmusk, 3 déc."
+        "Voir §6. @elonmusk, 3 déc."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -581,8 +556,8 @@
     },
     {
       "section": "Recharge et énergie",
-      "titre": "+ fait confirmé — Nipawin (Saskatchewan)",
-      "chapo": "Superchargeur ouvert au Co-op Food Store (1511 Highway 35), 8 bornes V4, jusqu'à 325 kW, dont une borne en traversée pour remorques ; 0,47 $/kWh (Tesla), 0,64 $/kWh (non-Tesla, adaptateur NACS).",
+      "titre": "Superchargeur ouvert au Co-op Food Store (1511 Highway 35), 8 bornes V4, jusqu'à 325 kW, dont une borne en traversée pour remorques ; 0,47 $/kWh (Tesla), 0,64 $/kWh (non-Tesla, adaptateur NACS)",
+      "chapo": "Superchargeur ouvert au Co-op Food Store (1511 Highway 35), 8 bornes V4, jusqu'à 325 kW, dont une borne en traversée pour remorques ; 0,47 $/kWh (Tesla), 0,64 $/kWh (non-Tesla, adaptateur NACS). Treizième site de la.",
       "texte": [
         "Superchargeur ouvert au Co-op Food Store (1511 Highway 35), 8 bornes V4, jusqu'à 325 kW, dont une borne en traversée pour remorques ; 0,47 $/kWh (Tesla), 0,64 $/kWh (non-Tesla, adaptateur NACS). Treizième site de la province. Drive Tesla Canada, 2 déc., 15 h 18 HNE"
       ],
@@ -600,20 +575,15 @@
           "nom": "Drive Tesla Canada",
           "url": "https://driveteslacanada.ca/news/tesla-quebec-first-true-v4-supercharger-terrebonne/",
           "date": "2026-12-04"
-        },
-        {
-          "nom": "Drive Tesla",
-          "url": "https://driveteslacanada.ca/news/tesla-supercharger-nipawin-saskatchewan/",
-          "date": "2026-12-04"
         }
       ]
     },
     {
       "section": "Recharge et énergie",
       "titre": "Rabais fédéral EVAP prolongé",
-      "chapo": "Transports Canada maintient 5 000 $ (au lieu de 4 000 $ prévu au 1ᵉʳ janv.",
+      "chapo": "Transports Canada maintient 5 000 $ (au lieu de 4 000 $ prévu au 1ᵉʳ janv. Transports Canada maintient 5 000 $ (au lieu de 4 000 $ prévu au 1ᵉʳ janv. 2027) et 2 500 $ pour les)",
       "texte": [
-        "Transports Canada maintient 5 000 $ (au lieu de 4 000 $ prévu au 1ᵉʳ janv. 2027) et 2 500 $ pour les hybrides rechargeables jusqu'à fin 2027 ; plafond de transaction 50 000 $ ; 1,81 G$ restants sur 2,275 G$ au 1ᵉʳ déc. Seul le Model Y RWD (49 990 $) figure chez Tesla ; délais de commande Model Y de mars à mai 2027. Une Model 3 déjà achetée n'est pas concernée par ce rabais. Drive Tesla Canada, 3 déc., 20 h 52 HNE"
+        "Transports Canada maintient 5 000 $ (au lieu de 4 000 $ prévu au 1ᵉʳ janv. Transports Canada maintient 5 000 $ (au lieu de 4 000 $ prévu au 1ᵉʳ janv. 2027) et 2 500 $ pour les hybrides rechargeables jusqu'à fin 2027 ; plafond de transaction 50 000 $ ; 1,81 G$ restants sur 2,275 G$ au 1ᵉʳ déc. Seul le Model Y RWD (49 990 $) figure chez Tesla ; délais de commande Model Y de mars à mai 2027. Une Model 3 déjà achetée n'est pas concernée par ce rabais. Drive Tesla Canada, 3 déc., 20 h 52 HNE)"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -640,9 +610,9 @@
     {
       "section": "Recharge et énergie",
       "titre": "Rappel, pas de nouveau — Terrebonne V4 (3020 chemin Gascon) et Repentigny",
-      "chapo": "toujours aucune date d'ouverture ; Terrebonne est avancé mais encore clôturé selon les sources trouvées, Repentigny à un stade initial.",
+      "chapo": "Toujours aucune date d'ouverture ; Terrebonne est avancé mais encore clôturé selon les sources trouvées, Repentigny à un stade initial.",
       "texte": [
-        "toujours aucune date d'ouverture ; Terrebonne est avancé mais encore clôturé selon les sources trouvées, Repentigny à un stade initial. Drive Tesla Canada"
+        "Drive Tesla Canada"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -663,10 +633,10 @@
     },
     {
       "section": "Optimus et robotique",
-      "titre": "ligne de Fremont lancée en octobre, objectif à terme 1 million de robots/an ; Optimus « utile » à grande",
-      "chapo": "ligne de Fremont lancée en octobre, objectif à terme 1 million de robots/an ; Optimus « utile » à grande échelle vers T4 2027 ; Elon prévoit qu'Optimus représentera à terme environ 80 % des revenus de Tesla (Robotaxi ~15 %).",
+      "titre": "Ligne de Fremont lancée en octobre, objectif à terme 1 million de robots/an ; Optimus « utile » à grande",
+      "chapo": "Ligne de Fremont lancée en octobre, objectif à terme 1 million de robots/an ; Optimus « utile » à grande échelle vers T4 2027 ; Elon prévoit qu'Optimus représentera à terme environ 80 % des revenus de Tesla (Robotaxi ~15 %).",
       "texte": [
-        "ligne de Fremont lancée en octobre, objectif à terme 1 million de robots/an ; Optimus « utile » à grande échelle vers T4 2027 ; Elon prévoit qu'Optimus représentera à terme environ 80 % des revenus de Tesla (Robotaxi ~15 %). Ce sont des cibles ; les délais d'Optimus ont glissé à plusieurs reprises depuis 2021. Not a Tesla App, 4 déc."
+        "Ce sont des cibles ; les délais d'Optimus ont glissé à plusieurs reprises depuis 2021. Not a Tesla App, 4 déc."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -677,25 +647,15 @@
           "nom": "Not a Tesla App, 4 déc.",
           "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
           "date": "2026-12-04"
-        },
-        {
-          "nom": "Not a Tesla",
-          "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-          "date": "2026-12-04"
-        },
-        {
-          "nom": "App, 4 déc.",
-          "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-          "date": "2026-12-04"
         }
       ]
     },
     {
       "section": "Optimus et robotique",
       "titre": "Terafab (usine de puces à Giga Texas)",
-      "chapo": "mise en service des machines au 1ᵉʳ semestre 2027, premier test de puce vers juin, production en volume visée fin 2028 (Musk disait T3 2028 en octobre selon Reuters : léger glissement apparent, formulations différentes).",
+      "chapo": "Mise en service des machines au 1ᵉʳ semestre 2027, premier test de puce vers juin, production en volume visée fin 2028 (Musk disait T3 2028 en octobre selon Reuters : léger glissement apparent, formulations différentes).",
       "texte": [
-        "mise en service des machines au 1ᵉʳ semestre 2027, premier test de puce vers juin, production en volume visée fin 2028 (Musk disait T3 2028 en octobre selon Reuters : léger glissement apparent, formulations différentes). @Tesla, 3 déc., 16 h 43"
+        "@Tesla, 3 déc., 16 h 43"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -712,10 +672,10 @@
     },
     {
       "section": "Optimus et robotique",
-      "titre": "le 3 et le 4 déc., deux vidéos de participants (dont un patient SLA de l'essai PRIME) ; aucune nouvelle",
-      "chapo": "le 3 et le 4 déc., deux vidéos de participants (dont un patient SLA de l'essai PRIME) ; aucune nouvelle donnée clinique.",
+      "titre": "Le 3 et le 4 déc., deux vidéos de participants (dont un patient SLA de l'essai PRIME) ; aucune nouvelle",
+      "chapo": "Le 3 et le 4 déc., deux vidéos de participants (dont un patient SLA de l'essai PRIME) ; aucune nouvelle donnée clinique.",
       "texte": [
-        "le 3 et le 4 déc., deux vidéos de participants (dont un patient SLA de l'essai PRIME) ; aucune nouvelle donnée clinique. L'implant N1 reste expérimental. The Boring Company : recrute pour Vegas Loop et Music City Loop (1ᵉʳ déc.), rien d'autre. @neuralink, 3 déc., 14 h 32"
+        "L'implant N1 reste expérimental. The Boring Company : recrute pour Vegas Loop et Music City Loop (1ᵉʳ déc.), rien d'autre. @neuralink, 3 déc., 14 h 32"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -759,9 +719,10 @@
         "certitude": "fait_confirme"
       },
       {
-        "texte": "Starlink Mini en Roam : le Mini 2 n'a ni prix ni date au Canada ; les précommandes ouvertes le 3 déc.",
+        "texte": "Starlink Mini au Canada : le Mini 2 n'a ni prix ni date au Canada ; les précommandes ouvertes le 3 déc.",
         "certitude": "fait_confirme"
       }
     ]
-  }
+  },
+  "titreCourt": "Aucun accord de fusion Tesla-SpaceX à l'assemblée"
 }

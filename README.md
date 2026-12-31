@@ -31,6 +31,7 @@ Le numéro, la date et le nom de fichier doivent concorder. Le numéro suit l’
   "nom": "Musk Radar",
   "lieu": "Québec",
   "periode": "du 18 déc. (~17 h) au 22 déc. (~7 h 30), heure de Toronto (HNE)",
+  "titreCourt": "FSD v15.1.3 : 8,4 % de la flotte TeslaFi",
   "tsla": {
     "symbole": "TSLA",
     "prix": 391.54,

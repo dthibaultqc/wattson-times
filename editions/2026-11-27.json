@@ -44,10 +44,10 @@
   "articles": [
     {
       "section": "Tesla et FSD",
-      "titre": "v15.0.1 (2026.38.6.11) s’élargit un peu, mais toujours seulement sur des Model Y",
-      "chapo": "Teslascope (consulté le 27 nov.",
+      "titre": "V15.0.1 (2026.38.6.11) s’élargit un peu, mais toujours seulement sur des Model Y",
+      "chapo": "Teslascope (consulté le 27 nov. Teslascope (consulté le 27 nov. vers 17 h 30 HNE) compte 31 installs (11 le 24 nov. au matin), avec des vagues le 24 nov. (5), le 25 nov. (14) et)",
       "texte": [
-        "Teslascope (consulté le 27 nov. vers 17 h 30 HNE) compte 31 installs (11 le 24 nov. au matin), avec des vagues le 24 nov. (5), le 25 nov. (14) et le 27 nov. (1). Toutes sont des Model Y AI4 aux États-Unis, en provenance de 2026.38.5.13 ; distribution d’environ 1,2 % de la flotte suivie. Nouveauté : l’échantillon inclut maintenant des Model Y 2023 et 2024, donc des modèles d’avant le restylage Juniper. Teslascope, 2026.38.6.11, 27 nov. · Teslascope, liste, 27 nov."
+        "Teslascope (consulté le 27 nov. Teslascope (consulté le 27 nov. vers 17 h 30 HNE) compte 31 installs (11 le 24 nov. au matin), avec des vagues le 24 nov. (5), le 25 nov. (14) et le 27 nov. (1). Toutes sont des Model Y AI4 aux États-Unis, en provenance de 2026.38.5.13 ; distribution d’environ 1,2 % de la flotte suivie. Nouveauté : l’échantillon inclut maintenant des Model Y 2023 et 2024, donc des modèles d’avant le restylage Juniper. Teslascope, 2026.38.6.11, 27 nov. · Teslascope, liste, 27 nov.)"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -73,10 +73,10 @@
     },
     {
       "section": "Tesla et FSD",
-      "titre": "Not a Tesla App (26 nov.) confirme le déploiement sur des Model Y AI4 sans caméra de pare-chocs avant, avec des vidéos de propriétaires datées des…",
+      "titre": "Not a Tesla App (26 nov.) confirme le déploiement sur des Model Y AI4 sans caméra de pare-chocs avant, avec des vidéos de propriétaires datées des",
       "chapo": "Premières impressions : conduite plus douce et meilleur stationnement, mais Reality View avec effet « peinture à l’huile » et environ 0,5 s de latence.",
       "texte": [
-        "Premières impressions : conduite plus douce et meilleur stationnement, mais Reality View avec effet « peinture à l’huile » et environ 0,5 s de latence. Pourquoi c’est significatif : la caméra de pare-chocs n’est pas un prérequis, ce qui retire un obstacle théorique pour les Model 3 AI4 d’avant Highland. La Model 3 Highland 2024 a cette caméra. Elon vise toujours un déploiement large avec la mise à jour des Fêtes de décembre, sans date ni liste de modèles. Historique : les mises à jour des Fêtes ont généralement été annoncées entre le 1er et le 13 déc. (compilation de Pasquale Pillitteri), ce n’est pas une garantie. Not a Tesla App, 26 nov. · Pillitteri, Holiday Update 2026"
+        "Pourquoi c’est significatif : la caméra de pare-chocs n’est pas un prérequis, ce qui retire un obstacle théorique pour les Model 3 AI4 d’avant Highland. La Model 3 Highland 2024 a cette caméra. Elon vise toujours un déploiement large avec la mise à jour des Fêtes de décembre, sans date ni liste de modèles. Historique : les mises à jour des Fêtes ont généralement été annoncées entre le 1er et le 13 déc. (compilation de Pasquale Pillitteri), ce n’est pas une garantie. Not a Tesla App, 26 nov. · Pillitteri, Holiday Update 2026"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -97,11 +97,6 @@
           "nom": "Not a Tesla App,",
           "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
           "date": "2026-11-27"
-        },
-        {
-          "nom": "26 nov.",
-          "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -110,7 +105,7 @@
       "titre": "2026.44.3.1 (sortie le 26 nov.)",
       "chapo": "Teslascope a enregistré son premier install le 27 nov.",
       "texte": [
-        "Teslascope a enregistré son premier install le 27 nov. (Model S AI4, France), en provenance de 2026.44.1, avec 4 véhicules en attente, dont des Model 3 AI3 aux É.-U. EVXL en compte 5 à 14 h 09 HNE (4 sur 5 en HW3). Notes officielles : préconditionnement manuel de la batterie pour la recharge rapide, depuis l'auto ou l'appli 4.63.0 (Recharge > Préconditionner pour la recharge rapide). Tesla recommande de le lancer environ 1 h avant ; la température est ensuite maintenue 30 min. S’ajoutent des correctifs de sécurité et des correctifs mineurs. Aucune FSD associée, et toujours aucune Model 3 Highland dans l’échantillon. Teslascope, 2026.44.3.1 · EVXL, 27 nov., 14 h 18 HNE"
+        "(Model S AI4, France), en provenance de 2026.44.1, avec 4 véhicules en attente, dont des Model 3 AI3 aux É.-U. EVXL en compte 5 à 14 h 09 HNE (4 sur 5 en HW3). Notes officielles : préconditionnement manuel de la batterie pour la recharge rapide, depuis l'auto ou l'appli 4.63.0 (Recharge > Préconditionner pour la recharge rapide). Tesla recommande de le lancer environ 1 h avant ; la température est ensuite maintenue 30 min. S’ajoutent des correctifs de sécurité et des correctifs mineurs. Aucune FSD associée, et toujours aucune Model 3 Highland dans l’échantillon. Teslascope, 2026.44.3.1 · EVXL, 27 nov., 14 h 18 HNE"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -129,11 +124,6 @@
           "date": "2026-11-27"
         },
         {
-          "nom": "2026.44.3.1",
-          "url": "https://teslascope.com/software/2026.44.3.1",
-          "date": "2026-11-27"
-        },
-        {
           "nom": "26 nov.",
           "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
           "date": "2026-11-27"
@@ -145,7 +135,7 @@
       "titre": "La branche 2026.44.1 atteint 20,1 % de la flotte suivie, contre 17,9 % le 24 nov",
       "chapo": "Le Canada pèse 5,12 % des installs.",
       "texte": [
-        "Le Canada pèse 5,12 % des installs. Teslascope, 2026.44.1, 27 nov."
+        "Teslascope, 2026.44.1, 27 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -169,7 +159,7 @@
       "titre": "Prix FSD (Supervised) au Canada inchangé",
       "chapo": "99 $ CA/mois (vérifié le 27 nov.).",
       "texte": [
-        "99 $ CA/mois (vérifié le 27 nov.). Tesla Canada, FSD"
+        "Tesla Canada, FSD"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -188,7 +178,7 @@
       "titre": "Projet d’ordre du jour TCMV, 15 déc",
       "chapo": "· Reuters via Investing.com, 26 nov.",
       "texte": [
-        "· Reuters via Investing.com, 26 nov. · Electrek, 25 nov., 10 h 45 HNE"
+        "· Electrek, 25 nov., 10 h 45 HNE"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -214,10 +204,10 @@
     },
     {
       "section": "Robotaxi et Cybercab",
-      "titre": "@robotaxi, 25 nov. à 13 h 28 HNE",
-      "chapo": "« Just grew wider in Dallas.",
+      "titre": "« Just grew wider in Dallas",
+      "chapo": "More cars, less $ ». Selon le traqueur cité par Not a Tesla App, la zone de Dallas passe d’environ 82 à 150 mi² (+83 %). Elle franchit l’I-635 vers Carrollton, Farmers Branch, Addison et Richardson, et dépasse désormais",
       "texte": [
-        "« Just grew wider in Dallas. More cars, less $ ». Selon le traqueur cité par Not a Tesla App, la zone de Dallas passe d’environ 82 à 150 mi² (+83 %). Elle franchit l’I-635 vers Carrollton, Farmers Branch, Addison et Richardson, et dépasse désormais Fort Worth (143 mi²). Tesla n’a publié ni nombre de véhicules ni nouveaux tarifs. @robotaxi, 25 nov. · Not a Tesla App, 25 nov."
+        "Fort Worth (143 mi²). Tesla n’a publié ni nombre de véhicules ni nouveaux tarifs. @robotaxi, 25 nov. · Not a Tesla App, 25 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -243,10 +233,10 @@
     },
     {
       "section": "Robotaxi et Cybercab",
-      "titre": "Selon les données du DMV du Texas partagées par Sawyer Merritt, Tesla a immatriculé un record de 285 Cybercab en une journée, pour un total de 1…",
+      "titre": "Selon les données du DMV du Texas partagées par Sawyer Merritt, Tesla a immatriculé un record de 285 Cybercab en une journée, pour un total de 1",
       "chapo": "Ce sont des immatriculations, pas des véhicules en service ; le dernier chiffre officiel de Tesla (octobre) était de plus de 300 Cybercab à Austin.",
       "texte": [
-        "Ce sont des immatriculations, pas des véhicules en service ; le dernier chiffre officiel de Tesla (octobre) était de plus de 300 Cybercab à Austin. Premières livraisons à des clients particuliers attendues en décembre, selon Elon (annonce, non datée précisément). Not a Tesla App, 26 nov."
+        "Premières livraisons à des clients particuliers attendues en décembre, selon Elon (annonce, non datée précisément). Not a Tesla App, 26 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -262,11 +252,6 @@
           "nom": "Not a Tesla App,",
           "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
           "date": "2026-11-27"
-        },
-        {
-          "nom": "26 nov.",
-          "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -275,7 +260,7 @@
       "titre": "384,68 $ US le 24 nov. (−0,20 %), 380,14 $ US le 25 nov. (−1,18 %), marché fermé le 26 nov. (Thanksgiving),",
       "chapo": "384,68 $ US le 24 nov.",
       "texte": [
-        "384,68 $ US le 24 nov. (−0,20 %), 380,14 $ US le 25 nov. (−1,18 %), marché fermé le 26 nov. (Thanksgiving), 400,00 $ US le 27 nov. en séance écourtée (fourchette 384,66– 401,18 $ US, ~26,6 M d’actions). Hausse du 27 nov. : ESTIMATION : +5,2 %. Sur la semaine : ESTIMATION : +15,7 % (345,82 → 400,00 $ US) ; Yahoo Finance/Koyfin y voit la meilleure semaine depuis mai 2025. Yahoo Finance, historique TSLA · Yahoo Finance, 27 nov., 14 h 55 HNE"
+        "(−0,20 %), 380,14 $ US le 25 nov. (−1,18 %), marché fermé le 26 nov. (Thanksgiving), 400,00 $ US le 27 nov. en séance écourtée (fourchette 384,66– 401,18 $ US, ~26,6 M d’actions). Hausse du 27 nov. : ESTIMATION : +5,2 %. Sur la semaine : ESTIMATION : +15,7 % (345,82 → 400,00 $ US) ; Yahoo Finance/Koyfin y voit la meilleure semaine depuis mai 2025. Yahoo Finance, historique TSLA · Yahoo Finance, 27 nov., 14 h 55 HNE"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -304,7 +289,7 @@
       "titre": "Le Financial Times (24 nov.) nomme les cinq administrateurs qui mènent les comités spéciaux. Côté Tesla",
       "chapo": "Robyn Denholm, Kathleen WilsonThompson, Jack Hartung.",
       "texte": [
-        "Robyn Denholm, Kathleen WilsonThompson, Jack Hartung. Côté SpaceX : Roelof Botha, Randy Glein. Conseillers : Evercore pour Tesla, Morgan Stanley et Goldman Sachs pour SpaceX. Il s’agirait d’une opération entièrement en actions, environ 3,5 billions $ US combinés, avec une échéance « potentielle » à la fin de l’année. Les participants disent toutefois qu’un accord n’est pas proche. Il faudrait une assemblée extraordinaire de Tesla, avec plus de 50 % de tous les votes possibles (abstentions = non). Electrek lie l’échéance à l’entrée en fonction du nouveau Congrès, le 3 janv. Aucun communiqué ni dépôt SEC sur un accord. Reuters via Investing.com, 24 nov. · Electrek, 24 nov., 9 h 43 HNE"
+        "Côté SpaceX : Roelof Botha, Randy Glein. Conseillers : Evercore pour Tesla, Morgan Stanley et Goldman Sachs pour SpaceX. Il s’agirait d’une opération entièrement en actions, environ 3,5 billions $ US combinés, avec une échéance « potentielle » à la fin de l’année. Les participants disent toutefois qu’un accord n’est pas proche. Il faudrait une assemblée extraordinaire de Tesla, avec plus de 50 % de tous les votes possibles (abstentions = non). Electrek lie l’échéance à l’entrée en fonction du nouveau Congrès, le 3 janv. Aucun communiqué ni dépôt SEC sur un accord. Reuters via Investing.com, 24 nov. · Electrek, 24 nov., 9 h 43 HNE"
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -325,10 +310,10 @@
     },
     {
       "section": "Bourse et entreprise",
-      "titre": "le dépôt DEFA14A du 23 nov. (lettres « Time Is Running Out ») reconduit trois propositions : réélection de",
-      "chapo": "le dépôt DEFA14A du 23 nov.",
+      "titre": "Le dépôt DEFA14A du 23 nov. (lettres « Time Is Running Out ») reconduit trois propositions : réélection de",
+      "chapo": "Le dépôt DEFA14A du 23 nov.",
       "texte": [
-        "le dépôt DEFA14A du 23 nov. (lettres « Time Is Running Out ») reconduit trois propositions : réélection de Musk, Denholm et Straubel, rémunération consultative et auditeur PwC. Pas de proposition de fusion. Date limite de vote : 2 déc., 23 h 59 HNE (certains courtiers plus tôt). SEC, DEFA14A, 23 nov."
+        "(lettres « Time Is Running Out ») reconduit trois propositions : réélection de Musk, Denholm et Straubel, rémunération consultative et auditeur PwC. Pas de proposition de fusion. Date limite de vote : 2 déc., 23 h 59 HNE (certains courtiers plus tôt). SEC, DEFA14A, 23 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -344,10 +329,10 @@
     },
     {
       "section": "Optimus et robotique",
-      "titre": "Tesla a notifié au Bundeskartellamt (dossier B5-132/26, déposé le 23 nov",
+      "titre": "Tesla a notifié au Bundeskartellamt (dossier B5-132/26, déposé le 23 nov)",
       "chapo": "Tesla a notifié au Bundeskartellamt (dossier B5-132/26, déposé le 23 nov., rendu public le 27 nov.) un projet d’acquisition d’actifs du groupe EMAG (Salach, près de Stuttgart).",
       "texte": [
-        "Tesla a notifié au Bundeskartellamt (dossier B5-132/26, déposé le 23 nov., rendu public le 27 nov.) un projet d’acquisition d’actifs du groupe EMAG (Salach, près de Stuttgart). Ni prix ni périmètre divulgués ; Tesla n’a pas commenté. Selon Automotive World et Reuters, EMAG fabrique des machines de tournage, rectification et taillage d’engrenages, y compris pour les réducteurs harmoniques et planétaires d’actionneurs humanoïdes. Une sociétéécran, Tesla Machining Technologies Management SE, est domiciliée au siège d’EMAG ; environ 220 employés passeraient chez Tesla, selon Stuttgarter Nachrichten. Pourquoi c’est significatif : Elon a cité la main et les engrenages sur mesure comme principaux défis matériels d’Optimus ; Tesla internaliserait un goulot (fournisseur dominant : Harmonic Drive). TSLA +3,3 % en matinée le 27 nov., selon Investing.com. Automotive World, 27 nov. · Investing.com, 27 nov."
+        "Ni prix ni périmètre divulgués ; Tesla n’a pas commenté. Selon Automotive World et Reuters, EMAG fabrique des machines de tournage, rectification et taillage d’engrenages, y compris pour les réducteurs harmoniques et planétaires d’actionneurs humanoïdes. Une sociétéécran, Tesla Machining Technologies Management SE, est domiciliée au siège d’EMAG ; environ 220 employés passeraient chez Tesla, selon Stuttgarter Nachrichten. Pourquoi c’est significatif : Elon a cité la main et les engrenages sur mesure comme principaux défis matériels d’Optimus ; Tesla internaliserait un goulot (fournisseur dominant : Harmonic Drive). TSLA +3,3 % en matinée le 27 nov., selon Investing.com. Automotive World, 27 nov. · Investing.com, 27 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -371,7 +356,7 @@
       "titre": "À la question de l’arrivée de l’AI5 dans les autos",
       "chapo": "« It’s going to Optimus.",
       "texte": [
-        "« It’s going to Optimus. Cars will remain at AI4. That’s enough to solve superhuman driving. » Le même matin, il a ajouté qu’AI4 coûte maintenant « twice as much » en raison des prix de la mémoire et du stockage. @elonmusk, 22 nov. · @elonmusk, 22 nov."
+        "Cars will remain at AI4. That’s enough to solve superhuman driving. » Le même matin, il a ajouté qu’AI4 coûte maintenant « twice as much » en raison des prix de la mémoire et du stockage. @elonmusk, 22 nov. · @elonmusk, 22 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -395,7 +380,7 @@
       "titre": "Commercial Times (Taïwan, 27 nov.), repris par TrendForce et Electrek",
       "chapo": "GUC (filiale de TSMC) serait le partenaire de conception de l’ASIC AI5.",
       "texte": [
-        "GUC (filiale de TSMC) serait le partenaire de conception de l’ASIC AI5. Son allocation N3 de 2027 irait en priorité à Google (Axion 2/3) et Microsoft, ce qui ne permettrait pas des volumes automobiles d’AI5 avant 2028. Tesla n’a donné ni allocation ni date. Historique : en juin 2024, Elon annonçait l’AI5 dans les autos au S2 2025 ; tape-out en avril 2026 ; Optimus visé vers avril 2027. Electrek, 27 nov., 9 h 48 HNE · TrendForce, 27 nov."
+        "Son allocation N3 de 2027 irait en priorité à Google (Axion 2/3) et Microsoft, ce qui ne permettrait pas des volumes automobiles d’AI5 avant 2028. Tesla n’a donné ni allocation ni date. Historique : en juin 2024, Elon annonçait l’AI5 dans les autos au S2 2025 ; tape-out en avril 2026 ; Optimus visé vers avril 2027. Electrek, 27 nov., 9 h 48 HNE · TrendForce, 27 nov."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -416,10 +401,10 @@
     },
     {
       "section": "Recharge et énergie",
-      "titre": "@TeslaCharging, 25 nov. à 19 h 39 HNE",
-      "chapo": "nouveau Superchargeur de 16 bornes à Brossard, boul.",
+      "titre": "Nouveau Superchargeur de 16 bornes à Brossard, boul",
+      "chapo": "Lapinière, près du Mail Champlain. Selon Drive Tesla Canada, le chantier date au moins de mai 2025 et le site attendait d’être alimenté depuis environ 18 mois. Tarifs Tesla : de 0,22 $/ kWh hors pointe à 0,51 $/kWh de 9",
       "texte": [
-        "nouveau Superchargeur de 16 bornes à Brossard, boul. Lapinière, près du Mail Champlain. Selon Drive Tesla Canada, le chantier date au moins de mai 2025 et le site attendait d’être alimenté depuis environ 18 mois. Tarifs Tesla : de 0,22 $/ kWh hors pointe à 0,51 $/kWh de 9 h à 20 h (0,35–0,79 $/kWh pour les non-Tesla). C’est le 2e site québécois du mois après Gatineau. Terrebonne (V4, jusqu’à 500 kW) et Repentigny : toujours en construction, sans date. @TeslaCharging, 25 nov. · Drive Tesla Canada, 26 nov., 8 h 35 HNE"
+        "H à 20 h (0,35–0,79 $/kWh pour les non-Tesla). C’est le 2e site québécois du mois après Gatineau. Terrebonne (V4, jusqu’à 500 kW) et Repentigny : toujours en construction, sans date. @TeslaCharging, 25 nov. · Drive Tesla Canada, 26 nov., 8 h 35 HNE"
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -455,10 +440,10 @@
     },
     {
       "section": "Recharge et énergie",
-      "titre": "@TeslaCharging (25 nov., 14 h 35 HNE)",
-      "chapo": "1 027 bornes sur 91 sites ouvertes en 56 jours aux É.-U.",
+      "titre": "1 027 bornes sur 91 sites ouvertes en 56 jours aux É.-U",
+      "chapo": "(~18 par jour), plus 29 bornes mobiles pour Thanksgiving. @TeslaCharging, 25 nov.",
       "texte": [
-        "1 027 bornes sur 91 sites ouvertes en 56 jours aux É.-U. (~18 par jour), plus 29 bornes mobiles pour Thanksgiving. @TeslaCharging, 25 nov."
+        "(~18 par jour), plus 29 bornes mobiles pour Thanksgiving. @TeslaCharging, 25 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -479,10 +464,10 @@
     },
     {
       "section": "Recharge et énergie",
-      "titre": "Le budget 2027 proposé par Montréal ferait passer les bornes municipales de 1,10 $/h à 3 $/h de 8 h à 23 h 59 et à 2 $/h la nuit, avec 4 $/h si la…",
+      "titre": "Le budget 2027 proposé par Montréal ferait passer les bornes municipales de 1,10 $/h à 3 $/h de 8 h à 23 h 59 et à 2 $/h la nuit, avec 4 $/h si la",
       "chapo": "Adoption prévue fin janvier.",
       "texte": [
-        "Adoption prévue fin janvier. Par ailleurs, une nouvelle ligne directrice volontaire de Transports Canada recommande NACS ou CCS1 et déconseille GB/T, CCS2 et le recours aux adaptateurs, avec des essais visés à −40 °C. Drive Tesla Canada, 27 nov. · Drive Tesla Canada, 25 nov."
+        "Par ailleurs, une nouvelle ligne directrice volontaire de Transports Canada recommande NACS ou CCS1 et déconseille GB/T, CCS2 et le recours aux adaptateurs, avec des essais visés à −40 °C. Drive Tesla Canada, 27 nov. · Drive Tesla Canada, 25 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -503,10 +488,10 @@
     },
     {
       "section": "Recharge et énergie",
-      "titre": "2 Megachargers WattEV opérationnels à Oakland pour le Semi (@TeslaCharging, 25 nov",
+      "titre": "2 Megachargers WattEV opérationnels à Oakland pour le Semi (@TeslaCharging, 25 nov)",
       "chapo": "2 Megachargers WattEV opérationnels à Oakland pour le Semi (@TeslaCharging, 25 nov.) ; centrale Megapack de 548 MWh d’ORIX à Maibara (Japon), mise en service visée le 1er déc.",
       "texte": [
-        "2 Megachargers WattEV opérationnels à Oakland pour le Semi (@TeslaCharging, 25 nov.) ; centrale Megapack de 548 MWh d’ORIX à Maibara (Japon), mise en service visée le 1er déc. (Tesla North, 24 nov.)."
+        "(Tesla North, 24 nov.)."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -535,7 +520,7 @@
       "titre": "SpaceX (25 nov., 12 h 07 HNE) décrit son site de supercalcul du comté de Cochise (Arizona)",
       "chapo": "« no gas plant, no industrial water use », refroidissement à sec en boucle fermée, 50 G$ US+, 1 000 emplois permanents et jusqu’à 5 500 en construction.",
       "texte": [
-        "« no gas plant, no industrial water use », refroidissement à sec en boucle fermée, 50 G$ US+, 1 000 emplois permanents et jusqu’à 5 500 en construction. Elon le nomme officiellement « SpaceX Colossus 3 » (14 h 07 HNE). Sources contradictoires : KJZZ (27 nov.) écrit que le site dépendrait de turbines au gaz tant que la coopérative AEPCO ne fournit pas les 6 GW demandés. La déclaration de SpaceX est la source primaire, mais elle ne précise pas l’alimentation transitoire ; les deux restent à départager par la demande de zonage. Vote de la commission de zonage le 9 déc. @SpaceX, 25 nov. · @elonmusk, 25 nov. · KJZZ, 27 nov."
+        "Elon le nomme officiellement « SpaceX Colossus 3 » (14 h 07 HNE). Sources contradictoires : KJZZ (27 nov.) écrit que le site dépendrait de turbines au gaz tant que la coopérative AEPCO ne fournit pas les 6 GW demandés. La déclaration de SpaceX est la source primaire, mais elle ne précise pas l’alimentation transitoire ; les deux restent à départager par la demande de zonage. Vote de la commission de zonage le 9 déc. @SpaceX, 25 nov. · @elonmusk, 25 nov. · KJZZ, 27 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -574,7 +559,7 @@
       "titre": "SpaceX (25 nov., 14 h 21 HNE) promet une action de classe A à chaque « Trump Account » actif ; Elon égalera personnellement",
       "chapo": "Transfert de SpaceX en décembre ; celui d’Elon à l’expiration de son blocage, en juin 2027.",
       "texte": [
-        "Transfert de SpaceX en décembre ; celui d’Elon à l’expiration de son blocage, en juin 2027. Le nombre de comptes « actifs » n’est pas précisé (environ 70 M créés). @SpaceX, 25 nov. · CNBC, 25 nov."
+        "Le nombre de comptes « actifs » n’est pas précisé (environ 70 M créés). @SpaceX, 25 nov. · CNBC, 25 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -608,7 +593,7 @@
       "titre": "Falcon 9 a lancé USSF-266 depuis le SLC-4E (Vandenberg) le 24 nov. vers 11 h 09 HNE ; atterrissage sur OCISLY. Prochain lancement notable",
       "chapo": "Cygnus XL (NG CRS) vers l’ISS, visé le 29 nov.",
       "texte": [
-        "Cygnus XL (NG CRS) vers l’ISS, visé le 29 nov. à 10 h 47 HNE. @SpaceX, 24 nov. · @SpaceX, 25 nov."
+        "À 10 h 47 HNE. @SpaceX, 24 nov. · @SpaceX, 25 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -639,10 +624,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "toujours aucune date officielle",
-      "chapo": "toujours aucune date officielle.",
+      "titre": "Toujours aucune date officielle",
+      "chapo": "Toujours aucune date officielle. Selon Starship Desk, la diapositive FAA/CADENA du 25 nov. ne liste plus le vol 16 (Starlink 30-1), qui figurait au 10 déc. dans les présentations du 8 oct. au 5 nov. NSF et des dépôts.",
       "texte": [
-        "toujours aucune date officielle. Selon Starship Desk, la diapositive FAA/CADENA du 25 nov. ne liste plus le vol 16 (Starlink 30-1), qui figurait au 10 déc. dans les présentations du 8 oct. au 5 nov. NSF et des dépôts FCC suggèrent un lancement depuis Starbase plutôt que le LC-39A. Spéculation : un vol en janvier est plausible (estimation de NSF), rien d’officiel. Starship Desk, 25 nov."
+        "Toujours aucune date officielle. Selon Starship Desk, la diapositive FAA/CADENA du 25 nov. ne liste plus le vol 16 (Starlink 30-1), qui figurait au 10 déc. dans les présentations du 8 oct. au 5 nov. NSF et des dépôts FCC suggèrent un lancement depuis Starbase plutôt que le LC-39A. Spéculation : un vol en janvier est plausible (estimation de NSF), rien d’officiel. Starship Desk, 25 nov."
       ],
       "certitude": "rumeur_non_confirme",
       "regions": [
@@ -659,7 +644,7 @@
     {
       "section": "xAI et Grok",
       "titre": "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles",
-      "chapo": "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles.",
+      "chapo": "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles. Ce cadre découle du modèle d’entente de la NTIA du 23 nov. : 100/20 Mb/s et forfait à bas prix,.",
       "texte": [
         "SpaceX renonce à environ 738 M$ US de subventions BEAD et fournirait gratuitement le matériel aux foyers admissibles. Ce cadre découle du modèle d’entente de la NTIA du 23 nov. : 100/20 Mb/s et forfait à bas prix, l’abonnement mensuel restant payant (Elon a relayé le 24 nov.). Elon : Starlink approuvé dans 30 des 54 pays d’Afrique (24 nov.). Starlink Mobile : 3 M+ abonnés Beeline au Kazakhstan moins de deux mois après le lancement (25 nov.). Quartz, 25 nov. · @elonmusk, 24 nov. · @Starlink, 25 nov."
       ],
@@ -690,7 +675,7 @@
       "titre": "Starlink Mini à 149 $ CA (au lieu de 299 $) à l’achat avec un forfait Roam, plus 19 $ de livraison, sans date de fin affichée",
       "chapo": "Roam 100 Go reste à 75 $ CA/mois, sans rabais sur le service.",
       "texte": [
-        "Roam 100 Go reste à 75 $ CA/mois, sans rabais sur le service. Promo Vendredi fou distincte : −50 % sur le service Résidentiel pendant 6 mois pour les nouveaux clients d’ici le 30 nov. (dès 37,50 $ CA/mois, selon les secteurs). La Mini 2 n’a toujours ni prix ni date au Canada. Tesla North, 25 nov. · Drive Tesla Canada, 26 nov. · @Starlink, 26 nov."
+        "Promo Vendredi fou distincte : −50 % sur le service Résidentiel pendant 6 mois pour les nouveaux clients d’ici le 30 nov. (dès 37,50 $ CA/mois, selon les secteurs). La Mini 2 n’a toujours ni prix ni date au Canada. Tesla North, 25 nov. · Drive Tesla Canada, 26 nov. · @Starlink, 26 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -721,10 +706,10 @@
     },
     {
       "section": "xAI et Grok",
-      "titre": "toujours aucune sortie générale au 27 nov",
-      "chapo": "toujours aucune sortie générale au 27 nov.",
+      "titre": "Toujours aucune sortie générale au 27 nov",
+      "chapo": "Toujours aucune sortie générale au 27 nov. La page de nouvelles et la doc API de SpaceXSI ont encore Grok 4.7 (21 sept.) comme modèle le plus récent : ni identifiant, ni prix. Le « encore une semaine ou deux » d’Elon.",
       "texte": [
-        "toujours aucune sortie générale au 27 nov. La page de nouvelles et la doc API de SpaceXSI ont encore Grok 4.7 (21 sept.) comme modèle le plus récent : ni identifiant, ni prix. Le « encore une semaine ou deux » d’Elon (17 nov.) mène à environ le 1er déc. Historique : « finit l’entraînement cette semaine » (13 sept.), « plus long que prévu » (30 oct.), soft rollout « later this week » (10 nov.). SpaceXSI, nouvelles · SpaceXSI, notes de version API"
+        "Toujours aucune sortie générale au 27 nov. La page de nouvelles et la doc API de SpaceXSI ont encore Grok 4.7 (21 sept.) comme modèle le plus récent : ni identifiant, ni prix. Le « encore une semaine ou deux » d’Elon (17 nov.) mène à environ le 1er déc. Historique : « finit l’entraînement cette semaine » (13 sept.), « plus long que prévu » (30 oct.), soft rollout « later this week » (10 nov.). SpaceXSI, nouvelles · SpaceXSI, notes de version API"
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -745,10 +730,10 @@
     },
     {
       "section": "Neuralink",
-      "titre": "Neuralink (25 nov., 15 h 54 HNE) a obtenu l’approbation de la FDA pour lancer LINK, le premier essai pivot d’une interface cerveau-machine…",
+      "titre": "Neuralink (25 nov., 15 h 54 HNE) a obtenu l’approbation de la FDA pour lancer LINK, le premier essai pivot d’une interface cerveau-machine",
       "chapo": "Il porte sur la paralysie sévère due à la SLA et évalue sécurité et efficacité (contrôle d’appareils numériques par la pensée).",
       "texte": [
-        "Il porte sur la paralysie sévère due à la SLA et évalue sécurité et efficacité (contrôle d’appareils numériques par la pensée). Le recrutement est ouvert ; plus de 30 participants ont été implantés jusqu’ici (É.-U., Canada, R.-U.). Ce n’est pas une autorisation de mise en marché. NeuraPod (tiers) évoque 20 participants et des critères principaux à 90 jours, ce que Neuralink n’a pas confirmé sur sa page. Pourquoi c’est significatif : c’est l’étape réglementaire qui précède une demande d’autorisation commerciale. Neuralink, 25 nov. · @neuralink, 25 nov."
+        "Le recrutement est ouvert ; plus de 30 participants ont été implantés jusqu’ici (É.-U., Canada, R.-U.). Ce n’est pas une autorisation de mise en marché. NeuraPod (tiers) évoque 20 participants et des critères principaux à 90 jours, ce que Neuralink n’a pas confirmé sur sa page. Pourquoi c’est significatif : c’est l’étape réglementaire qui précède une demande d’autorisation commerciale. Neuralink, 25 nov. · @neuralink, 25 nov."
       ],
       "certitude": "fait_confirme",
       "regions": [
@@ -772,9 +757,9 @@
     {
       "section": "Neuralink",
       "titre": "The Boring Company (25 nov., 19 h 04 HNE)",
-      "chapo": "tunnels jumeaux de 2,3 mi sous Las Vegas, du Westgate jusqu’en face du Thomas & Mack Center (UNLV), puis vers l’aéroport.",
+      "chapo": "Tunnels jumeaux de 2,3 mi sous Las Vegas, du Westgate jusqu’en face du Thomas & Mack Center (UNLV), puis vers l’aéroport.",
       "texte": [
-        "tunnels jumeaux de 2,3 mi sous Las Vegas, du Westgate jusqu’en face du Thomas & Mack Center (UNLV), puis vers l’aéroport. Leur ouverture au public ajouterait 14 stations Loop. Aucune date d’ouverture. @boringcompany, 25 nov."
+        "Leur ouverture au public ajouterait 14 stations Loop. Aucune date d’ouverture. @boringcompany, 25 nov."
       ],
       "certitude": "annonce_officielle",
       "regions": [
@@ -802,7 +787,7 @@
         "certitude": "fait_confirme"
       },
       {
-        "texte": "Des véhicules suivis sont en 2026.44.1 ; la suite directe, 2026.44.3.1, apporte le préconditionnement manuel de la batterie pour les Superchargeurs (env.",
+        "texte": "Des véhicules suivis sont en 2026.44.1 ; la suite directe, 2026.44.3.1, apporte le préconditionnement manuel de la batterie pour les Superchargeurs (env.)",
         "certitude": "fait_confirme"
       },
       {
@@ -826,5 +811,6 @@
         "certitude": "fait_confirme"
       }
     ]
-  }
+  },
+  "titreCourt": "TSLA signe sa meilleure semaine depuis mai 2025"
 }

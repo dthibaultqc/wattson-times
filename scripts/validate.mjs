@@ -39,6 +39,27 @@ function checkSources(sources, where, errors) {
   });
 }
 
+function norm(text) {
+  return String(text || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function checkQuality(article, where, errors) {
+  const title = article.titre || "";
+  const chapo = article.chapo || "";
+  const texte = Array.isArray(article.texte) ? article.texte.join(" ") : (article.texte || "");
+  if (title && (/^[a-zàâäéèêëïîôùûüç]/.test(title) || /^[;,.):]/.test(title))) {
+    errors.push(`${where} : le titre commence par une minuscule ou une ponctuation`);
+  }
+  for (const [label, value] of [["titre", title], ["chapô", chapo], ["texte", texte]]) {
+    if ((value.match(/\(/g) || []).length > (value.match(/\)/g) || []).length) {
+      errors.push(`${where} : parenthèse non fermée dans le ${label}`);
+    }
+    if (/\(\s|\s\)/.test(value)) errors.push(`${where} : espace parasite dans le ${label}`);
+  }
+  if (norm(title) && norm(title) === norm(chapo)) errors.push(`${where} : le chapô répète le titre`);
+  if (/^\s*[;,]/.test(texte)) errors.push(`${where} : le texte commence par une ponctuation`);
+}
+
 function checkArticle(article, where, errors) {
   if (!article || typeof article !== "object") {
     errors.push(`${where} : article manquant`);
@@ -53,6 +74,7 @@ function checkArticle(article, where, errors) {
   const texte = Array.isArray(article.texte) ? article.texte.join(" ") : article.texte;
   if (!texte) errors.push(`${where} : texte manquant`);
   checkSources(article.sources, where, errors);
+  checkQuality(article, where, errors);
 }
 
 export function validateEdition(data, file) {
@@ -60,6 +82,13 @@ export function validateEdition(data, file) {
   if (!Number.isInteger(data.numero) || data.numero < 1) errors.push(`${file} : numéro manquant`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date || "")) errors.push(`${file} : date invalide`);
   if (!data.periode) errors.push(`${file} : période couverte manquante`);
+  if (!data.titreCourt) errors.push(`${file} : titreCourt manquant`);
+  const titles = new Set();
+  for (const article of [data.manchette, ...(data.articles || [])]) {
+    const key = norm(article?.titre);
+    if (key && titles.has(key)) errors.push(`${file} : article en double (${article.titre})`);
+    if (key) titles.add(key);
+  }
   if (!data.manchette) errors.push(`${file} : manchette manquante`);
   else checkArticle(data.manchette, `${file} manchette`, errors);
   if (!Array.isArray(data.articles) || data.articles.length === 0) errors.push(`${file} : aucun article`);
