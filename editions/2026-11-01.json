@@ -1,0 +1,493 @@
+{
+  "numero": 3,
+  "date": "2026-11-01",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du 31 oct., 7 h (HAE), au 1er nov., 7 h (HNE), soit depuis le rapport précédent. Le",
+  "tsla": {
+    "symbole": "TSLA",
+    "devise": "USD",
+    "prix": 399.81,
+    "variationPct": null,
+    "dateCloture": "2026-10-30",
+    "source": {
+      "nom": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-11-01"
+    }
+  },
+  "manchette": {
+    "section": "Tesla et FSD",
+    "titre": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build courante en Amérique du Nord, à 32,7 % de la",
+    "chapo": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build courante en Amérique du Nord, à 32,7 % de la flotte suivie par TeslaFi (32,2 % hier), avec environ 20 installations le jour de la vérification : le déploiement est à plat.",
+    "texte": [
+      "2026.38.6 monte à 5,3 % (3,6 % hier) et 2026.38.6.1 à 0,9 %. En Europe, 2026.39.6 (FSD 14.2.2.6) est à 0,7 %. Une build 2025.38.14 datée du 30 oct. apparaît aussi (0,6 %), sans notes de version publiées à ce jour. NotATeslaApp, liste des mises à jour, 1er nov."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "International"
+    ],
+    "sources": [
+      {
+        "nom": "NotATeslaApp, liste des mises à",
+        "url": "https://www.notateslaapp.com/software-updates/",
+        "date": "2026-11-01"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "Plaintes sur v14.3 Lite en HW3",
+      "chapo": "Freinages fantômes, sorties de voie, panneaux « DO NOT ENTER » ou barrières ratés, avec quelques annulations d'abonnement rapportées.",
+      "texte": [
+        "Ce sont des anecdotes agrégées par un résumé X et des fils Reddit, sans données de flotte ni réponse de Tesla. Pourquoi c'est significatif : ça illustre la limite du portage de v14 sur HW3, mais ça ne dit rien de mesurable sur HW4. Résumé X, mis à jour le 1er nov., 3 h 27 HNE · r/TeslaFSD"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "à jour le 1er nov., 3 h 27 HNE",
+          "url": "https://x.com/i/trending/2116543202119368846",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "r/TeslaFSD",
+          "url": "https://www.reddit.com/r/TeslaFSD/comments/1vm4oi6/hw3_v14_lite_critical_disengagement/",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Résumé",
+          "url": "https://x.com/i/trending/2116607296486707555",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Le compte @robotaxi a publié des vidéos d'Halloween",
+      "chapo": "Passagers déguisés à Austin (31 oct., 20 h 31 HAE) et « Autonomy for all, including pumpkins » (1er nov., 5 h 20 HNE), relayée par Musk.",
+      "texte": [
+        "Rien de technique : pas de nouvelle zone, pas de nouveau chiffre. @robotaxi, 31 oct. · @robotaxi, 1er nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@robotaxi, 1er nov.",
+          "url": "https://x.com/robotaxi/status/2116837873781813605",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@robotaxi, 31 oct.",
+          "url": "https://x.com/robotaxi/status/2116689579730436367",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Le registre de la DMV du Texas reste à 1 204 véhicules Tesla Robotaxi LLC (631 Model Y, 573 Cybercab) contre 1 259 pour Waymo, sans changement",
+      "chapo": "Rappel : ce sont des autorisations, pas des véhicules en service payant.",
+      "texte": [
+        "Cible officielle toujours en place : Cybercab à Dallas en novembre. Robotaxi Pulse"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Robotaxi Pulse",
+          "url": "https://robotaxi.yeaker.com/changes",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Deschambault (Portneuf), sortie 254 de l'A-40, au Restaurant Le Chavigny",
+      "chapo": "En construction, mise en service visée d'ici la fin de 2026 selon le restaurant.",
+      "texte": [
+        "Nombre de bornes non confirmé (jusqu'à 16 selon une image, à prendre avec prudence). Drive Tesla Canada, 9 oct."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla Canada, 9 oct.",
+          "url": "https://driveteslacanada.ca/news/tesla-deschambault-supercharger-construction/",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Canada",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Pas de séance depuis le rapport précédent (samedi et dimanche). Dernière fermeture de TSLA",
+      "chapo": "399,81 $ US le 30 oct.",
+      "texte": [
+        "Yahoo Finance"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/TSLA/history/",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "SPCX aurait fermé vendredi vers 134,72 $ US après un recul d'environ 6 %",
+      "chapo": "Je n'ai pas vérifié ce cours auprès d'une source de marché.",
+      "texte": [
+        "Résumé X, 31 oct."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "X, 31 oct.",
+          "url": "https://x.com/i/trending/2116607296486707555",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Aucune nouveauté sur le projet de fusion Tesla–SpaceX",
+      "chapo": "Musk s'est limité à des commentaires généraux sur la création de richesse des deux sociétés (31 oct., 11 h 24 HAE).",
+      "texte": [
+        "@elonmusk"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116551882219090231",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116614579136635120",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Rien d'officiel de @Tesla_Optimus dans la fenêtre",
+      "chapo": "Musk a seulement relayé (31 oct., 11 h 22 HAE) un extrait d'entrevue où il dit que la main est la partie la plus difficile d'Optimus, et (11 h 01 HAE) un extrait sur l'après-Terafab, avec de la fabrication de calcul sur la Lune par des",
+      "texte": [
+        "Optimus. Spéculation de long terme de Musk, sans échéancier. @elonmusk, Optimus · @elonmusk, Terafab"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, Optimus",
+          "url": "https://x.com/elonmusk/status/2116551446862901623",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk, Terafab",
+          "url": "https://x.com/elonmusk/status/2116546023715639345",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116551882219090231",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116614579136635120",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Colossus 2 (Memphis), précisions de Musk (31 oct., 13 h 45 HAE)",
+      "chapo": "Les bâtiments « Macroharder » et « Minihard » ont chacun 220 000 GB300 avec cartes réseau de 800 Gb/s, configurés pour l'entraînement; « Gun Range » aura la même configuration; « Spam » (ancien entrepôt de Hormel) aura environ 200 000",
+      "texte": [
+        "GB300 configurés pour l'inférence, avec un réseau plus simple et moins de la moitié de la fibre. À 14 h 21, il ajoute qu'il y aura environ 1,2 M de Blackwell à Colossus 2 d'ici la fin de l'année. @elonmusk, 13 h 45 · @elonmusk, 14 h 21 Écart à noter : 3 × 220 000 + 200 000 = environ 860 000 GB300, soit le chiffre repris par @XFreeze. Les 1,2 M de « Blackwell » de Musk incluent donc forcément d'autres puces (GB200 ou autres) ou d'autres bâtiments : Musk ne le précise pas. Les deux chiffres viennent de Musk; le décompte par bâtiment est le plus précis. Pourquoi c'est significatif : c'est la première répartition explicite entraînement/inférence de Colossus 2, avec environ le quart de la capacité GB300 dédié à l'inférence."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 13 h 45",
+          "url": "https://x.com/elonmusk/status/2116587474021691629",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk, 14 h 21",
+          "url": "https://x.com/elonmusk/status/2116596535433871630",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116551882219090231",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116614579136635120",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@XFreeze",
+          "url": "https://x.com/XFreeze/status/2116579225914519759",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Filigrane invisible par défaut sur l'API Grok à partir du 7 nov",
+      "chapo": "2026 pour grok-4.7, 4.6, 4.5, 4.3 et les trois variantes grok-4.20 (reasoning, non-reasoning, multi-agent).",
+      "texte": [
+        "Il est appliqué pendant la génération (biais statistique sur le choix des jetons, aucun caractère ajouté), couvre les Responses et Chat Completions, les sorties structurées et les arguments d'appels d'outils, sur tous les points d'accès. Un en-tête x-watermark: true le signale; l'administrateur d'équipe peut s'en retirer par modèle en invoquant une exception légale; la détection est sur demande. Motif déclaré : conformité à l'AI Act européen. Ça ne touche que l'API, pas les produits Grok grand public. Documentation SpaceXSI · Data Studios"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Documentation SpaceXSI",
+          "url": "https://docs.x.ai/developers/advanced-api-usage/watermarking",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Data Studios",
+          "url": "https://www.datastudios.org/post/grok-api-invisible-text-watermarking-default-november-7-eu-ai-act",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Des utilisateurs de Grok Bot rapportent que leur limite d'utilisation hebdomadaire est passée d'environ 50 % à 100 % d'un coup dans la nuit du 31 oct",
+      "chapo": "Au 1er nov., même avec des agents inactifs.",
+      "texte": [
+        "Résumé X, 1er nov., 5 h 11 HNE"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "nov., 5 h 11 HNE",
+          "url": "https://x.com/i/trending/2116659654558158884",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Résumé",
+          "url": "https://x.com/i/trending/2116607296486707555",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Aucun lancement SpaceX dans la fenêtre",
+      "chapo": "Le dernier est Starlink 15-18 (Falcon 9, B1093), le 31 oct.",
+      "texte": [
+        "À 0 h 04 HAE, déjà couvert. Prochain Starlink listé : groupe 15-21 depuis Vandenberg, vers le 5 nov. au soir (heure de Toronto). Spaceflight Now · NextLiftoff"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/10/30/live-coverage-spacex-to-close-out-october-with-halloween-eve-falcon-9-launch/",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "NextLiftof",
+          "url": "https://nextliftoff.com/programs/starlink",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "La date de planification de la FAA passe du 8 au 12 nov",
+      "chapo": "La date de planification de la FAA passe du 8 au 12 nov. au plus tôt. Ce sont des diapos de planification de l'espace aérien, pas une date de SpaceX. La licence pour le retour au site et la double capture (booster et.)",
+      "texte": [
+        "La date de planification de la FAA passe du 8 au 12 nov. au plus tôt. Ce sont des diapos de planification de l'espace aérien, pas une date de SpaceX. La licence pour le retour au site et la double capture (booster et vaisseau) n'apparaît toujours pas sur la page Starship de la FAA. Le 12 nov. est la donnée la plus récente; le 8 nov. du rapport précédent est donc dépassé. Historique des délais : Musk avait dit « avant l'Action de grâce américaine » (le 26 nov.) et « dans 4 à 6 semaines » le 10 oct., puis « le mois prochain » au webcast des résultats du 20 oct.; des reportages antérieurs évoquaient le 19 oct. The Space Road · Starlust · FAA, page Starship"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "FAA, page Starship",
+          "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "The Space Road",
+          "url": "https://thespaceroad.com/articles/when-is-starship-flight-15/",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Starlust",
+          "url": "https://starlust.org/spacex-starship-flight-15-possible-launch-date-revealed/",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Carney et la dépendance à Starlink",
+      "chapo": "Le 30 oct., Mark Carney a dit que les restrictions de Starshield en Ukraine ont des « conséquences humaines » et que les Canadiens ne veulent pas dépendre d'un seul fournisseur qui « peut changer d'avis » (CBC).",
+      "texte": [
+        "Dans une entrevue à Politico enregistrée à Montréal le 30 oct., il dit que le Canada n'a pas lié ses défenses à ce système « et ne le ferait pas, vu le passé », et que la constellation canadienne serait opérationnelle en 2028. Ni Musk ni SpaceX n'ont répondu. CBC · TeslaNorth, 31 oct."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "TeslaNorth, 31 oct.",
+          "url": "https://teslanorth.com/2026/10/31/carney-starlink-politico/",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starlink compterait 11 184 satellites actifs sur 16 848 en orbite au 31 oct",
+      "chapo": "(environ 66 %).",
+      "texte": [
+        "Chiffre de @XFreeze, relayé par Musk, sans source primaire citée. @XFreeze"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@XFreeze",
+          "url": "https://x.com/XFreeze/status/2116579225914519759",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starlink Mini au Canada",
+      "chapo": "Aucun changement de prix ni de forfait dans la fenêtre.",
+      "texte": [
+        "Starlink Canada"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "L'épisode complet de Huge If True (Cleo Abram) sur Neuralink est en ligne (31 oct., 13 h 44 HAE)",
+      "chapo": "Visite du siège d'Austin et du robot chirurgical R1 nouvelle génération.",
+      "texte": [
+        "Musk l'a relayé à 15 h 33 HAE (« Neuralink deep dive »). C'est la version longue de l'extrait couvert dans le rapport précédent. @cleoabram · @elonmusk"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@cleoabram",
+          "url": "https://x.com/cleoabram/status/2116587096651505814",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116551882219090231",
+          "date": "2026-11-01"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116614579136635120",
+          "date": "2026-11-01"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "L'abonnement FSD au Canada reste à 99 $/mois au Canada, toujours en niveau 2 supervisé.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Côté recharge, rien de neuf au Québec, mais le futur Supercharger de Deschambault, sur l'A-40 entre Trois-Rivières et Québec, est visé pour la fin de 2026.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour le Starlink Mini au Canada, aucun changement de prix; le débat politique au Canada (Carney, Telesat retardée à la mi-2028) ne touche pas le service grand public pour l'instant.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "titreCourt": "La build FSD v14.3.13 reste à 32,7 %"
+}

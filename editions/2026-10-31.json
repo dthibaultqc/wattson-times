@@ -1,0 +1,643 @@
+{
+  "numero": 2,
+  "date": "2026-10-31",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du 29 oct., 7 h, au 31 oct., 7 h (heure de Toronto, HAE), soit depuis le rapport précédent.",
+  "tsla": {
+    "symbole": "TSLA",
+    "devise": "USD",
+    "prix": 399.81,
+    "variationPct": -0.87,
+    "dateCloture": "2026-10-30",
+    "source": {
+      "nom": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-10-31"
+    }
+  },
+  "manchette": {
+    "section": "Tesla et FSD",
+    "titre": "Aucune nouvelle build FSD pour l'Amérique du Nord",
+    "chapo": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build courante et atteint 32,2 % de la flotte suivie par TeslaFi (contre environ 28 à 29 % le 29 oct.).",
+    "texte": [
+      "Le déploiement ralentit : environ 30 installations le jour de la vérification, contre 730 à 760 par jour il y a 48 heures. NotATeslaApp, liste des mises à jour, 31 oct."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "International"
+    ],
+    "sources": [
+      {
+        "nom": "NotATeslaApp, 2026.38.6.1",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.1/release-notes",
+        "date": "2026-10-31"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "2026.38.6 et 2026.38.6.1 (29 oct.)",
+      "chapo": "Builds sans nouvelle version FSD, à 3,6 % et 0,7 % de la flotte.",
+      "texte": [
+        "Selon la page de NotATeslaApp pour 2026.38.6.1, Tesla retire l'étiquette « bêta » de Grok dans l'auto, ajoute un sélecteur rapide de langue en mode Service et une fenêtre de détail d'isolation dans le panneau haute tension. Les notes cumulatives listent aussi Emergency Drive Away (passer en Drive avec le câble Supercharger branché, en cas d'urgence, avec envoi de courts extraits caméra à Tesla), le réglage de l'énergie à l'arrivée depuis l'appli (v4.58.0 et plus) et le nivellement dynamique des phares pour « certains » Model 3 et Cybertruck, sans liste précise. NotATeslaApp, 2026.38.6.1"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, 2026.38.6.1",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.1/release-notes",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Europe : 2026.39.6 (29 oct.) avec FSD 14.2.2.6, sur 0,3 à 0,5 % de la flotte suivie",
+      "chapo": "Les notes mentionnent le tutoriel et le quiz dans la nouvelle appli « Self-Driving » avant d'activer FSD (Supervised).",
+      "texte": [
+        "Pourquoi c'est significatif : c'est la première branche 2026.39 vue dans la flotte, et elle garde le nouveau vocabulaire « Self-Driving » vu dans 2026.2.3.17. NotATeslaApp, 2026.39.6"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, 2026.39.6",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.39.6/release-notes",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Programme de parrainage FSD, États-Unis seulement (29 oct., vers 20 h 48)",
+      "chapo": "Un parrain abonné reçoit un mois gratuit (ou 99 $ US de crédit s'il a acheté FSD) quand la personne parrainée s'abonne après son essai d'un mois.",
+      "texte": [
+        "Maximum de 12 récompenses par année civile, appli 4.62.0 ou plus. Le parrainage de véhicules à 250 $ US serait retiré aux États-Unis : Rumeur / source non confirmée (TeslaNorth dit plutôt que les deux programmes coexistent; Tesla n'a pas commenté). NotATeslaApp, 30 oct. · US on Wheels, 30 oct. · Teslarati. Musk a relayé un lien d'essai le 30 oct. à 18 h 31. @elonmusk. Pourquoi c'est significatif : Tesla déplace l'incitatif de la vente d'autos vers la conversion en abonnés FSD."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, 30 oct.",
+          "url": "https://www.notateslaapp.com/news/4923/teslas-new-fsd-referral-program-is-live-how-it-works",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "US on Wheels, 30 oct.",
+          "url": "https://usonwheels.com/tesla-referral-program-change/",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-full-self-driving-becomes-main-pillar-new-referral-program/",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Tesla et Musk mettent de l'avant le témoignage de Nico Rosberg sur FSD (Supervised) en Cybertruck",
+      "chapo": "Rien de technique.",
+      "texte": [
+        "@Tesla, 30 oct., 12 h 07 · @elonmusk, 30 oct., 17 h 55"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 30 oct., 17 h 55",
+          "url": "https://x.com/elonmusk/status/2116287873918140737",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@Tesla, 30 oct., 12 h 07",
+          "url": "https://x.com/Tesla/status/2116200444276178966",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Mise à jour du service Robotaxi (30 oct., 0 h 49)",
+      "chapo": "Heures de 6 h à 2 h (avant, de 6 h à minuit), vue de la caméra arrière pendant le trajet, partage du trajet avec un proche, nouvelle Live Activity, « Calm Mode », Grok dans les Model Y, et des aides d'accessibilité (flèche de)",
+      "texte": [
+        "Heures de 6 h à 2 h (avant, de 6 h à minuit), vue de la caméra arrière pendant le trajet, partage du trajet avec un proche, nouvelle Live Activity, « Calm Mode », Grok dans les Model Y, et des aides d'accessibilité (flèche de localisation, retour haptique, contrôle de la musique au lecteur d'écran). @robotaxi. Le 29 oct. (13 h 43), Tesla dit aussi avoir tenu une « Accessibility Day » avec des personnes handicapées. @robotaxi"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@robotaxi",
+          "url": "https://x.com/robotaxi/status/2116029730793431481",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@robotaxi",
+          "url": "https://x.com/robotaxi/status/2115862218470519041",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Tesla Robotaxi LLC passe de 1 080 à 1 204 véhicules, dont 124 ajouts non Cybercab, contre 1 259 pour Waymo le 29 oct",
+      "chapo": "Tesla Robotaxi LLC passe de 1 080 à 1 204 véhicules, dont 124 ajouts non Cybercab, contre 1 259 pour Waymo le 29 oct. Le 28 oct. : 573 Cybercab et 507 Model Y. Ce sont des autorisations, pas des autos en service.",
+      "texte": [
+        "Tesla Robotaxi LLC passe de 1 080 à 1 204 véhicules, dont 124 ajouts non Cybercab, contre 1 259 pour Waymo le 29 oct. Le 28 oct. : 573 Cybercab et 507 Model Y. Ce sont des autorisations, pas des autos en service payant. Robotaxi Pulse (listes VIN de la TxDMV) · Supercharged Daily, 28 oct.. Le rapport précédent citait 1 051 véhicules selon EV.com; le nouveau chiffre le remplace."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Robotaxi Pulse (listes VIN de la TxDMV)",
+          "url": "https://robotaxi.yeaker.com/changes",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Supercharged Daily, 28 oct.",
+          "url": "https://superchargeddaily.com/dispatch/cybercab-outnumbers-model-y.html",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Brad Templeton (Forbes) avance que la télésurveillance serait quasi constante",
+      "chapo": "Tesla n'a pas publié de ratio d'opérateurs à distance.",
+      "texte": [
+        "Résumé X, 31 oct."
+      ],
+      "certitude": "speculation",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 31 oct.",
+          "url": "https://x.com/i/trending/2116375029596176688",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Les cibles du T3 restent des Annonces officielles",
+      "chapo": "Les cibles du T3 restent des Annonces officielles : Cybercab à Dallas en novembre, puis d'autres villes et la vente de flottes d'ici la fin de l'année.",
+      "texte": [
+        "Robotaxi Stats"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Robotaxi Stats",
+          "url": "https://www.robotaxistats.com/services/tesla/",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Nouveau Supercharger au Canada",
+      "chapo": "Keremeos (C.-B.), 8 bornes (30 oct., 16 h 58).",
+      "texte": [
+        "Aucune ouverture au Québec dans la fenêtre. @TeslaCharging"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaCharging",
+          "url": "https://x.com/TeslaCharging/status/2116273614022709680",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Canada",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "403,30 $ US le 29 oct. (−0,23 %), 399,81 $ US le 30 oct. (−0,87 %), intervalle du 30 de 387,52 $ à 404,22 $,",
+      "chapo": "403,30 $ US le 29 oct.",
+      "texte": [
+        "(−0,23 %), 399,81 $ US le 30 oct. (−0,87 %), intervalle du 30 de 387,52 $ à 404,22 $, environ 41,6 M d'actions, dans une séance de recul des technos. Après les heures, le 30 : 400,22 $. Yahoo Finance · WSJ"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/TSLA/history/",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "L'assemblée annuelle a lieu le 3 déc. 2026 (circulaire DEF 14A déposée le 19 oct.)",
+      "chapo": "Réélection de Musk, Denholm et Straubel, vote consultatif sur la rémunération, ratification de PwC.",
+      "texte": [
+        "Le conseil fait campagne pour ces trois noms. SEC EDGAR"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "« Tesla will be very high too », en réponse à des projections de croissance des profits de SpaceX. Pas de nouveauté sur la fusion Tesla–SpaceX",
+      "chapo": "Comités spéciaux toujours en place, aucune entente.",
+      "texte": [
+        "@elonmusk, 29 oct., 23 h 15"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 29 oct., 23 h 15",
+          "url": "https://x.com/elonmusk/status/2116005969519845870",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "« The Terafab project is going well » (30 oct., 1 h 12), en citant un compte qui relaie The Elec (Corée) sur la vitesse de décision des ingénieurs",
+      "chapo": "@elonmusk.",
+      "texte": [
+        "Les cibles qui circulent (puces tests à la mi-2027, volume fin 2028, première phase de 16,8 G$ US) viennent d'un résumé X : Rumeur / source non confirmée dans la mesure où je ne les ai pas recoupées avec un document de Tesla dans cette fenêtre. Résumé X, 30 oct."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 30 oct.",
+          "url": "https://x.com/i/trending/2116101778009932010",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "« it's taken longer than expected, but Grok 4",
+      "chapo": "« it's taken longer than expected, but Grok 4.8 will not be a disappointment », sans optimisation pour les benchmarks (30 oct., 1 h 17).",
+      "texte": [
+        "@elonmusk. Historique : le 13 sept., Musk avait décrit un modèle de 2,5 billions de paramètres sur une nouvelle pile C++, avec un entraînement qui devait se terminer « cette semaine ». Toujours aucune date, aucun identifiant d'API ni aucun benchmark officiel. Grok 4.7 reste le modèle phare documenté. AIbase · FrontierDot"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "FrontierDot",
+          "url": "https://frontierdot.com/blog/grok-4-8-timeline-what-is-verified/",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "AIbase",
+          "url": "https://news.aibase.com/news/31018",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Grok Bot dépasserait 600 000 utilisateurs actifs par jour",
+      "chapo": "Musk rappelle qu'il n'y a pas de forfait gratuit.",
+      "texte": [
+        "@XFreeze · @elonmusk, 29 oct., 17 h 39"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 29 oct., 17 h 39",
+          "url": "https://x.com/elonmusk/status/2115921600658735169",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@XFreeze",
+          "url": "https://x.com/XFreeze/status/2115779686697697557",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Falcon 9, 27 Starlink depuis Vandenberg (31 oct., vers 0 h 04), déploiement confirmé à 1 h 08",
+      "chapo": "@SpaceX.",
+      "texte": [
+        "@SpaceX"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@SpaceX",
+          "url": "https://x.com/SpaceX/status/2116396849443598707",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "SpaceX recule face aux contrats gouvernementaux",
+      "chapo": "Fin de Crew Dragon au plus tard en 2030, plus de vente de lancements commerciaux Falcon 9 pour des missions après 2028, pas de soumission pour trois nouveaux contrats de la Space Force (selon Politico), et refus de lancer les petits",
+      "texte": [
+        "Atterrisseurs lunaires CLPS (selon trois sources). Les contrats existants sont honorés. Pourquoi c'est significatif : les ressources basculent vers Starship et Starlink, et ça crée un risque de trou de capacité pour la NASA. Ars Technica, oct. 2026 · NASA, contrat Crew-15 à 17"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NASA, contrat Crew-15 à 17",
+          "url": "https://www.nasa.gov/missions/station/commercial-crew/nasa-awards-spacex-three-crew-flights-to-space-station/",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Ars Technica, oct. 2026",
+          "url": "https://arstechnica.com/space/2026/10/spacex-no-longer-needs-nasa-and-thats-a-problem-for-americas-space-agency/",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "La date de planification de la FAA reste le 8 nov",
+      "chapo": "La date de planification de la FAA reste le 8 nov. (non confirmée par SpaceX). Un résumé X avance le 12 nov., sans source primaire : le 8 nov. est plus fiable, mais ce n'est qu'un repère d'espace aérien. La licence.",
+      "texte": [
+        "La date de planification de la FAA reste le 8 nov. (non confirmée par SpaceX). Un résumé X avance le 12 nov., sans source primaire : le 8 nov. est plus fiable, mais ce n'est qu'un repère d'espace aérien. La licence de la FAA pour le retour au site et la double capture n'est pas encore émise. Behind The Black · Tech Times, 30 oct."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Tech Times, 30 oct.",
+          "url": "https://www.techtimes.com/articles/329778/20261030/spacex-finishes-starship-flight-15-static-fire-first-ship-catch-attempt-awaits-faa.htm",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Behind The Black",
+          "url": "https://behindtheblack.com/behind-the-black/points-of-information/faa-provides-tentative-dates-for-two-starship-launches-and-next-new-glenn-launch/",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starlink Mini au Canada",
+      "chapo": "Aucun changement de prix ni de forfait dans la fenêtre.",
+      "texte": [
+        "Tarifs en vigueur : Roam 100 Go à 75 $/mois, 300 Go à 110 $, illimité à 200 $ (hausse de mai 2026). Starlink Canada · Drive Tesla Canada"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla Canada",
+          "url": "https://driveteslacanada.ca/news/starlink-price-increase-us-canada/",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Hackathon de 72 h chez un participant de l'essai sur la parole",
+      "chapo": "Prototypes de fonctions pour communiquer par la pensée (fil de l'entreprise, 29 oct., 14 h 48).",
+      "texte": [
+        "@neuralink"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@neuralink",
+          "url": "https://x.com/neuralink/status/2115878416423784939",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Vidéo de Cleo Abram (Huge If True) tournée au siège d'Austin, qui montre le robot chirurgical R1 nouvelle génération; relayée par Neuralink et",
+      "chapo": "@neuralink, 14 h 12 · @elonmusk, 14 h 54.",
+      "texte": [
+        "@neuralink, 14 h 12 · @elonmusk, 14 h 54"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@neuralink, 14 h 12",
+          "url": "https://x.com/neuralink/status/2116231730373722380",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk, 14 h 54",
+          "url": "https://x.com/elonmusk/status/2116242462582989090",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@neuralink",
+          "url": "https://x.com/neuralink/status/2115878416423784939",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116296893122658424",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116035373361230325",
+          "date": "2026-10-31"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2116036703538606301",
+          "date": "2026-10-31"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "Les builds 2026.38.6 et 38.6.1 sont surtout de l'entretien (Grok sort de la bêta dans l'auto, Emergency Drive Away au Supercharger, énergie à l'arrivée réglable dans l'appli).",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Le nouveau parrainage FSD est limité aux États-Unis : rien pour l'abonnement au Canada pour l'instant.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Côté recharge, un seul nouveau Supercharger canadien (Keremeos, C.-B.), rien au Québec.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Le Starlink Mini au Canada ne bouge pas : 75 $/mois pour 100 Go pour ce palier.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "titreCourt": "Pas de nouvelle build FSD en Amérique du Nord"
+}

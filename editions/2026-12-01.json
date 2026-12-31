@@ -1,0 +1,589 @@
+{
+  "numero": 10,
+  "date": "2026-12-01",
+  "speciale": true,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du vendredi 27 nov. 2026, ~17 h 30, au mardi 1er déc., ~11 h 15 (HNE, heure de",
+  "tsla": {
+    "symbole": "TSLA",
+    "prix": 413.73,
+    "devise": "USD",
+    "variationPct": 3.43,
+    "dateCloture": "2026-11-30",
+    "source": {
+      "nom": "Yahoo Finance, historique TSLA, 1er déc., 11 h 03",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-12-01"
+    }
+  },
+  "manchette": {
+    "section": "À la une",
+    "titre": "NVIDIA et SpaceX présentent un calcul Vera Rubin destiné à l'orbite",
+    "chapo": "À GTC Washington, NVIDIA annonce Space Computing et Kyber Galaxy, un système Vera Rubin NVL72 co-conçu avec SpaceX pour des centres de calcul en orbite (72 GPU Rubin, 36 CPU Vera, un tiers du volume terrestre). Elon : « The most",
+    "texte": [
+      "Economically compelling place to put compute will be space. »"
+    ],
+    "certitude": "annonce_officielle",
+    "regions": [
+      "International"
+    ],
+    "sources": [
+      {
+        "nom": "Teslascope,",
+        "url": "https://teslascope.com/software/2026.44.3.1",
+        "date": "2026-12-01"
+      },
+      {
+        "nom": "Teslascope, liste, 1er déc.",
+        "url": "https://teslascope.com/software",
+        "date": "2026-12-01"
+      },
+      {
+        "nom": "TeslaFi, 1er déc.",
+        "url": "https://www.teslafi.com/firmware.php/1000",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "2026.44.3.1 s’élargit fortement, alors qu’elle n’en était qu’à ses premiers installs le 27 nov",
+      "chapo": "Teslascope (consulté le 1er déc. Teslascope (consulté le 1er déc. en matinée HNE) compte 51 installs (2 le 27 nov., 2 le 28, 30 le 29, 10 le 30, 7 le 1er déc.), plus 7 véhicules)",
+      "texte": [
+        "Teslascope (consulté le 1er déc. Teslascope (consulté le 1er déc. en matinée HNE) compte 51 installs (2 le 27 nov., 2 le 28, 30 le 29, 10 le 30, 7 le 1er déc.), plus 7 véhicules en attente ; distribution d’environ 2 % de la flotte suivie, dernière vague le 1er déc. Répartition : Model 3 43,1 %, Model Y 39,2 %, Model X 9,8 %, Model S et Cybertruck 3,9 % chacun ; HW4 45,1 % / HW3 54,9 % ; 92,2 % viennent de 2026.44.1 . Pays les plus représentés : É.-U. 17,65 %, Allemagne et Royaume-Uni 13,73 % chacun, France et Suisse 9,80 %, Espagne 5,88 %, autres 29,41 %. TeslaFi, échantillon plus large, en compte 130 véhicules actuellement sur cette build, avec 34 installs le 27 nov., 5 le 28, 390 le 29, 192 le 30 et 25 le 1er déc. (journée en cours). Pourquoi c’est significatif : le préconditionnement manuel de la batterie (env. 1 h avant une recharge rapide, maintien 30 min ; appli 4.63.0) n’est plus un filet confidentiel. Teslascope, 2026.44.3.1, 1er déc. · Teslascope, liste, 1er déc. · TeslaFi, 1er déc.)"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Teslascope, liste, 1er déc.",
+          "url": "https://teslascope.com/software",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "2026.44.3.1, 1er déc.",
+          "url": "https://teslascope.com/software/2026.44.3.1",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "TeslaFi, 1er déc.",
+          "url": "https://www.teslafi.com/firmware.php/1000",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "La branche atteint désormais des Model 3 Highland LR / Performance AI4 (Teslascope)",
+      "chapo": "Highland LR 2024 en Suisse le 30 nov. Highland LR 2024 en Suisse le 30 nov. ; TeslaFi : Highland LR au Colorado et en Californie, plus Allemagne, Suisse et Royaume-Uni, les 30",
+      "texte": [
+        "Nov. et 1er déc.) et le Canada. Teslascope a un Model 3 SR 2021 HW3 canadien le 30 nov. à 00 h 23 ; TeslaFi a deux Model 3 Standard Range Plus au Québec le 30 nov. (hardware AI 2.5, donc pas des Highland). Aucun Model 3 Highland canadien n’apparaît dans ces deux échantillons au 1er déc. en matinée. Teslascope, historique 2026.44.3.1 · TeslaFi, 1er déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Teslascope, historique 2026.44.3.1",
+          "url": "https://teslascope.com/software/history?version=2026.44.3.1",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "TeslaFi, 1er déc.",
+          "url": "https://www.teslafi.com/firmware.php/1000",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Teslascope,",
+          "url": "https://teslascope.com/software/2026.44.3.1",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "FSD v15.0.1 (2026.38.6.11) n’a pas progressé dans l’échantillon Teslascope",
+      "chapo": "Toujours 31 installs, 100 % Model Y AI4, 100 % États-Unis, en provenance de 2026.38.5.13.",
+      "texte": [
+        "Dernier install Teslascope : 27 nov. (1). Distribution affichée : 1,3 % de la flotte suivie, contre 1,2 % le 27 nov. ; dernière vague listée au 26 nov. TeslaFi, lui, enregistre encore un filet après le 27 nov. (2 le 27, 1 le 28, 1 le 29, 2 le 30, 0 le 1er déc. en matinée), dont un Model Y Refresh Long Range en Oregon le 30 nov. — toujours des Model Y américaines. Toujours aucune Model 3, aucune auto canadienne confirmée dans Teslascope ni dans les lignes TeslaFi consultées. Le déploiement large reste celui annoncé par Elon avec la mise à jour des Fêtes de décembre, sans nouvelle date. Teslascope, 2026.38.6.11, 1er déc. · TeslaFi, 1er déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Teslascope, 2026.38.6.11, 1er déc.",
+          "url": "https://teslascope.com/software/2026.38.6.11",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "TeslaFi, 1er déc.",
+          "url": "https://www.teslafi.com/firmware.php/1000",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Teslascope,",
+          "url": "https://teslascope.com/software/2026.44.3.1",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "La branche 2026.44.1 recule légèrement à 19,6 % de la flotte Teslascope (20,1 % le 27 nov.), ce qui cadre avec les passages vers",
+      "chapo": "Le Canada pèse 5,08 % des installs (5,12 % le 27 nov.).",
+      "texte": [
+        "Teslascope, 2026.44.1, 1er déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Teslascope, 2026.44.1, 1er déc.",
+          "url": "https://teslascope.com/software/2026.44.1",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Teslascope,",
+          "url": "https://teslascope.com/software/2026.44.3.1",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Prix FSD (Supervised) au Canada inchangé",
+      "chapo": "99 $ CA/mois (vérifié le 1er déc.).",
+      "texte": [
+        "Tesla Canada, FSD"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Canada, FSD",
+          "url": "https://www.tesla.com/en_ca/fsd",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Après la clôture de 400,00 $ US le 27 nov",
+      "chapo": "(séance écourtée), TSLA a clôturé à 413,73 $ US le 30 nov.",
+      "texte": [
+        "(ouverture 415,02, fourchette 404,11–417,00, volume ~46,4 M d’actions), soit +3,43 %. Le 28 et le 29 nov. étaient un week-end. Le 1er déc. à 11 h 03 HNE, le titre s’échangeait à 420,33 $ US (+6,60 $ US / +1,59 %, séance ouverte ; fourchette du jour 413,13–421,98). ESTIMATION : +5,1 % depuis la clôture du 27 nov. (400,00 → 420,33 $ US). Yahoo Finance, historique TSLA, 1er déc., 11 h 03 HNE"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Yahoo Finance, historique TSLA, 1er déc., 11 h 03",
+          "url": "https://finance.yahoo.com/quote/TSLA/history/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Le Wall Street Journal a rapporté le 29 nov",
+      "chapo": "Que Tesla et SpaceX discutent d’une fusion entièrement en actions et « pourraient parvenir à un accord avant la fin de l’année ou peu après », tout en prévenant que les pourparlers peuvent durer plus longtemps.",
+      "texte": [
+        "Valeur combinée citée : environ 3,4 billions $ US au moment du reportage. Le principal point ouvert serait le ratio d’échange ; des personnes proches des discussions estiment qu’une prime d’environ 20 % ou plus pourrait être nécessaire pour convaincre assez d’actionnaires Tesla. Certains intervenants avaient espéré conclure avant l’assemblée du 3 déc., selon le Journal. CNBC (30 nov., 15 h 27 HNE) reprend que les sociétés « are getting closer to striking a deal ». Aucun communiqué, aucun dépôt SEC, aucun vote de fusion à l’ordre du jour de jeudi. Rappel : le FT, le 24 nov., écrivait encore qu’un accord n’était « pas proche ». Historique utile : en juillet, Elon avait traité de « absurdly fake news » un autre article du WSJ sur une éventuelle cession des activités chinoises de Tesla ; ce démenti portait sur la Chine, pas sur l’existence des comités, qu’il a confirmée en octobre. Tesla North, 30 nov. · CNBC, 30 nov., 15 h 27 HNE · Fortune, 1er déc., 6 h 09 HNE"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Fortune, 1er déc., 6 h 09 HNE",
+          "url": "https://www.fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "CNBC, 30 nov., 15 h 27 HNE",
+          "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Tesla North, 30 nov.",
+          "url": "https://teslanorth.com/2026/11/30/tesla-spacex-merger-rumor-wsj/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Toujours les trois propositions déjà connues (réélection de Musk, Denholm et Straubel ; rémunération consultative ; auditeur PwC)",
+      "chapo": "Toujours les trois propositions déjà connues (réélection de Musk, Denholm et Straubel ; rémunération consultative ; auditeur PwC). Pas de proposition de fusion. Date limite de vote : 2 déc., 23 h 59 HNE (certains.)",
+      "texte": [
+        "Toujours les trois propositions déjà connues (réélection de Musk, Denholm et Straubel ; rémunération consultative ; auditeur PwC). Pas de proposition de fusion. Date limite de vote : 2 déc., 23 h 59 HNE (certains courtiers plus tôt). SEC, DEFA14A, 23 nov. · votetesla.com"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "SEC, DEFA14A, 23 nov.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926131169/tm267596d17_defa14a.htm",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "votetesla.com",
+          "url": "https://www.votetesla.com/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Le 1er déc., à GTC Washington, NVIDIA a annoncé NVIDIA Space Computing et l’infrastructure Kyber Galaxy, co-conçue avec SpaceX",
+      "chapo": "Le système emporte le calcul Vera Rubin NVL72 en orbite : 72 GPU NVIDIA Rubin et 36 CPU NVIDIA Vera reliés par NVLink, architecture tolérante aux radiations, matériaux à faible dégazage, design compact sans câbles, même densité de",
+      "texte": [
+        "Calcul qu’au sol dans un tiers du volume. Les centres orbitaux visés seraient intégrés à des satellites SpaceX 100 % solaires en orbite basse, avec boucles de refroidissement liquide et radiateurs déployables. CUDA reste le même environnement logiciel (GeoNeMo, cuGeo, cuRF, TensorRT-LLM, cuDNN). Elon, cité dans le communiqué : « The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with supercompute to orbit at a scale that was once unimaginable. » Sur X, à 9 h 11 HNE, il a ajouté que la performance est « significantly higher than a standard Vera Rubin rack. How much higher? You’ll see. » CNBC (5 h 00 HNE) évoque un premier lancement « l’année prochaine » ; le communiqué NVIDIA ne date pas le premier vol. La page officielle Grok Build (30 nov.) vise 2027 pour « our first Starmind satellite ». Ce sont des annonces et des objectifs, pas un lancement confirmé. Pourquoi c’est significatif : c’est la première architecture de référence publique NVIDIA–SpaceX pour du calcul en orbite, liée à Starship et à Starmind. NVIDIA, 1er déc. · @elonmusk, 1er déc., 9 h 11 HNE · CNBC, 1er déc., 5 h 00 HNE"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 1er déc., 9 h 11 HNE",
+          "url": "https://x.com/elonmusk/status/2127767663716040768",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "@elonmusk, 1er déc.",
+          "url": "https://x.com/elonmusk/status/2127649296447418700",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "NVIDIA, 1er déc.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "déc., 5 h 00 HNE",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "« Total power generation for Starbase compute probably reaches 8 to 10GW",
+      "chapo": "« Total power generation for Starbase compute probably reaches 8 to 10GW. » C’est une estimation d’Elon (« probably »), pas un chiffre d’exploitation confirmé. @elonmusk, 1er déc.",
+      "texte": [
+        "« Total power generation for Starbase compute probably reaches 8 to 10GW. » C’est une estimation d’Elon (« probably »), pas un chiffre d’exploitation confirmé. @elonmusk, 1er déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 1er déc.",
+          "url": "https://x.com/elonmusk/status/2127649296447418700",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Deux Falcon 9 le 29 nov. 1) NG-25 / Cygnus XL (S.S. James « Jim » A. Lovell)",
+      "chapo": "décollage à 10 h 47 HNE depuis le SLC-40 (Cap Canaveral), environ 11 000 lb de cargo vers l’ISS ; capture par le Canadarm2 à 2 h 54 HNE le 1er déc. décollage à 10 h 47 HNE depuis",
+      "texte": [
+        "Le SLC-40 (Cap Canaveral), environ 11 000 lb de cargo vers l’ISS ; capture par le Canadarm2 à 2 h 54 HNE le 1er déc. (Jessica Watkins, assistée de Luke Delaney). Séjour prévu jusqu’en mai 2027. 2) USSF-380 : décollage à 20 h 22 PT / 23 h 22 HNE depuis le SLC-4E (Vandenberg) ; le premier étage (27e vol) a atterri sur le drone Of Course I Still Love You. NASA, 29 nov., 11 h 19 HNE · NASA, 1er déc., 3 h 04 HNE · SpaceX, USSF-380 · @SpaceX, 30 nov., 4 h 17 HNE"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX, 30 nov., 4 h 17 HNE",
+          "url": "https://x.com/SpaceX/status/2127331223408132364",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "NASA, 29 nov., 11 h 19 HNE",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "NASA, 1er déc., 3 h 04 HNE",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "SpaceX, USSF-380",
+          "url": "https://www.spacex.com/launches/ussf380/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "h 22 HNE",
+          "url": "https://x.com/Starlink/status/2127468290918551566",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Cursor devient Grok Build. Le 30 nov., SpaceXSI et Cursor unifient leurs outils de code sous cette marque",
+      "chapo": "L’appli bureau Cursor devient l’appli Grok Build ; le TUI Grok Build intègre le « agent harness » de Cursor et des modèles tiers.",
+      "texte": [
+        "L’Agents Window a été réécrit (chargé plus vite, moins de mémoire, « 3x more responsive ») et est en bêta ouverte. À compter du 7 déc., il faudra étiqueter @Build plutôt que @Cursor dans Slack, GitHub, Linear et Jira ; les appels CLI/API à agent restent valides. Grok 4.8, lui, n’a toujours aucune sortie générale : la page de nouvelles et les notes d’API listent encore Grok 4.7 (21 sept.) comme modèle frontière le plus récent. Le « encore une semaine ou deux » d’Elon (17 nov.) menait vers environ le 1er déc. et est échu, sans identifiant ni prix pour 4.8. Historique déjà documenté : entraînement « cette semaine » (13 sept.), « plus long que prévu » (30 oct.), soft rollout « later this week » (10 nov.). Grok, 30 nov. · SpaceXSI, nouvelles · SpaceXSI, notes de version API"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "notes de version API",
+          "url": "https://docs.x.ai/developers/release-notes",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "SpaceXSI, nouvelles",
+          "url": "https://x.ai/news",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Grok, 30 nov.",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "La promo Starlink −50 % sur le service Résidentiel pendant 6 mois est officiellement close",
+      "chapo": "@Starlink a rappelé le 30 nov.",
+      "texte": [
+        "À 13 h 22 HNE que c’étaient les « final hours » et que l’offre prenait fin « tonight in select areas ». Rien de nouveau sur le Mini 2 au Canada (toujours ni prix ni date) ni, dans les sources vérifiées ce matin, sur le forfait itinérant des clients déjà abonnés. @Starlink, 30 nov., 13 h 22 HNE"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "@Starlink, 30 nov., 13",
+          "url": "https://x.com/Starlink/status/2127468290918551566",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Nouveau Superchargeur à Mississauga, 8 bornes",
+      "chapo": "Drive Tesla Canada précise 5980 rue Hurontario, Circle K, V3 jusqu'à 250 kW, ouvert 24 h.",
+      "texte": [
+        "nouveau Superchargeur à Mississauga (Ontario), Hurontario Street, 8 bornes. nouveau Superchargeur à Mississauga (Ontario), Hurontario Street, 8 bornes. Drive Tesla Canada (30 nov., 18 h 50 HNE) précise 5980 rue Hurontario, Circle K, V3 jusqu’à 250 kW, ouvert 24 h. Le chantier datait de juin 2023 ; le raccordement au réseau a tardé (LRT Hurontario à proximité). Tarifs Tesla : 0,28 $/kWh de minuit à 8 h, 0,44 $/kWh le reste du temps ; non-Tesla (adaptateur NACS) : 0,41 puis 0,62 $/kWh. @TeslaCharging, 30 nov. · Drive Tesla Canada, 30 nov., 18 h 50 HNE"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla Canada, 30 nov., 18 h 50 HNE",
+          "url": "https://driveteslacanada.ca/news/mississauga-hurontario-supercharger-open/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Drive Tesla Canada, 30 nov.",
+          "url": "https://driveteslacanada.ca/news/tesla-supercharger-waitlist-queue-jumping-warning/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "@TeslaCharging, 30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127538553894920296",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "@TeslaCharging,",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Nouveau Superchargeur à Surrey (C.-B.), 3211, 152 Street, 12 bornes",
+      "chapo": "@TeslaCharging, 30 nov.",
+      "texte": [
+        "@TeslaCharging, 30 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaCharging, 30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127538553894920296",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "@TeslaCharging,",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Tesla envoie désormais un avis « Waitlist Required » à qui recharge sans joindre la file d’attente virtuelle sur un Superchargeur occupé («)",
+      "chapo": "La file est déployée sur 300 sites aux É.- U.",
+      "texte": [
+        "(élargissement avant Thanksgiving). Tesla n’a pas dit combien d’infractions déclenchent une restriction, ni ce qu’elle signifie, ni de calendrier canadien. Drive Tesla Canada (30 nov., 10 h 08 HNE) note que le Canada n’est pas encore visé. Not a Tesla App, 29 nov. · Drive Tesla Canada, 30 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla Canada, 30 nov.",
+          "url": "https://driveteslacanada.ca/news/tesla-supercharger-waitlist-queue-jumping-warning/",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Not a Tesla App, 29 nov.",
+          "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "À 18 h 43 HNE, cherche 20 participants atteints de SLA pour l’essai pivot LINK (contrôle d’appareils)",
+      "chapo": "À 18 h 43 HNE, cherche 20 participants atteints de SLA pour l’essai pivot LINK (contrôle d’appareils numériques par la pensée), après l’approbation FDA déjà rapportée le 25 nov.",
+      "texte": [
+        "L’implant N1 reste un dispositif expérimental ; sécurité et efficacité ne sont pas établies. Le chiffre de 20, jusqu’ici seulement avancé par NeuraPod, est maintenant dit par Neuralink. Ce n’est toujours pas une autorisation de mise en marché. @neuralink, 30 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@neuralink, 30 nov.",
+          "url": "https://x.com/neuralink/status/2127548997392826786",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "30 nov.",
+          "url": "https://x.com/TeslaCharging/status/2127594907250667825",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "FSD v15 n’a toujours pas touché de Model 3, ni aucune auto au Canada, dans Teslascope (31 installs, inchangé depuis le 27 nov.) ni dans les lignes TeslaFi consultées.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour un éventuel réabonnement, le tarif reste 99 $ CA/mois ; rien ne presse tant que v15 n’apparaît pas sur des Model 3 canadiennes.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "et en Europe, et le Canada (SRP au Québec, pas encore de Highland dans les échantillons).",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Le préconditionnement manuel (environ 1 h avant un Superchargeur, depuis l'auto ou l'appli 4.63.0) est l’ajout le plus utile pour l’hiver, surtout pour un arrêt imprévu.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Recharge : Mississauga–Hurontario (8 bornes V3, 250 kW) et Surrey–152 Street (12 bornes) sont ouverts, utiles en corridor ontarien ou vers l’Ouest.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Terrebonne V4 et Repentigny : toujours aucune date.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour le Starlink Mini au Canada : la promo de −50 % sur le Résidentiel s’est terminée le 30 nov.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Mini 2 : toujours rien au Canada.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "titreCourt": "NVIDIA et SpaceX présentent un calcul orbital"
+}

@@ -1,0 +1,734 @@
+{
+  "numero": 4,
+  "date": "2026-11-03",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du 1er nov., 7 h, au 3 nov., 7 h (HNE, heure de Toronto), soit depuis le rapport",
+  "tsla": {
+    "symbole": "TSLA",
+    "prix": 403.82,
+    "devise": "USD",
+    "variationPct": 1.0,
+    "dateCloture": "2026-11-02",
+    "source": {
+      "nom": "Yahoo Finance, TSLA",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-11-03"
+    }
+  },
+  "manchette": {
+    "section": "Tesla et FSD",
+    "titre": "Aucune nouvelle build FSD pour l'Amérique du Nord",
+    "chapo": "2026.38.5.11 (FSD v14.3.13 HW4 / v14.3 Lite HW3) reste la build FSD courante, à 33,4 % de la flotte suivie par TeslaFi, avec seulement 6 installations le jour de la vérification : le déploiement est terminé en pratique.",
+    "texte": [
+      "La branche sans nouveauté FSD 2026.38.6 monte à 9,4 % (5,3 % au dernier rapport) et 2026.38.6.1 à 1,5 %. NotATeslaApp, liste des mises à jour, 3 nov."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "International"
+    ],
+    "sources": [
+      {
+        "nom": "NotATeslaApp, liste des mises à jour, 3 nov.",
+        "url": "https://www.notateslaapp.com/software-updates/",
+        "date": "2026-11-03"
+      },
+      {
+        "nom": "NotATeslaApp",
+        "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+        "date": "2026-11-03"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "Nouvelle build 2026.38.6.2 (2 nov.), encore à 0 % de la flotte suivie. Notes",
+      "chapo": "Retrait de l'étiquette « bêta » de Grok dans l'auto (S, 3, X, Y, Cybertruck); en mode Service, bouton pour changer la langue de l'écran et fenêtre d'état d'isolation haute tension par composant (valeurs de résistance d'isolation,)",
+      "texte": [
+        "Retrait de l'étiquette « bêta » de Grok dans l'auto (S, 3, X, Y, Cybertruck); en mode Service, bouton pour changer la langue de l'écran et fenêtre d'état d'isolation haute tension par composant (valeurs de résistance d'isolation, alertes et codes DTC); FSD Streaks pour les S/X à processeur Intel et HW3; animation du badge Launch Series du Model Y L. Une build 2026.32.300 datée du 2 nov. apparaît aussi, sans notes publiées. Pourquoi c'est significatif : Grok sort officiellement de bêta dans l'habitacle; le reste, c'est de la maintenance. NotATeslaApp, notes 2026.38.6.2"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, notes 2026.38.6.2",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.2/release-notes",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Les résumés X des 1er et 2 nov. compilent des récits contradictoires sur v14.3.13",
+      "chapo": "Manœuvres d'évitement réussies d'un côté, sorties de voie, freinages fantômes et une collision avec un motocycliste de l'autre.",
+      "texte": [
+        "Aucune donnée de flotte, aucune réponse de Tesla. Des propriétaires réclament aussi une option « nid-depoule » dans l'écran de rétroaction après une intervention; l'affirmation que des ingénieurs l'auraient mise sur la feuille de route n'est pas sourcée. Résumé X, 2 nov. · Résumé X, nids-de-poule, 2 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, nids-de-poule, 2 nov.",
+          "url": "https://x.com/i/trending/2117358117029626004",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116918077283610993",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116375029596176688",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117102971360075803",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117227338731511923",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117057808290214210",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Robotaxi lancé à Fort Worth (Texas) le 2 nov",
+      "chapo": "À 7 h HNE (6 h CT), sans surveillant à bord.",
+      "texte": [
+        "Annonce de @robotaxi le 2 nov. à 0 h 36 HNE (« Robotaxi available in Fort Worth starting tomorrow, 6am »). Zone d'environ 143 mi² (environ 370 km²), centrée sur le centre-ville, de Saginaw à Benbrook. C'est la septième ville non supervisée (après Austin, Dallas, Houston, Miami, Orlando, Tampa) et la troisième zone en superficie après Austin (272 mi²) et Houston (254 mi²). C'est la première nouvelle ville en environ trois mois. Le Fort Worth Report a fait un trajet de 15 minutes en circulation dense le jour même; l'appli a d'abord annulé la course puis facturé 8,98 $ US trois fois pour le même trajet. Tesla n'a publié ni nombre de véhicules ni tarif pour Fort Worth. @robotaxi, 2 nov. · NotATeslaApp, 2 nov. · Fort Worth Report, 2 nov. Pourquoi c'est significatif : ouvrir d'un coup une zone de cette taille, sans phase supervisée annoncée, est un pas d'échelle; Tesla n'a pas dit si les zones de Dallas et de Fort Worth seront reliées. Prochaines villes listées par Tesla : San Antonio, Phoenix, Las Vegas et Jacksonville, sans date."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Fort Worth Report, 2 nov.",
+          "url": "https://fortworthreport.org/2026/11/02/robotaxis-roll-into-fort-worth-as-tesla-expands-service/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "NotATeslaApp, 2 nov.",
+          "url": "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@robotaxi, 2 nov.",
+          "url": "https://x.com/robotaxi/status/2117128711761985656",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@robotaxi",
+          "url": "https://x.com/robotaxi/status/2117333557077250104",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Le registre de la DMV du Texas compterait maintenant 1 244 véhicules Tesla (671 Model Y, 573 Cybercab) contre 1 259 pour Waymo, après 124 Model Y",
+      "chapo": "Chiffre d'un résumé X basé sur des traqueurs, pas recoupé avec la DMV.",
+      "texte": [
+        "Ce sont des autorisations, pas des véhicules en service. Résumé X, 2 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116918077283610993",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116375029596176688",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117102971360075803",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117227338731511923",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117057808290214210",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Tournée d'exposition du Cybercab en Europe, 12 arrêts dans 9 pays, du 5 nov",
+      "chapo": "(Auto Zürich, du 5 au 8) jusqu'au salon de Bruxelles (du 8 au 17 janv.) et à Vienne (du 14 au 17 janv.), dont quatre arrêts en Allemagne.",
+      "texte": [
+        "Annonce de @teslaeurope le 2 nov. Exposition seulement : aucun trajet, aucune vente et aucun échéancier Robotaxi pour l'Europe. Aucune tournée canadienne n'est annoncée. TeslaNorth, 2 nov. · NotATeslaApp"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "TeslaNorth, 2 nov.",
+          "url": "https://teslanorth.com/2026/11/02/tesla-cybercab-europe-tour/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "TeslaNorth, 2 nov.",
+          "url": "https://teslanorth.com/2026/11/02/spacex-starfall-1000kg-drug-chip/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Rappel : la cible officielle Cybercab à Dallas en novembre tient toujours; rien de neuf dans la fenêtre",
+      "chapo": "Une collection de produits dérivés Cybercab est arrivée sur Tesla Shop le 2 nov.",
+      "texte": [
+        "(14 h 10 HNE), sans portée technique. @robotaxi"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@robotaxi",
+          "url": "https://x.com/robotaxi/status/2117333557077250104",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Aucune nouvelle ouverture de Supercharger au Canada dans la fenêtre",
+      "chapo": "@TeslaCharging a annoncé Lorton (Virginie, 12 bornes), Antalya (Turquie) et Sayram Lake (Chine).",
+      "texte": [
+        "Les derniers sites canadiens, Keremeos (C.-B., 8 bornes, 30 oct.) et Norwood (Ont., 8 bornes), sont antérieurs à la fenêtre. @TeslaCharging · TeslaNorth, 1er nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "TeslaNorth, 1er nov.",
+          "url": "https://teslanorth.com/2026/11/01/keremeos-norwood-superchargers/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@TeslaCharging",
+          "url": "https://x.com/TeslaCharging/status/2116978284923953301",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Canada",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Montréal, Saint-Léonard (Carrefour Carnaval, 6675 rue Jean-Talon Est, service sud de l'A-40 Est près de)",
+      "chapo": "Montréal, Saint-Léonard (Carrefour Carnaval, 6675 rue Jean-Talon Est, service sud de l'A-40 Est près de Langelier, 12 bornes, construction confirmée le 12 oct.), dans l'est de Montréal; et Deschambault (A-40, sortie 254), visé pour la",
+      "texte": [
+        "Fin de 2026. Aucune date d'ouverture officielle pour l'un ou l'autre. Charge News Canada, 12 oct. · Charge News Canada, Deschambault"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Charge News Canada, Deschambault",
+          "url": "https://chargenews.ca/blog/tesla-supercharger-deschambault-construction-2026/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Charge News Canada, 12",
+          "url": "https://chargenews.ca/blog/tesla-montreal-supercharger-construction-qc/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Canada",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "TSLA a fermé à 403,82 $ US le 2 nov",
+      "chapo": "(+1,00 %; haut 414,23 $, bas 397,61 $; environ 43 M d'actions).",
+      "texte": [
+        "SPCX a fermé à 136,37 $ US (+1,22 %; haut 142,05 $), après le recul de 6,37 % du 30 oct. à 134,72 $ (le chiffre du résumé X du dernier rapport est donc confirmé). Yahoo Finance, TSLA · StockAnalysis, SPCX"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Yahoo Finance, TSLA",
+          "url": "https://finance.yahoo.com/quote/TSLA/history/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "StockAnalysis, SPCX",
+          "url": "https://stockanalysis.com/stocks/spcx/history/",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Les comités spéciaux indépendants des conseils de Tesla et de SpaceX qui étudient une fusion, formés en octobre, ont refait surface dans les",
+      "chapo": "Les ratios de 2:1 à 5,5:1 qui circulent sont des modèles d'investisseurs.",
+      "texte": [
+        "Résumé X, 2 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116918077283610993",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116375029596176688",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117102971360075803",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117227338731511923",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117057808290214210",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Rien d'officiel de @Tesla_Optimus dans la fenêtre",
+      "chapo": "Les articles du 2 nov.",
+      "texte": [
+        "Sur la « production de qualité série » à Fremont reprennent le rapport et l'appel du T3 (montée en cadence d'au moins un an, livraisons externes possibles à la fin de 2027 selon Musk, AI5 dans Optimus en avril, vidéo de la nouvelle version promise « d'ici un à deux mois »). Ce n'est pas nouveau. upday, 2 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "upday, 2 nov.",
+          "url": "https://www.upday.com/uk/tesla-begins-series-quality-production-of-optimus-robot-at-fremont-factory/hwe7xnd",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Musk confirme que les limites ont été resserrées pour des raisons de coût",
+      "chapo": "Musk confirme que les limites ont été resserrées pour des raisons de coût. Le 1er nov. à 15 h 34 HNE, en réponse à une demande de réinitialisation des quotas : « The cost of serving Grok Bot was unsustainably high.",
+      "texte": [
+        "Musk confirme que les limites ont été resserrées pour des raisons de coût. Le 1er nov. à 15 h 34 HNE, en réponse à une demande de réinitialisation des quotas : « The cost of serving Grok Bot was unsustainably high relative to revenue ». À 16 h 37, il suggère de passer à un forfait d'utilisation supérieur. Ça confirme la cause de la hausse soudaine des compteurs hebdomadaires signalée dans le rapport précédent (classée rumeur). Aucun chiffre de coût ni de nouveau quota n'est publié. @elonmusk, 15 h 34 · @elonmusk, 16 h 37 Annonce officielle— Musk dit aussi (1er nov., 18 h 20 HNE) que l'équipe déploie « a few dozen fixes, features » sept jours sur sept. Le 2 nov., il relaie une vidéo des nouveautés de Grok Bot : cartes et pages produits, suivi de commandes, paiements, modes personnalisés, Team Bots, contacts dans le Vault. @elonmusk, 1er nov. · @elonmusk, 2 nov., 20 h 05"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 2 nov., 20 h 05",
+          "url": "https://x.com/elonmusk/status/2117422818648555595",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@elonmusk, 1er nov.",
+          "url": "https://x.com/elonmusk/status/2117033967782113327",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@elonmusk, 15 h 34",
+          "url": "https://x.com/elonmusk/status/2116992258520064397",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@elonmusk, 16 h 37",
+          "url": "https://x.com/elonmusk/status/2117008189195800814",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@elonmusk, 2 nov.",
+          "url": "https://x.com/elonmusk/status/2117252866503290905",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Le filigrane invisible par défaut sur l'API Grok entre en vigueur le 7 nov.; Anthropic applique une mesure semblable aux modèles Claude depuis le",
+      "chapo": "Les deux citent l'AI Act européen.",
+      "texte": [
+        "Résumé X, 2 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116918077283610993",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116375029596176688",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117102971360075803",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117227338731511923",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117057808290214210",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "SpaceX en pourparlers avec EchoStar pour acheter Boost Mobile ou accéder à son réseau (environ 7,4 M d'abonnés, MVNO qui loue sa capacité à AT&T)",
+      "chapo": "Musk aurait rencontré le président d'EchoStar, Charlie Ergen, en octobre.",
+      "texte": [
+        "Le Post rapporte que Verizon, AT&T et TMobile auraient refusé l'accès à leurs réseaux. Obstacle clé : les ententes MVNO de Boost ne seraient pas transférables sans l'accord d'AT&T et de T-Mobile. Ni SpaceX ni EchoStar n'ont commenté; EchoStar a pris environ 4 % avant l'ouverture le 2 nov. Contexte confirmé : le directeur financier Bret Johnsen a dit à l'appel du T3 que SpaceX vise à « become a major mobile carrier » aux États-Unis, et SpaceX a acheté pour 8 G$ US de spectre en octobre. Reuters via Investing.com, 2 nov. · Telecoms.com, 3 nov. · Axios, 3 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Reuters via Investing.com, 2 nov.",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-in-talks-to-buy-boost-mobile-or-use-its-network-washington-post-reports-4990666",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Telecoms.com, 3 nov.",
+          "url": "https://www.telecoms.com/satellite/spacex-now-has-its-eye-on-boost-mobile",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Axios, 3 nov.",
+          "url": "https://www.axios.com/2026/11/03/elon-musk-spacex-boost-mobile-wireless-market",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Toujours aucune date de SpaceX",
+      "chapo": "Toujours aucune date de SpaceX. Les deux étages ont fait leur mise à feu statique (Booster 22 le 25 oct., Ship 42 le 27 oct.). La licence de la FAA pour le retour au site et la double capture n'est pas émise. Le NET.",
+      "texte": [
+        "Toujours aucune date de SpaceX. Les deux étages ont fait leur mise à feu statique (Booster 22 le 25 oct., Ship 42 le 27 oct.). La licence de la FAA pour le retour au site et la double capture n'est pas émise. Le NET le plus récent est le 12 nov., selon les données de planification de la FAA; le 8 nov. est dépassé. Historique des délais : « dans 4 à 6 semaines » le 10 oct. et « avant l'Action de grâce américaine » (26 nov.); « le mois prochain » le 20 oct. Tesla News Wire, 2 nov. · Starlust"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Tesla News Wire, 2 nov.",
+          "url": "https://teslanewswire.com/articles/starship-flight-15-booster-ship-static-fires-complete-faa-licence-pending-no-launch-date-nov-2-2026",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Starlust",
+          "url": "https://starlust.org/spacex-starship-flight-15-possible-launch-date-revealed/",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Aucun lancement SpaceX dans la fenêtre. Les sources se contredisent sur la suite",
+      "chapo": "NASASpaceflight (2 nov.) place USSF-432 (Falcon 9, B1095, Vandenberg) le 4 nov.",
+      "texte": [
+        "À 20 h 14 HNE, puis une seconde mission USSF le 8 nov. à 22 h 17 HNE, sans mission Starlink cette semaine. AS USA parle plutôt d'USSF-432 reporté au 6 nov. et de Starlink 15-21 le 5 nov. NASASpaceflight est la source la plus fiable; la page de SpaceX fera foi. NASASpaceflight, 2 nov. · SpaceX, USSF-432"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "NASASpaceflight, 2 nov.",
+          "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-110226/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "SpaceX, USSF-432",
+          "url": "https://www.spacex.com/launches/ussf432",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "@elonmusk, 10 h 08 · @elonmusk, 22 h 43",
+      "titre": "Starfall (capsule de microgravité non habitée, jusqu'à 1 000 kg, 1 kW, liaison Starlink continue, lancement sur Falcon 9 ou Starship, amerrissage)",
+      "chapo": "Le service a été annoncé le 20 oct.",
+      "texte": [
+        "Avec le deuxième vol de démonstration; des clients (SpaceMD, Space Cargo Unlimited) sont cités pour 2028–2029 selon des résumés, sans confirmation de SpaceX. SpaceX, Starfall · TeslaNorth, 2 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "TeslaNorth, 2 nov.",
+          "url": "https://teslanorth.com/2026/11/02/tesla-cybercab-europe-tour/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "TeslaNorth, 2 nov.",
+          "url": "https://teslanorth.com/2026/11/02/spacex-starfall-1000kg-drug-chip/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "SpaceX, Starfall",
+          "url": "https://www.spacex.com/starfall",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "@elonmusk, 10 h 08 · @elonmusk, 22 h 43",
+      "titre": "Des publications virales sur un ultimatum de l'UE (amende de 5 G€ pour X, coupure de Starlink, créneaux de lancement européens révoqués) ne",
+      "chapo": "Résumé X, 2 nov.",
+      "texte": [
+        "Résumé X, 2 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116918077283610993",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116375029596176688",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117102971360075803",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117227338731511923",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2117057808290214210",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "@elonmusk, 10 h 08 · @elonmusk, 22 h 43",
+      "titre": "Musk a relayé deux sauvetages attribués à Starlink",
+      "chapo": "Le Colorado (29 oct., Starlink utilisé par l'équipe de recherche et sauvetage selon un résumé X; je n'ai pas consulté la source locale) et un catamaran dans l'Atlantique en décembre 2024 (Rumeur / source non confirmée : les rapports)",
+      "texte": [
+        "Le Colorado (29 oct., Starlink utilisé par l'équipe de recherche et sauvetage selon un résumé X; je n'ai pas consulté la source locale) et un catamaran dans l'Atlantique en décembre 2024 (Rumeur / source non confirmée : les rapports d'origine ne mentionnent pas Starlink). @elonmusk, 2 nov. · Résumé X, Atlantique"
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, Atlantique",
+          "url": "https://x.com/i/trending/2117479210667106642",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@elonmusk, 2 nov.",
+          "url": "https://x.com/elonmusk/status/2117252866503290905",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "@elonmusk, 10 h 08 · @elonmusk, 22 h 43",
+      "titre": "Starlink Mini au Canada",
+      "chapo": "Aucun changement de prix ni de forfait dans la fenêtre.",
+      "texte": [
+        "Starlink Canada"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Starlink",
+          "url": "https://starlink.com/ca/service-plans",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Correction au rapport du 1er nov. — Annonce officielle (Musk)",
+      "chapo": "La déclaration sur Blindsight existe bel et bien.",
+      "texte": [
+        "Le 30 oct. à 0 h 10 HAE, Musk a écrit que Blindsight est « ready from an engineering standpoint. Just waiting on regulatory approval. » Elle date d'avant la fenêtre du rapport précédent, ce qui explique que je ne l'aie pas trouvée. Blindsight a la désignation « Breakthrough Device » de la FDA, ce qui n'est pas une approbation; aucune date d'essai humain n'est donnée. @elonmusk, 30 oct. · Tom's Hardware, 1er nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Tom's Hardware, 1er nov.",
+          "url": "https://www.tomshardware.com/peripherals/wearable-tech/elon-musk-says-neuralink-is-ready-to-cure-blindness-says-blindsight-will-enable-even-those-who-are-completely-blind-or-have-never-seen-to-see",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "@elonmusk, 30 oct.",
+          "url": "https://x.com/elonmusk/status/2116019939056513218",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Un participant atteint de SLA a atteint 75 mots/min avec 5,8 % d'erreur sur un vocabulaire de 125 000 mots, dès sa première semaine",
+      "chapo": "Un participant atteint de SLA a atteint 75 mots/min avec 5,8 % d'erreur sur un vocabulaire de 125 000 mots, dès sa première semaine. Résultat d'un seul participant, sans publication révisée par les pairs et sans.",
+      "texte": [
+        "Un participant atteint de SLA a atteint 75 mots/min avec 5,8 % d'erreur sur un vocabulaire de 125 000 mots, dès sa première semaine. Résultat d'un seul participant, sans publication révisée par les pairs et sans préciser s'il s'agit d'un pic ou d'une moyenne. Compsmag, 2 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Compsmag, 2 nov.",
+          "url": "https://www.compsmag.com/news/neuralink-reports-75-words-per-minute-in-early-als-speech-restoration-trial/",
+          "date": "2026-11-03"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "Pour les Model 3 Highland HW4, rien de nouveau côté FSD : 2026.38.5.11 avec v14.3.13 reste la build à avoir, et son déploiement est terminé.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "La prochaine build susceptible d'arriver est 2026.38.6.x, sans changement de FSD; 2026.38.6.2 retire l'étiquette « bêta » de Grok dans l'auto.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "L'abonnement FSD au Canada reste à 99 $/mois au Canada, en niveau 2 supervisé; Fort Worth et la tournée européenne du Cybercab ne changent rien au calendrier canadien, et je n'ai rien trouvé de nouveau de Transports Canada sur la conduite non supervisée.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour le Starlink Mini au Canada, aucun changement; le dossier Boost Mobile ne touche que le marché américain du sans-fil.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "titreCourt": "Pas de nouvelle build FSD en Amérique du Nord"
+}

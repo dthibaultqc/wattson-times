@@ -1,0 +1,640 @@
+{
+  "numero": 8,
+  "date": "2026-11-20",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du samedi 14 nov., 7 h, au vendredi 20 nov. 2026, 8 h (HNE, heure de Toronto). Tout a",
+  "tsla": {
+    "symbole": "TSLA",
+    "prix": 374.41,
+    "devise": "USD",
+    "variationPct": -2.43,
+    "dateCloture": "2026-11-19",
+    "source": {
+      "nom": "Yahoo Finance, historique TSLA",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-11-20"
+    }
+  },
+  "manchette": {
+    "section": "À la une",
+    "titre": "Première capture d'un vaisseau Starship le 14 nov",
+    "chapo": "Vers 16 h 20 HNE (Ship 42, bras de Mechazilla). Le Super Heavy B22 avait avorté sa capture la veille : brûlage de retour interrompu par une masse de carburant trop basse (cause encore à l'étude), puis abort GNC et destruction en mer.",
+    "texte": [
+      "Vers 16 h 20 HNE (Ship 42, bras de Mechazilla). Le Super Heavy B22 avait avorté sa capture la veille : brûlage de retour interrompu par une masse de carburant trop basse (cause encore à l'étude), puis abort GNC et destruction en mer."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "International"
+    ],
+    "sources": [
+      {
+        "nom": "Teslascope, 2026.38.5.13, 20",
+        "url": "https://teslascope.com/software/2026.38.5.13",
+        "date": "2026-11-20"
+      },
+      {
+        "nom": "Teslascope, liste, 20 nov.",
+        "url": "https://teslascope.com/software",
+        "date": "2026-11-20"
+      },
+      {
+        "nom": "NotATeslaApp, notes 2026.38.5.13",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.13/release-notes",
+        "date": "2026-11-20"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "2026.38.5.13 (v14.3.13 HW4) se déploie au Canada",
+      "chapo": "Teslascope consigne plusieurs Model 3 AWD LR 2024 HW4 canadiennes passées de .5.12 à .5.13 entre le 14 et le 18 nov.",
+      "texte": [
+        "Au 20 nov., Teslascope place cette build à 24,6 % de la flotte suivie (vague encore aujourd'hui, Amérique du Nord); .5.12 recule à 1,3 %. NotATeslaApp / TeslaFi, échantillon différent, affiche 15,6 %. Notes FSD inchangées (Automatic Collision Evasion sur HW4, Emergency Drive Away, Set Arrival Energy). « Upcoming » toujours le même : raisonnement étendu, évitement des nids-de-poule. Teslascope, 2026.38.5.13, 20 nov. · Teslascope, liste, 20 nov. · NotATeslaApp, notes 2026.38.5.13"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, notes 2026.38.5.13",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.13/release-notes",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Teslascope, 2026.38.5.13, 20",
+          "url": "https://teslascope.com/software/2026.38.5.13",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Teslascope, liste, 20 nov.",
+          "url": "https://teslascope.com/software",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Nouvelle branche 2026.44.1 (première détection Teslascope le 16 nov.; notes NotATeslaApp datées du 17 nov.)",
+      "chapo": "Même pile FSD v14.3.13 (HW4) / v14.3 Lite (HW3).",
+      "texte": [
+        "Nouveauté documentée : Charger Network View (regroupement des épingles de bornes au zoom normal, plus de chargeurs tiers). Teslascope : 6,7 % (Amérique du Nord, Europe, Taïwan), dont des installs canadiennes dans l'échantillon, surtout HW3. TeslaFi / NotATeslaApp : 13,6 %. Aucune Model 3 HW4 canadienne n'apparaît dans l'échantillon Teslascope de 2026.44.1 consulté ce matin. Toujours pas de v14.4 ni de v15. Pourquoi c'est significatif : Tesla pousse une nouvelle branche hebdomadaire et élargit .5.13, mais sans saut fonctionnel FSD. NotATeslaApp, notes 2026.44.1 · Teslascope, 2026.44.1 · Tesla Oracle, 18 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, notes 2026.44.1",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Teslascope, 2026.44.1",
+          "url": "https://teslascope.com/software/2026.44.1",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Tesla Oracle, 18 nov.",
+          "url": "https://www.teslaoracle.com/2026/11/18/tesla-update-2026-44-1-goes-wide-release-with-fsd-v14-3-lite-hw3-fsd-v14-3-13-hw4-and-charger-network-view-release-notes/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Prix FSD (Supervised) au Canada inchangé",
+      "chapo": "99 $ CA/mois, vérifié le 20 nov.",
+      "texte": [
+        "Sur la page officielle Tesla Canada. Abonnement seulement. Le parrainage lancé le 12 nov. n'a pas fait l'objet d'un changement annoncé cette semaine. Tesla Canada, FSD, 20 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Tesla Canada, FSD, 20 nov.",
+          "url": "https://www.tesla.com/en_ca/fsd",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Page officielle",
+          "url": "https://www.spacex.com/launches/starship-flight-15/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Mise à jour approuvée de Tesla Assisted Driving (TAD) pour HW4 et plus",
+      "chapo": "Mise à jour approuvée de Tesla Assisted Driving (TAD) pour HW4 et plus. Avertissements plus précoces; « full strike » si le conducteur n'est pas attentif pendant une manœuvre; mains sur le volant au-dessus de 130.",
+      "texte": [
+        "Mise à jour approuvée de Tesla Assisted Driving (TAD) pour HW4 et plus. Avertissements plus précoces; « full strike » si le conducteur n'est pas attentif pendant une manœuvre; mains sur le volant au-dessus de 130 km/h; confirmation à la molette pour dépasser la vitesse maximale affichée. Tests RDW sur piste et route, « aucun effet indésirable ou non intentionnel ». Dix États membres ont adopté l'approbation néerlandaise (Belgique, Danemark, Estonie, Finlande, Croatie, Lettonie, Lituanie, Slovénie, Slovaquie, Tchéquie). L'approbation UE-wide est toujours devant le TCMV; les discussions restent confidentielles. Sans effet au Canada (Transports Canada n'a annoncé aucune équivalence ni service non supervisé). RDW, 16 nov. · Electrek, 18 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Electrek, 18 nov.",
+          "url": "https://electrek.co/2026/11/18/tesla-fsd-driver-monitoring-europe-stricter-than-us/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "RDW, 16 nov.",
+          "url": "https://www.rdw.nl/en/news/2026/tesla-driver-assistance-system-receives-update",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Dallas devient la 2e ville où le Cybercab (deux places, sans volant ni pédales) est offert au public, le 19 nov",
+      "chapo": "Réservation dans l'appli Robotaxi.",
+      "texte": [
+        "Tesla y exploitait déjà des Model Y non supervisés depuis avril; le Cybercab s'ajoute au même réseau. Ashok Elluswamy avait indiqué à l'appel des résultats du T3 (21 oct.) que Dallas serait la suivante. Aucun service Robotaxi ou Cybercab au Canada; Transports Canada n'a pas approuvé de service sans conducteur. @robotaxi, 19 nov., 11 h 47 HNE · @Tesla, 19 nov., 15 h 02 HNE · Teslarati, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@Tesla, 19 nov., 15 h 02 HNE",
+          "url": "https://x.com/Tesla/status/2123507319040528546",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@robotaxi, 19 nov., 11 h 47",
+          "url": "https://x.com/robotaxi/status/2123458263522107564",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Teslarati, 19 nov.",
+          "url": "https://www.teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@Tesla, 19 nov.",
+          "url": "https://x.com/Tesla/status/2123438650000330910",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Déploiement « very careful » parce qu'il n'y a pas de repli volant/pédales; il affirme n'avoir eu « no serious injuries or accidents » avec",
+      "chapo": "Expansion prévue vers d'autres grandes villes du Texas, puis la Floride; « perhaps early next year » pour une approbation en Californie.",
+      "texte": [
+        "Historique : le Cybercab à usage personnel (invitations, 29 990 $ US + Autonomy 299 $ US/mois, livraisons visées en décembre à Austin, géorepérages seulement) reste l'annonce de la semaine précédente; Musk l'avait déjà jugé « too high » (~115 $ US visé), sans nouvelle date de baisse cette semaine. Transcription TomorrowX, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Transcription TomorrowX, 19 nov.",
+          "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Démo « authentic and not just staged or pre-programmed » visée « in a month or two »",
+      "chapo": "Capacité à sortir les poubelles et faire la vaisselle (assiette sale, lavage, rangement) « in about 12 to 18 months ».",
+      "texte": [
+        "Premier usage économique visé : industrie lourde (mines, raffinage, tâches 24 h/24). Il ajoute : « I think pretty much everyone's going to want one, if not two. » Aucune démo publique ni chiffre de production officiels cette semaine sur les comptes Tesla ou Musk. Les échéances d'Optimus ont déjà été décalées par le passé; à traiter comme une déclaration, pas un calendrier confirmé. Transcription TomorrowX, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Transcription TomorrowX, 19 nov.",
+          "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Le 17 nov., Tesla a déposé un DEFA14A reproduisant une vidéo d'Optimus qui invite les actionnaires à voter POUR les trois propositions de",
+      "chapo": "SEC, DEFA14A, 17 nov.",
+      "texte": [
+        "· @Tesla, 19 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "SEC, DEFA14A, 17 nov.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129146/tm267596d13_defa14a.htm",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@Tesla, 19 nov.",
+          "url": "https://x.com/Tesla/status/2123438650000330910",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Superchargeur en construction à Terrebonne, au A&W du chemin Gascon",
+      "chapo": "8 stalles.",
+      "texte": [
+        "Selon Drive Tesla Canada, il s'agit d'un vrai V4 (bornes et armoires V4), capable d'atteindre 500 kW, une première au Québec (par opposition aux sites V3.5, bornes V4 et armoires V3, plafonnés à 325 kW). Photos : pylônes déjà installés, site encore clôturé. Premier signalement public par @MarcoRPi1 le 11 nov.; article le 16 nov. Aucune date d'ouverture. À Repentigny, 8 stalles V3 en tout début de chantier derrière le Benny&Co, boulevard Louis-Philippe-Picard, près de l'A-40. Aucune nouvelle station ouverte au Québec cette semaine (Gatineau, 8 stalles, avait ouvert le 6-7 nov., déjà au rapport précédent). Drive Tesla Canada, 16 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla Canada, 16 nov.",
+          "url": "https://driveteslacanada.ca/news/tesla-quebec-first-true-v4-supercharger-terrebonne/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Liste d'attente Superchargeur désormais offerte à 300 sites aux É.-U. (19 nov., 17 h 29 HNE)",
+      "chapo": "File virtuelle dans l'appli ou l'écran, y compris pour les non-Tesla; environ trois minutes pour brancher une fois avisé.",
+      "texte": [
+        "Tesla n'a pas publié la liste des 300 sites. Pas au Canada pour le moment; Drive Tesla Canada le souligne. @TeslaCharging, 19 nov. · Drive Tesla Canada, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla Canada, 19 nov.",
+          "url": "https://driveteslacanada.ca/news/tesla-supercharger-waitlist-300-us-sites/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@TeslaCharging, 19 nov.",
+          "url": "https://x.com/TeslaCharging/status/2123544093213274167",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "TSLA a clôturé à 374,41 $ US le 19 nov",
+      "chapo": "(les marchés n'étaient pas encore ouverts au moment de la vérification le 20 nov. (les marchés n'étaient pas encore ouverts au moment de la vérification le 20 nov. matin), contre)",
+      "texte": [
+        "(les marchés n'étaient pas encore ouverts au moment de la vérification le 20 nov. (les marchés n'étaient pas encore ouverts au moment de la vérification le 20 nov. matin), contre 390,22 $ US le 13 nov. Soit −15,81 $ US (ESTIMATION : −4,1 %) sur la semaine de bourse. Le 19 nov., le recul quotidien (−2,43 %) a coïncidé avec une baisse plus large des titres techno/IA le jour de l'IPO d'Anthropic; ce contexte n'explique pas à lui seul toute la semaine (déjà −10,48 $ US le 16 nov.). Yahoo Finance, historique TSLA · CNBC, 19 nov.)"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Yahoo Finance, historique TSLA",
+          "url": "https://finance.yahoo.com/quote/TSLA/history/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "CNBC, 19 nov.",
+          "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ai-stocks-selloff.html",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "2026. Votes à soumettre au plus tard le 2 déc., 23 h 59, heure de l'Est, selon le dépositaire (certains)",
+      "chapo": "2026.",
+      "texte": [
+        "Votes à soumettre au plus tard le 2 déc., 23 h 59, heure de l'Est, selon le dépositaire (certains courtiers plus tôt). Nouveau Voluntary Retail Voting Program : inscription facultative et gratuite après le vote 2026, pour que les actions de détail soient votées selon les recommandations du conseil aux assemblées suivantes (n'affecte pas le vote de 2026). SEC, DEFA14A, 17 nov. · VoteTesla.com"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "SEC, DEFA14A, 17 nov.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129146/tm267596d13_defa14a.htm",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "VoteTesla.com",
+          "url": "https://www.votetesla.com/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "Aucune annonce officielle de fusion Tesla–SpaceX cette semaine",
+      "chapo": "Le reportage Bloomberg du 13 nov.",
+      "texte": [
+        "(annonce possible en décembre, ou glissement début 2027) reste le dernier élément sourcé; Law360 n'a fait que le reprendre le 19 nov. Les comités spéciaux des deux conseils, déjà confirmés en octobre, n'ont rien publié de nouveau. The Verge, 12 nov. · Law360, 19 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "The Verge, 12 nov.",
+          "url": "https://www.theverge.com/science/1032350/spacex-tesla-mega-merger-could-come-as-soon-as-december",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Law360, 19 nov.",
+          "url": "https://www.law360.com/articles/2552189/spacex-tesla-eye-december-merger-deal-and-more-rumors",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Grok 4.8 n'est pas en déploiement général. Musk, le 17 nov. (12 h 56 HNE)",
+      "chapo": "« has not rolled out for general use yet, just some trials behind the scenes.",
+      "texte": [
+        "» Le 18 nov. au soir (20 h 28 HNE) : « “Grok 4.8” is currently several different model variants in beta. We're not yet sure which of the variants will go to wide release. » À TomorrowX (18 nov.), il précise que 4.8 est en phase RL, axé « usefulness » plutôt que sur les bancs d'essai, avec des « soft releases » périodiques sous Grok Bot pour tester l'utilité réelle. Suite du rapport du 14 nov. (préentraînement terminé, pile réécrite en C et C++) : le travail continue, sans date de sortie. @elonmusk, 17 nov. · @elonmusk, 18 nov. · Transcription TomorrowX, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Transcription TomorrowX, 19 nov.",
+          "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 17 nov.",
+          "url": "https://x.com/elonmusk/status/2122750790708154666",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123226994246828250",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123229344936173890",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123220899264679988",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "@elonmusk, 18 nov. · Transcription TomorrowX, 19",
+      "chapo": "@elonmusk, 18 nov.",
+      "texte": [
+        "· Transcription TomorrowX, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Transcription TomorrowX, 19 nov.",
+          "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123226994246828250",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123229344936173890",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123220899264679988",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Première capture d'un étage supérieur Starship le 14 nov",
+      "chapo": "vers 16 h 20 HNE (T+22 h 32 min 34 s après le décollage du 13 nov. vers 16 h 20 HNE (T+22 h 32 min 34 s après le décollage du 13 nov. à 17 h 47 HNE), après plus de 21 h en orbite.)",
+      "texte": [
+        "vers 16 h 20 HNE (T+22 h 32 min 34 s après le décollage du 13 nov. vers 16 h 20 HNE (T+22 h 32 min 34 s après le décollage du 13 nov. à 17 h 47 HNE), après plus de 21 h en orbite. SpaceX : « Mechazilla catches Starship! » (16 h 21 HNE). Le vaisseau (Ship 42) a rallumé un Raptor au niveau de la mer pour le désorbitage, puis trois pour le retournement d'atterrissage, avant d'être saisi par les bras au pas de tir 2, 22,5 h après le départ. Les 26 Starlink V3 sont en orbite; SpaceX dit avoir établi le contact avec chacun et commencé l'élévation d'orbite. @SpaceX, 14 nov., 16 h 21 HNE · Page officielle Flight 15 · Spaceflight Now, 14 nov.)"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX, 14 nov., 16 h 21 HNE",
+          "url": "https://x.com/SpaceX/status/2121715216597827756",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "Spaceflight Now, 14 nov.",
+          "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "officielle Flight 15",
+          "url": "https://www.spacex.com/launches/starship-flight-15/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "SpaceX précise maintenant que le brûlage de retour s'est arrêté tôt « due to low fuel mass, with the root cause under investigation »",
+      "chapo": "SpaceX précise maintenant que le brûlage de retour s'est arrêté tôt « due to low fuel mass, with the root cause under investigation ». Le GNC a ensuite déclenché un abort automatique (le booster n'était pas dans le.)",
+      "texte": [
+        "SpaceX précise maintenant que le brûlage de retour s'est arrêté tôt « due to low fuel mass, with the root cause under investigation ». Le GNC a ensuite déclenché un abort automatique (le booster n'était pas dans le corridor de capture) et l'a dérouté au large; le brûlage d'atterrissage s'est exécuté, les moteurs se sont coupés en vol stationnaire au-dessus du golfe, puis le système de terminaison de vol s'est déclenché. Le 19 nov., SpaceX parle d'un « safe abort » correctement exécuté; des équipes de récupération et d'environnement sont sur place. Pourquoi c'est significatif : le vaisseau est désormais récupérable au pas, mais le Super Heavy V3 n'a toujours pas réussi sa première capture; le vol n'est donc pas encore entièrement réutilisable. Page officielle Flight 15 · @SpaceX, 19 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "officielle Flight 15",
+          "url": "https://www.spacex.com/launches/starship-flight-15/",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@SpaceX, 19 nov.",
+          "url": "https://x.com/SpaceX/status/2123516375805379040",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "« Catching the ship was the last major piece of the puzzle",
+      "chapo": "» Aucune date officielle pour le vol 16.",
+      "texte": [
+        "@elonmusk, 18 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123226994246828250",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123229344936173890",
+          "date": "2026-11-20"
+        },
+        {
+          "nom": "@elonmusk, 18 nov.",
+          "url": "https://x.com/elonmusk/status/2123220899264679988",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Toujours aucune date ni prix au Canada",
+      "chapo": "Toujours aucune date ni prix au Canada. Les précommandes sur invitation restent limitées aux É.-U. (999 $ US avec un an de forfait itinérant illimité, expéditions visées à la midécembre). La promo canadienne de 30 % (Résidentiel.)",
+      "texte": [
+        "Toujours aucune date ni prix au Canada. Les précommandes sur invitation restent limitées aux É.-U. (999 $ US avec un an de forfait itinérant illimité, expéditions visées à la midécembre). La promo canadienne de 30 % (Résidentiel et forfait itinérant, nouveaux clients seulement, jusqu'au 30 nov.) est inchangée depuis le rapport précédent. FastSat.ca, points vérifiés le 20 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "FastSat.ca, points vérifiés le 20 nov.",
+          "url": "https://fastsat.ca/starlink-mini-2-battery/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Brevet américain US 12,797,514 (« Cell-based Brain-machine Interface ») délivré le 17 nov., cédé à Neuralink",
+      "chapo": "Greffe de neurones corticaux en surface du cortex (« layer zero ») pour lire et écrire via caméra, lumière ou électrodes.",
+      "texte": [
+        "Les expériences décrites sont sur des souris. Neuralink n'a pas commenté le brevet sur X cette semaine. Distinct de l'implant à fils N1 actuellement en essai. Inside BCI, 18 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Inside BCI, 18 nov.",
+          "url": "https://insidebci.com/market/2026-11-18-neuralink-patent-cell-based-brain-machine-interface-layer-zero-hodak-mardinly/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "« We now have, I think, over 30 people that have received the Neuralink device. » Prochain produit évoqué",
+      "chapo": "Blindsight (cortex visuel, personnes aveugles, y compris de naissance, selon lui).",
+      "texte": [
+        "Il se dit aussi « confident » de pouvoir, plus tard, relayer les signaux pour permettre à des personnes paralysées de marcher. Ce sont des déclarations, pas des résultats cliniques publiés cette semaine. L'essai PRIME2 (AVC ischémique chronique) annoncé le 13 nov. n'a pas eu de mise à jour. Transcription TomorrowX, 19 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Transcription TomorrowX, 19 nov.",
+          "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "The Boring Company a signé une entente de 40 ans avec l'aéroport de Nashville (MNAA) pour une station du Music City Loop",
+      "chapo": "Moins de 10 minutes du centre-ville, station à 22 pieds (environ 6,7 m) de l'entrée du terminal.",
+      "texte": [
+        "@boringcompany, 19 nov., 17 h 06 HNE"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@boringcompany, 19 nov., 17 h 06 HNE",
+          "url": "https://x.com/boringcompany/status/2123538445918224762",
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "Au Canada, des Model 3 Highland LR 2024 HW4 peuvent recevoir 2026.38.5.13 : Teslascope a déjà vu cette build sur des Model 3 AWD LR 2024 canadiennes à partir du 14 nov.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour un retour en mai 2027, le tarif officiel reste 99 $ CA/mois; le mois d'essai par parrainage n'est ouvert, selon les règles actuelles, qu'environ 12 mois après la fin d'un abonnement.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Le Cybercab et Robotaxi restent américains; Transports Canada n'a rien annoncé.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Au Québec, un Superchargeur V4 de 8 stalles est en chantier au A&W du chemin Gascon, visé jusqu'à 500 kW, sans date d'ouverture; c'est le premier vrai V4 annoncé au Québec.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "La file d'attente Superchargeur n'est pas au Canada.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour le Starlink Mini au Canada, la Mini 2 n'a toujours ni prix ni date ici; le rabais de 30 % jusqu'au 30 nov.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "À surveiller : l'assemblée Tesla du 3 déc., une éventuelle annonce de fusion, le vol 16 (pas de date officielle), la sortie grand public de Grok 4.8, le vote européen TCMV, et l'ouverture du site de Terrebonne.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "titreCourt": "Première capture d'un vaisseau Starship"
+}
