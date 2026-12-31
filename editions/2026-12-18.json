@@ -1,0 +1,577 @@
+{
+  "numero": 12,
+  "date": "2026-12-18",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du 10 déc. (~12 h) au 18 déc. (~17 h)",
+  "tsla": {
+    "symbole": "TSLA",
+    "devise": "USD",
+    "prix": 393.33,
+    "variationPct": 4.6,
+    "dateCloture": "2026-12-18"
+  },
+  "manchette": {
+    "section": "À la une",
+    "titre": "FSD v15.1 déploie largement sur Model 3 HW4 et au Canada via la mise à jour des Fêtes ( 2026.44.25.7 / v15.1.2 à 12,4 % de la flotte TeslaFi ;…",
+    "chapo": "FSD v15.1 déploie largement sur Model 3 HW4 et au Canada via la mise à jour des Fêtes ( 2026.44.25.7 / v15.1.2 à 12,4 % de la flotte TeslaFi ; 2026.44.25.8 / v15.1.3 lancée le 17 déc., 3ᵉ version corrective avec neige dans Reality View…",
+    "texte": [
+      "FSD v15.1 déploie largement sur Model 3 HW4 et au Canada via la mise à jour des Fêtes ( 2026.44.25.7 / v15.1.2 à 12,4 % de la flotte TeslaFi ; 2026.44.25.8 / v15.1.3 lancée le 17 déc., 3ᵉ version corrective avec neige dans Reality View en mode Père Noël)."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "Canada"
+    ],
+    "sources": [
+      {
+        "nom": "Not a Tesla App, 18 déc.",
+        "url": "https://www.notateslaapp.com/software-updates/",
+        "date": "2026-12-18"
+      },
+      {
+        "nom": "Teslascope .25.7",
+        "url": "https://teslascope.com/software/2026.44.25.7",
+        "date": "2026-12-18"
+      },
+      {
+        "nom": "Teslascope .25.8",
+        "url": "https://teslascope.com/software/2026.44.25.8",
+        "date": "2026-12-18"
+      },
+      {
+        "nom": "@Tesla, 17 déc.",
+        "url": "https://x.com/Tesla/status/2133782373179482533",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "Déploiement public de la mise à jour des Fêtes avec FSD v15.1 sur Model 3, Model Y et Cybertruck HW4",
+      "chapo": "après le bref passage de 2026.44.25.6 (v15.1.1, 13 déc., 17 installs Teslascope, toutes migrées vers .7 ), Tesla a lancé un large déploiement de 2026.44.25.7 (v15.1.2, 14–15 déc.) qui atteint 12,4 % de la flotte TeslaFi (722 installs…",
+      "texte": [
+        "après le bref passage de 2026.44.25.6 (v15.1.1, 13 déc., 17 installs Teslascope, toutes migrées vers .7 ), Tesla a lancé un large déploiement de 2026.44.25.7 (v15.1.2, 14–15 déc.) qui atteint 12,4 % de la flotte TeslaFi (722 installs Teslascope, dont 204 Model 3 / 28,3 % ; 10,4 % des véhicules en attente au Canada ; 15,4 % des installs viennent directement de 2026.44.3.2 ). Le 17 déc., 2026.44.25.8 (v15.1.3) a pris le relais — c'est la 3ᵉ version corrective de la série v15.1, celle qu'Elon Musk recommandait d'attendre le 8 déc. ; 10 % des premières installations Teslascope sont au Canada et 40 % sur Model 3. @Tesla a mis en avant le 17 déc. (23 h 32 HNE) l'ajout de neige dans Reality View en mode Père Noël (« Winter Wonderland »). Pourquoi c'est significatif : v15 quitte enfin l'exclusivité Model Y sur la branche .38 et arrive sur la branche .44 au Canada. Not a Tesla App, 18 déc. · Teslascope .25.7 · Teslascope .25.8 · @Tesla, 17 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 18 déc.",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Teslascope .25.7",
+          "url": "https://teslascope.com/software/2026.44.25.7",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Teslascope .25.8",
+          "url": "https://teslascope.com/software/2026.44.25.8",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@Tesla, 17 déc.",
+          "url": "https://x.com/Tesla/status/2133782373179482533",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Plafond Mad Max à 90 mph en v15.1.2 ?",
+      "chapo": "Un propriétaire a rapporté sur X une conduite à 90 mph (~145 km/h) sur une route limitée à 80 mph en v15.1.2, interprétée par des comptes tiers comme un relèvement du plafond Mad Max (85 mph auparavant).",
+      "texte": [
+        "Un propriétaire a rapporté sur X une conduite à 90 mph (~145 km/h) sur une route limitée à 80 mph en v15.1.2, interprétée par des comptes tiers comme un relèvement du plafond Mad Max (85 mph auparavant). Non confirmé par Tesla et absent des notes de version. EVXL, 18 déc."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "EVXL, 18 déc.",
+          "url": "https://evxl.co/2026/12/18/tesla-fsd-v15-1-3-santa-mode-snow-mad-max-90-mph/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "L'Union européenne vote l'approbation de « Tesla Assisted Driving » (ex-FSD)",
+      "chapo": "le 15 déc., le comité TCMV de la Commission européenne a voté à la majorité qualifiée (≥ 15 États sur 27, ≥ 65 % de la population) l'extension de l'autorisation néerlandaise (RDW) aux 27 pays de l'UE.",
+      "texte": [
+        "le 15 déc., le comité TCMV de la Commission européenne a voté à la majorité qualifiée (≥ 15 États sur 27, ≥ 65 % de la population) l'extension de l'autorisation néerlandaise (RDW) aux 27 pays de l'UE. Concessions de Tesla : changement de nom (Assisted Driving), marge d'excès de vitesse ramenée de 50 % à 10 % (remise à 0 % à chaque démarrage) et surveillance conducteur durcie. Le service n'est pas encore actif : il attend la publication officielle par la Commission (aucune date). Musk a indiqué le 15 déc. (13 h 19 HNE) que le Royaume-Uni suivrait « probablement » ; en Suisse, la demande reste à l'étude auprès de l'OFROU/ASTRA au 18 déc. Pourquoi c'est significatif : percée réglementaire majeure hors Amérique du Nord ; les compromis exigés par l'UE (nomenclature, plafond de vitesse) forment un précédent que Transports Canada pourrait examiner. Electrek, 15 déc. · @elonmusk, 15 déc. · FSD-Fakten.ch, 18 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "FSD-Fakten.ch, 18 déc.",
+          "url": "https://fsd-fakten.ch/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@elonmusk, 15 déc.",
+          "url": "https://x.com/elonmusk/status/2132871227039416589",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Electrek, 15 déc.",
+          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Préconditionnement manuel de la batterie depuis l'application Tesla",
+      "chapo": "@TeslaCharging a confirmé le 18 déc.",
+      "texte": [
+        "@TeslaCharging a confirmé le 18 déc. (9 h 29 HNE) qu'on peut démarrer et arrêter le préconditionnement de charge rapide depuis l'auto ou l'application mobile — gain concret l'hiver au Québec avant d'arriver sur une borne rapide tierce (Circuit électrique, FLO). @TeslaCharging, 18 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaCharging, 18 déc.",
+          "url": "https://x.com/TeslaCharging/status/2133932661584634286",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@TeslaCharging, 18 déc.",
+          "url": "https://x.com/TeslaCharging/status/2134003015145406740",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Collision d'un Cybercab à Round Rock (TX) et retrait des routes ≥ 45 mph",
+      "chapo": "le 15 déc., un Cybercab sans volant ni plaques constructeur a heurté l'atténuateur d'impact d'une glissière sur une route à 3 voies (limite 45 mph) menant à une bretelle surélevée ; avant endommagé, aucun blessé signalé (présence de…",
+      "texte": [
+        "le 15 déc., un Cybercab sans volant ni plaques constructeur a heurté l'atténuateur d'impact d'une glissière sur une route à 3 voies (limite 45 mph) menant à une bretelle surélevée ; avant endommagé, aucun blessé signalé (présence de passager non confirmée). Tesla a suspendu le service à Round Rock et Pflugerville le 16 déc., puis l'a rétabli le soir même uniquement sur rues locales : les Robotaxis évitent désormais toutes les routes à 45 mph (~72 km/h) et plus, ce qui coupe Round Rock du reste de la zone d'Austin. Pourquoi c'est significatif : première restriction opérationnelle publique de la flotte Cybercab, mettant en évidence une faille sur les bifurcations à vitesse intermédiaire. Not a Tesla App, 17 déc. · Electrek, 16 déc. · TechCrunch, 17 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 17 déc.",
+          "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Not a Tesla App, 17 déc.",
+          "url": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "TechCrunch, 17 déc.",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Electrek, 16 déc.",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Toutes les Tesla AI4 (HW4) capables de devenir Robotaxi",
+      "chapo": "Musk a réaffirmé le 13 déc.",
+      "texte": [
+        "Musk a réaffirmé le 13 déc. que Cybercab V1 n'est qu'une optimisation du coût complet par mille et que toute voiture équipée d'AI4 peut opérer en Robotaxi (sans publier de coût/mille ni d'échéancier pour la flotte de propriétaires ; HW3 exclu). Le 18 déc. (16 h 45 HNE), il a ajouté une Spéculation voulant que les Model S/X AI4 (hors production) dépassent leur prix neuf en occasion. Historique : le réseau de robotaxis privés est promis depuis 2019 (cible initiale 2020). Teslarati, 13 déc. · @elonmusk, 18 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Teslarati, 13 déc.",
+          "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@elonmusk, 18 déc.",
+          "url": "https://x.com/elonmusk/status/2134042361693143042",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "la Megafactory de Lathrop (Californie) a produit son 30 000ᵉ Megapack 2 XL la semaine dernière, dépassant 117",
+      "chapo": "la Megafactory de Lathrop (Californie) a produit son 30 000ᵉ Megapack 2 XL la semaine dernière, dépassant 117 GWh cumulés en 4 ans ( @Tesla_Megapack , 17 déc., 16 h 51 HNE).",
+      "texte": [
+        "la Megafactory de Lathrop (Californie) a produit son 30 000ᵉ Megapack 2 XL la semaine dernière, dépassant 117 GWh cumulés en 4 ans ( @Tesla_Megapack , 17 déc., 16 h 51 HNE). En 2026, les propriétaires de Powerwall ont injecté > 66 GWh lors d'événements VPP ( @teslaenergy , 17 déc., 21 h 24 HNE). Côté poids lourds : nouveau Megacharger à North Las Vegas (4 stalles, 18 déc.) et expansion à Bloomington, CA (18 stalles, 16 déc.). Aucun nouveau Superchargeur québécois annoncé dans la fenêtre. @Tesla_Megapack, 17 déc. · @teslaenergy, 17 déc. · @TeslaCharging, 18 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@Tesla_Megapack, 17 déc.",
+          "url": "https://x.com/Tesla_Megapack/status/2133681560952140197",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@TeslaCharging, 18 déc.",
+          "url": "https://x.com/TeslaCharging/status/2133932661584634286",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@TeslaCharging, 18 déc.",
+          "url": "https://x.com/TeslaCharging/status/2134003015145406740",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@teslaenergy, 17 déc.",
+          "url": "https://x.com/teslaenergy/status/2133750134446141480",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "rebond net après le creux post-fusion du 10 déc",
+      "chapo": "rebond net après le creux post-fusion du 10 déc.",
+      "texte": [
+        "rebond net après le creux post-fusion du 10 déc. (347,87 $ US) : 349,17 $ (11 déc.), 362,57 $ (14 déc.), 366,18 $ (15 déc., vote UE), 363,56 $ (16 déc.), 376,03 $ (17 déc.) et clôture vendredi 18 déc. à 393,33 $ US (+4,60 % sur la séance, volume 57,1 M), soit +13,1 % du 10 au 18 déc. (ESTIMATION à partir des clôtures StockQuote/Yahoo Finance). StockQuote · Yahoo Finance, 18 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Yahoo Finance, 18 déc.",
+          "url": "https://beta.finance.yahoo.com/quote/TSLA/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "StockQuote",
+          "url": "https://www.stockquote.io/stocks/TSLA/history",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Optimus pour nettoyer et recharger les Cybercabs fin 2027",
+      "chapo": "Musk a appuyé sur X une prédiction plaçant Optimus dans les hubs privés Robotaxi d'ici fin 2027 pour nettoyer et brancher les véhicules.",
+      "texte": [
+        "Musk a appuyé sur X une prédiction plaçant Optimus dans les hubs privés Robotaxi d'ici fin 2027 pour nettoyer et brancher les véhicules. Aucune démo ni donnée de cadence présentée ; les échéanciers d'Optimus glissent depuis 2021. Not a Tesla App, 17 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 17 déc.",
+          "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Not a Tesla App, 17 déc.",
+          "url": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "résultats chiffrés du pilote Atlas (Boston Dynamics) chez Hyundai",
+      "chapo": "résultats chiffrés du pilote Atlas (Boston Dynamics) chez Hyundai : le 18 déc., Boston Dynamics a publié le bilan d'une semaine de déploiement d'Atlas en usine (Hyundai Metaplant America, Géorgie) sur du séquençage de pièces de bout en…",
+      "texte": [
+        "résultats chiffrés du pilote Atlas (Boston Dynamics) chez Hyundai : le 18 déc., Boston Dynamics a publié le bilan d'une semaine de déploiement d'Atlas en usine (Hyundai Metaplant America, Géorgie) sur du séquençage de pièces de bout en bout (lecture MES, saisie, scan, chariots, pauses sécurité) : 98 % de complétion, mais 2× trop lent pour la cadence d'usine (1 à 2 min/pièce) et intervention humaine toutes les ~20 min (pile 3 niveaux : RL 50 Hz, modèle action 5 Hz, planificateur ~0,33 Hz sur Gemini ER). Pourquoi c'est significatif : référence industrielle concrète qui mesure l'écart réel entre pilote et production autonome en usine. The Robot Report, 18 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "The Robot Report, 18 déc.",
+          "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "rare reconnaissance d'un retard sur 4",
+      "chapo": "rare reconnaissance d'un retard sur 4.8, compensée par une accélération de cadence sur des modèles looped plus denses.",
+      "texte": [
+        "rare reconnaissance d'un retard sur 4.8, compensée par une accélération de cadence sur des modèles looped plus denses. @elonmusk, 17 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 17 déc.",
+          "url": "https://x.com/elonmusk/status/2133743338071212488",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "appel en préparation : après le vote 7-2 du 9 déc., des opposants du comté de Cochise ont annoncé leur",
+      "chapo": "appel en préparation : après le vote 7-2 du 9 déc., des opposants du comté de Cochise ont annoncé leur intention de porter la décision en appel (KTAR), tandis que la procureure générale de l'Arizona Kris Mayes a dénoncé le 13 déc.",
+      "texte": [
+        "appel en préparation : après le vote 7-2 du 9 déc., des opposants du comté de Cochise ont annoncé leur intention de porter la décision en appel (KTAR), tandis que la procureure générale de l'Arizona Kris Mayes a dénoncé le 13 déc. l'opacité du dossier (KJZZ). KTAR · KJZZ, 13 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "KJZZ, 13 déc.",
+          "url": "https://www.kjzz.org/text/politics/2026-12-13/mayes-says-elon-musks-secretive-involvement-is-cause-to-reject-massive-cochise-county-data-center",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starship Vol 16 visé dès dimanche 20 déc. (sous réserve d'approbation réglementaire)",
+      "chapo": "après le tir statique pleine durée de Booster 23 (12 déc.), SpaceX a déplacé Super Heavy sur le pas de tir de Starbase le 18 déc.",
+      "texte": [
+        "après le tir statique pleine durée de Booster 23 (12 déc.), SpaceX a déplacé Super Heavy sur le pas de tir de Starbase le 18 déc. (13 h 39 HNE). Correctifs post-Vol 15 (où B22 avait manqué d'ergols au boostback) : coupure des moteurs principaux 1 seconde plus tôt pour augmenter la réserve d'atterrissage, et charge utile réduite de 26 à 24 Starlink V3. Pourquoi c'est significatif : vise le rattrapage simultané du booster et du vaisseau (réussi pour le vaisseau au Vol 15). @SpaceX, 14 déc. · @SpaceX, 18 déc. · Ars Technica, 14 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Ars Technica, 14 déc.",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 14 déc.",
+          "url": "https://x.com/SpaceX/status/2132551060375933140",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 18 déc.",
+          "url": "https://x.com/SpaceX/status/2133995501670592889",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 14 déc.",
+          "url": "https://x.com/SpaceX/status/2132472493109588240",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Booster 24 sur le pas de tir LC-39A en Floride",
+      "chapo": "arrivé au Kennedy Space Center le 13 déc., verticalisé en Gigabay le 16 déc., puis posé sur le support de lancement LC-39A le 17 déc.",
+      "texte": [
+        "arrivé au Kennedy Space Center le 13 déc., verticalisé en Gigabay le 16 déc., puis posé sur le support de lancement LC-39A le 17 déc. (20 h 21 HNE) pour un premier remplissage d'ergols ciblé ce 18 déc. Pourquoi c'est significatif : entrée en phase de tests cryogéniques du deuxième site de lancement Starship. @SpaceX, 17 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX, 17 déc.",
+          "url": "https://x.com/SpaceX/status/2133734313174729170",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 17",
+          "url": "https://x.com/SpaceX/status/2133572594754552131",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "trois lancements militaires réussis depuis Vandenberg",
+      "chapo": "trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321 (13 déc.",
+      "texte": [
+        "trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321 (13 déc. soir HNE) et USSF-491 (17 déc.). Décontamination complétée sur le terrain du campus supercalculateur de Starbase (817 tonnes de débris, > 13 900 pneus, 14 déc.). @SpaceX, 14 déc. · @SpaceX, 17 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX, 14 déc.",
+          "url": "https://x.com/SpaceX/status/2132551060375933140",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 17 déc.",
+          "url": "https://x.com/SpaceX/status/2133734313174729170",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 14 déc.",
+          "url": "https://x.com/SpaceX/status/2132472493109588240",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@SpaceX, 17",
+          "url": "https://x.com/SpaceX/status/2133572594754552131",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "premières livraisons aux États-Unis (18 déc",
+      "chapo": "premières livraisons aux États-Unis (18 déc.) : expéditions entamées le 11 déc.",
+      "texte": [
+        "premières livraisons aux États-Unis (18 déc.) : expéditions entamées le 11 déc. soir HNE (IP67, batterie amovible, Wi-Fi 6, 999 $ US avec 1 an de Roam Unlimited via Residential Max) et premières unités livrées le 18 déc. (14 h 37 HNE). Canada : toujours aucune annonce de disponibilité ni de prix en CAD. @Starlink, 11 déc. · @Starlink, 18 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@Starlink, 11 déc.",
+          "url": "https://x.com/Starlink/status/2131556266866847952",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@Starlink, 18 déc.",
+          "url": "https://x.com/Starlink/status/2134010261208252431",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "percée de Prufrock-1 à Las Vegas le 11 déc",
+      "chapo": "percée de Prufrock-1 à Las Vegas le 11 déc.",
+      "texte": [
+        "percée de Prufrock-1 à Las Vegas le 11 déc. soir HNE (8ᵉ tunnel terminé, ajoutant 2 stations Vegas Loop dont la première sur le campus UNLV). Le 13 déc., démonstration d'un ingénieur pilotant deux tunneliers simultanément (San Antonio et Las Vegas) depuis Bastrop, TX ; présentation du simulateur d'assemblage d'anneaux le 15 déc. et embauche à San Antonio le 18 déc. @boringcompany, 11 déc. · @boringcompany, 13 déc. · @boringcompany, 15 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@boringcompany, 11 déc.",
+          "url": "https://x.com/boringcompany/status/2131578918113354158",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@boringcompany, 13 déc.",
+          "url": "https://x.com/boringcompany/status/2132212022893015459",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@boringcompany, 15 déc.",
+          "url": "https://x.com/boringcompany/status/2132875216045125987",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "aucune nouvelle donnée clinique depuis l'approbation CONVOY (8 déc",
+      "chapo": "aucune nouvelle donnée clinique depuis l'approbation CONVOY (8 déc.) ; portraits de participants publiés (Alex, 15 et 18 déc.",
+      "texte": [
+        "aucune nouvelle donnée clinique depuis l'approbation CONVOY (8 déc.) ; portraits de participants publiés (Alex, 15 et 18 déc. ; reportage LIFE sur le 3ᵉ participant atteint de SLA, 16 déc.). @neuralink, 15 déc. · @neuralink, 16 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@neuralink, 15 déc.",
+          "url": "https://x.com/neuralink/status/2132920221686169985",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "@neuralink, 16 déc.",
+          "url": "https://x.com/neuralink/status/2133257973879480412",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "Au Canada, la vague FSD v15 vise aussi les Model 3 HW4 : 2026.44.25.7 (v15.1.2) atteint 12,4 % de la flotte (28,3 % de Model 3, 10,4 % des véhicules en attente au Canada) et 2026.44.25.8 (v15.1.3 — la 3ᵉ version corrective de v15.1 qu'Elon conseillait d'attendre) vient de débuter avec déjà 10 % d'installations au Canada et 40 % de Model 3.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Un véhicule dont le réglage logiciel est sur « Avancé » et qui se connecte au Wi-Fi pourrait recevoir v15.1.2 ou passer directement à v15.1.3 d'ici les prochains jours (abonnement FSD inchangé à 99 $ CA/mois, toujours rien pour Early Access au Canada).",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "À court terme cet hiver au Québec, le préconditionnement manuel depuis l'application Tesla aide avant les recharges rapides sur bornes tierces (Circuit électrique, FLO).",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Côté Starlink Mini (Roam), les livraisons du Mini 2 restent exclusivement américaines — aucun changement annoncé au Canada.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "versions": {
+    "titre": "Versions logicielles",
+    "lignes": [
+      {
+        "build": "2026.44.25.8",
+        "fsd": "v15.1.3",
+        "sortie": "17 déc.",
+        "teslafi": "0,1%"
+      },
+      {
+        "build": "2026.44.25.6",
+        "fsd": "v15.1.1",
+        "sortie": "13 déc.",
+        "teslafi": "0%"
+      },
+      {
+        "build": "2026.44.25.1",
+        "fsd": "Sans v15",
+        "sortie": "17 déc.",
+        "teslafi": "8,6%"
+      },
+      {
+        "build": "2026.44.25",
+        "fsd": "Sans v15",
+        "sortie": "12 déc.",
+        "teslafi": "33,5%"
+      }
+    ]
+  }
+}

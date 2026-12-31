@@ -1,0 +1,946 @@
+{
+  "numero": 6,
+  "date": "2026-11-07",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du samedi 31 oct. au samedi 7 nov. 2026, 7 h (HNE, heure de Toronto). Premier rapport",
+  "tsla": {
+    "symbole": "TSLA",
+    "devise": "USD",
+    "prix": 358.22,
+    "variationPct": null,
+    "dateCloture": "2026-11-06"
+  },
+  "manchette": {
+    "section": "À la une",
+    "titre": "Le Cybertruck cessera d'être produit à Giga Texas vers la mi-2027",
+    "chapo": "fin de production à Giga Texas vers la mi-2027 pour faire place au Cybercab (Musk, 6 nov.).",
+    "texte": [
+      "fin de production à Giga Texas vers la mi-2027 pour faire place au Cybercab (Musk, 6 nov.)."
+    ],
+    "certitude": "annonce_officielle",
+    "regions": [
+      "États-Unis"
+    ],
+    "sources": [
+      {
+        "nom": "NotATeslaApp, liste des mises à jour, 7 nov.",
+        "url": "https://www.notateslaapp.com/software-updates/",
+        "date": "2026-11-07"
+      },
+      {
+        "nom": "NotATeslaApp,",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.12/release-notes",
+        "date": "2026-11-07"
+      },
+      {
+        "nom": "NotATeslaApp,",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.2/release-notes",
+        "date": "2026-11-07"
+      },
+      {
+        "nom": "NotATeslaApp",
+        "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+        "date": "2026-11-07"
+      },
+      {
+        "nom": "notes 2026.38.5.12",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.12/release-notes",
+        "date": "2026-11-07"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "2026.38.5.12 se déploie largement",
+      "chapo": "partie à 0,1 % le 4 nov., elle est maintenant à 11,7 % de la flotte suivie (134 installations le jour de la vérif.), pendant que 2026.38.5.11 recule à 22,7 % (−129).",
+      "texte": [
+        "partie à 0,1 % le 4 nov., elle est maintenant à 11,7 % de la flotte suivie (134 installations le jour de la vérif.), pendant que 2026.38.5.11 recule à 22,7 % (−129). Même pile FSD : v14.3.13 (HW4/AI4) et v14.3 Lite (HW3), notes FSD identiques à .5.11. Branche sans nouveauté FSD 2026.38.6 à 36,2 %. Pourquoi c'est significatif : c'est une build de maintenance qui remplace .5.11, pas un saut de version. NotATeslaApp, liste des mises à jour, 7 nov. · NotATeslaApp, notes 2026.38.5.12"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, liste des mises à jour, 7 nov.",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "notes 2026.38.5.12",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.12/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp,",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.12/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp,",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.2/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "au matin, aucune installation canadienne de",
+      "chapo": "au matin, aucune installation canadienne de .5.12 (16 installs, toutes aux É.-U.); 356 autos canadiennes sur environ 4 180 suivies étaient sur .5.11 (v14.3.13).",
+      "texte": [
+        "au matin, aucune installation canadienne de .5.12 (16 installs, toutes aux É.-U.); 356 autos canadiennes sur environ 4 180 suivies étaient sur .5.11 (v14.3.13). Le patron habituel (É.-U. d'abord, vague canadienne ensuite) s'applique. Tesla Canada Group, 5 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Tesla Canada Group, 5 nov.",
+          "url": "https://teslacanadagroup.ca/tesla-fsd-v14-3-13-update-2026-38-5-12/",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "abonnement FSD (Supervised) toujours à 99 $ CA/mois, sans engagement; niveau 2, conducteur responsable",
+      "chapo": "abonnement FSD (Supervised) toujours à 99 $ CA/mois, sans engagement; niveau 2, conducteur responsable.",
+      "texte": [
+        "abonnement FSD (Supervised) toujours à 99 $ CA/mois, sans engagement; niveau 2, conducteur responsable. Aucune décision de Transports Canada sur la conduite non supervisée cette semaine. Tesla Canada, page d'abonnement FSD"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Tesla Canada, page d'abonnement FSD",
+          "url": "https://www.tesla.com/en_ca/support/full-self-driving-subscriptions",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Grok sort de bêta dans l'auto (S, 3, X, Y, Cybertruck), outils de mode Service (isolation haute tension par composant)",
+      "chapo": "Grok sort de bêta dans l'auto (S, 3, X, Y, Cybertruck), outils de mode Service (isolation haute tension par composant).",
+      "texte": [
+        "Grok sort de bêta dans l'auto (S, 3, X, Y, Cybertruck), outils de mode Service (isolation haute tension par composant). NotATeslaApp, 2026.38.6.2"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp,",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.12/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp,",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.2/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "2026.38.6.2",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.2/release-notes",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "renommage en Tesla Assisted Driving et marge de vitesse plafonnée à +10 % en Europe",
+      "chapo": "renommage en Tesla Assisted Driving et marge de vitesse plafonnée à +10 % en Europe.",
+      "texte": [
+        "renommage en Tesla Assisted Driving et marge de vitesse plafonnée à +10 % en Europe. Aucun effet au Canada. RDW, 3 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "RDW, 3 nov.",
+          "url": "https://www.rdw.nl/en/news/2026/rdw-approves-changes-to-tesla-driver-assistance-system",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Récits contradictoires sur v14.3.13 / v14.3 Lite (évitements réussis vs freinages fantômes, sorties de voie, surtout sur HW3)",
+      "chapo": "Aucune donnée de flotte, aucune réponse de Tesla.",
+      "texte": [
+        "Aucune donnée de flotte, aucune réponse de Tesla. Résumé X, 2 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Résumé X, 2 nov.",
+          "url": "https://x.com/i/trending/2116918077283610993",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Fin de la production du Cybertruck à Giga Texas « around the middle of next year » pour faire de la place à la production accrue du Cybercab (6…",
+      "chapo": "Musk n'a pas dit si le camion serait produit ailleurs ni ce qui arrive aux commandes; il a ajouté que « the Cybertruck fleet will be around for a long time ».",
+      "texte": [
+        "Musk n'a pas dit si le camion serait produit ailleurs ni ce qui arrive aux commandes; il a ajouté que « the Cybertruck fleet will be around for a long time ». Contexte : Cox Automotive estime environ 72 700 ventes cumulées, loin des 250 000/an que Musk prévoyait. Pourquoi c'est significatif : premier retrait d'un modèle Tesla, et confirmation concrète que la capacité d'Austin bascule vers le Cybercab. @elonmusk, 6 nov. · CNBC, 6 nov., 8 h 12 HNE · AFP, 7 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "CNBC, 6 nov., 8 h 12 HNE",
+          "url": "https://www.cnbc.com/2026/11/06/tesla-cybertruck-texas-musk.html",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118591788701421573",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118732082843435305",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "AFP, 7 nov.",
+          "url": "https://www.afp.com/en/musks-futuristic-cybertruck-rolls-toward-exit",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Tesla arrive en Argentine le 20 nov",
+      "chapo": "(@Tesla_LatAm, 6 nov., 7 h HNE; relayé par @Tesla).",
+      "texte": [
+        "(@Tesla_LatAm, 6 nov., 7 h HNE; relayé par @Tesla). @Tesla, 6 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@Tesla, 6 nov.",
+          "url": "https://x.com/Tesla/status/2118720752379899907",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Tesla n° 1 des importations en Corée du Sud pour un 9e mois (9 165 immatriculations en octobre, +110,7 %); Model Y premier véhicule de tourisme en…",
+      "chapo": "Chiffres relayés par des comptes X qui citent les registres nationaux, non recoupés à la source.",
+      "texte": [
+        "Chiffres relayés par des comptes X qui citent les registres nationaux, non recoupés à la source. @cb_doge, Corée, 5 nov. · @cb_doge, Australie, 6 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@cb_doge, Australie, 6 nov.",
+          "url": "https://x.com/cb_doge/status/2118646253865320741",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@cb_doge, Corée, 5 nov.",
+          "url": "https://x.com/cb_doge/status/2118337547999039779",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Robotaxi non supervisé à Fort Worth depuis le 2 nov., 7e ville. Aucune autre ville cette semaine; prochaines annoncées sans date",
+      "chapo": "San Antonio, Phoenix, Las Vegas, Jacksonville.",
+      "texte": [
+        "San Antonio, Phoenix, Las Vegas, Jacksonville. @robotaxi, 2 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@robotaxi, 2 nov.",
+          "url": "https://x.com/robotaxi/status/2117128711761985656",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Les zones réellement desservies sont 22 à 41 % plus petites que les géorepérages annoncés",
+      "chapo": "Austin 160 mi² sur 273 (59 %), Houston 188/255, Fort Worth 105/144, Dallas 63/81.",
+      "texte": [
+        "Austin 160 mi² sur 273 (59 %), Houston 188/255, Fort Worth 105/144, Dallas 63/81. La couverture de la population reste élevée (83 % à Austin, 89 % à Dallas). Travail de Koby Pierce (émulateurs de l'appli), publié par NotATeslaApp. Pourquoi c'est significatif : relativise les comparaisons de superficie avec Waymo. NotATeslaApp, 5 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp, 5 nov.",
+          "url": "https://www.notateslaapp.com/news/4953/teslas-robotaxi-geofences-are-smaller-than-advertised-their-actual-sizes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp,",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.12/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp,",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.2/release-notes",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Tournée d'exposition Cybercab en Europe partie le 5 nov",
+      "chapo": "(Auto Zürich), 12 arrêts jusqu'à la mi-janvier; aucun trajet ni vente.",
+      "texte": [
+        "(Auto Zürich), 12 arrêts jusqu'à la mi-janvier; aucun trajet ni vente. Cible Cybercab à Dallas « en novembre » : toujours sans date précise. NotATeslaApp"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "NotATeslaApp",
+          "url": "https://www.notateslaapp.com/news/4933/tesla-cybercab-goes-on-tour-in-europe-cities-dates",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Nouveau Supercharger à Gatineau (8 bornes), annoncé par @TeslaCharging le 6 nov",
+      "chapo": "à 19 h 26 HNE, site gagnant du vote communautaire.",
+      "texte": [
+        "à 19 h 26 HNE, site gagnant du vote communautaire. Adresse selon ChargeHub : 425, boul. La Vérendrye Est. Construction de bornes V4 rapportée en nov. 2025; c'est le premier Supercharger de Gatineau après des années de reports. Ouverture aux VE non-Tesla et tarif : non précisés par Tesla. @TeslaCharging, 6 nov. · The Electric Standard, 6 nov. · Drive Tesla Canada, nov. 2025"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "The Electric Standard, 6 nov.",
+          "url": "https://theelectricstandard.ca/news/tesla-gatineau-qc-supercharger-opens",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "Drive Tesla Canada, nov. 2025",
+          "url": "https://driveteslacanada.ca/news/tesla-finally-begins-construction-of-v4-supercharger-in-gatineau-quebec/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@TeslaCharging, 6 nov.",
+          "url": "https://x.com/TeslaCharging/status/2118862544240783542",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@TeslaCharging, 6 nov.",
+          "url": "https://x.com/TeslaCharging/status/2118797377121534085",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Chantiers Montréal–Saint-Léonard (Jean-Talon Est, 12 bornes) et Deschambault (A-40, sortie 254) toujours sans date d'ouverture officielle",
+      "chapo": "EVcharts, bilan octobre, 2 nov.",
+      "texte": [
+        "EVcharts, bilan octobre, 2 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "EVcharts, bilan octobre, 2",
+          "url": "https://evcharts.com/2026/11/02/canadian-supercharger-network-update-october-2026/",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "deux Megachargers « Forum » en service au port de Long Beach (6 nov",
+      "chapo": "deux Megachargers « Forum » en service au port de Long Beach (6 nov.); dossier américain.",
+      "texte": [
+        "deux Megachargers « Forum » en service au port de Long Beach (6 nov.); dossier américain. @TeslaCharging, 6 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaCharging, 6 nov.",
+          "url": "https://x.com/TeslaCharging/status/2118862544240783542",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@TeslaCharging, 6 nov.",
+          "url": "https://x.com/TeslaCharging/status/2118797377121534085",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "TSLA : 399,81 $ US (30 oct.) → 358,22 $ US (6 nov.), soit −10,4 % sur la semaine. Séance noire le 5 nov",
+      "chapo": "−10,77 % à 343,69 $ (bas 338,15 $; 79,7 M d'actions), rebond de +4,23 % le 6 nov.",
+      "texte": [
+        "−10,77 % à 343,69 $ (bas 338,15 $; 79,7 M d'actions), rebond de +4,23 % le 6 nov. SPCX : −9,05 % le 5 nov. (123,62 $), +8,62 % le 6 nov. (134,27 $), à peu près inchangé sur la semaine (134,72 → 134,27 $). StockAnalysis, TSLA · StockAnalysis, SPCX"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "StockAnalysis, TSLA",
+          "url": "https://stockanalysis.com/stocks/tsla/history/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "StockAnalysis, SPCX",
+          "url": "https://stockanalysis.com/stocks/spcx/history/",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "les midterms du 3 nov. (Démocrates majoritaires au Congrès; Texas : gouverneure élue Gina Hinojosa, sénateur",
+      "chapo": "les midterms du 3 nov.",
+      "texte": [
+        "les midterms du 3 nov. (Démocrates majoritaires au Congrès; Texas : gouverneure élue Gina Hinojosa, sénateur élu James Talarico). Crainte d'enquêtes du Congrès, de moratoires sur les centres de données au Texas (Deutsche Bank, Goldman Sachs) et d'un parcours réglementaire plus difficile pour la fusion Tesla–SpaceX, dans un marché faible (Nasdaq −3,9 % le 5 nov.). Perte combinée de capitalisation de plus de 420 G$ US en deux jours selon CNBC. CNBC, 5 nov. · Reuters via Investing.com, 5 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Reuters via Investing.com, 5 nov.",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-tesla-extend-losses-as-midterm-results-cloud-data-center-merger-outlook-5005412",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "CNBC, 5 nov.",
+          "url": "https://www.cnbc.com/2026/11/05/tesla-spacex-stocks-fall-after-2026-midterms.html",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Tesla construit un fab de recherche à Giga Texas (logique, mémoire, packaging, lithographie sous un même toit), dont les procédés seraient…",
+      "chapo": "Objectif déclaré : ramener un cycle de développement de puce « d'un an à environ un mois ».",
+      "texte": [
+        "Objectif déclaré : ramener un cycle de développement de puce « d'un an à environ un mois ». Ambition Terafab réitérée : 1 TW de puces IA par an à terme. Aucun échéancier ni budget nouveau. TeslaNorth, récap, 6 nov. · @elonmusk, 6 nov., 18 h 53 HNE"
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 6 nov., 18 h 53 HNE",
+          "url": "https://x.com/elonmusk/status/2118854441063600539",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "TeslaNorth, récap, 6 nov.",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118591788701421573",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118732082843435305",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "productivité « minimum » de 5× un humain; 20 à 30 M de robots capables équivaudraient à la production des É",
+      "chapo": "productivité « minimum » de 5× un humain; 20 à 30 M de robots capables équivaudraient à la production des É.-U.; location plutôt que vente comme modèle probable.",
+      "texte": [
+        "productivité « minimum » de 5× un humain; 20 à 30 M de robots capables équivaudraient à la production des É.-U.; location plutôt que vente comme modèle probable. Aucun échéancier de commandes (Musk avait démenti des réservations en décembre). Toujours aucune vidéo de la nouvelle version promise « d'ici un à deux mois » fin octobre. TeslaNorth, 6 nov."
+      ],
+      "certitude": "speculation",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "TeslaNorth, 6 nov.",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "TeslaNorth, 6",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Filigrane invisible par défaut sur l'API Grok en vigueur depuis aujourd'hui, 7 nov",
+      "chapo": "(grok-4.7, 4.6, 4.5, 4.3 et trois variantes grok-4.20).",
+      "texte": [
+        "(grok-4.7, 4.6, 4.5, 4.3 et trois variantes grok-4.20). Biais statistique sur le choix des jetons, en-tête xwatermark: true , désactivable par modèle par l'admin d'équipe; justifié par l'AI Act européen. Ne vise que l'API, pas les applis. Pad Zero, d'après la doc officielle, 6 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Pad Zero, d'après la doc officielle, 6 nov.",
+          "url": "https://padzero.si/posts/2026-11-06-grok-api-text-gets-an-invisible-watermark-by-default-from-n/",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Trois poursuites pour droit d'auteur (deux éditeurs et un groupe d'auteurs) contre les sociétés derrière Grok, pour l'usage allégué de livres…",
+      "chapo": "Détails derrière paywall.",
+      "texte": [
+        "Détails derrière paywall. Law360, 6 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Law360, 6 nov.",
+          "url": "https://www.law360.com/articles/2547420",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "limites resserrées pour raison de coût (1er nov",
+      "chapo": "limites resserrées pour raison de coût (1er nov.); puis promotion des appels téléphoniques (« can call your dentist », 5 nov.) et du shopping agentique (4 nov.).",
+      "texte": [
+        "limites resserrées pour raison de coût (1er nov.); puis promotion des appels téléphoniques (« can call your dentist », 5 nov.) et du shopping agentique (4 nov.). Les conditions d'utilisation désignent l'utilisateur comme « caller of record » (selon un bulletin tiers). @elonmusk, 1er nov. · @elonmusk, 5 nov. · AI Bites, 6 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 1er nov.",
+          "url": "https://x.com/elonmusk/status/2116992258520064397",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 5 nov.",
+          "url": "https://x.com/elonmusk/status/2118251808179323102",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "AI Bites, 6 nov.",
+          "url": "https://aibites-newsletter.beehiiv.com/p/spacexsi-adds-live-phone-call-workflows-to-grok-bot",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "3 bâtiments à 220 000 GB300 pour l'entraînement + « Spam » à ~200 000 GB300 pour l'inférence; ~1,2 M de",
+      "chapo": "3 bâtiments à 220 000 GB300 pour l'entraînement + « Spam » à ~200 000 GB300 pour l'inférence; ~1,2 M de Blackwell d'ici fin 2026 selon Musk (le décompte par bâtiment donne ~860 000 GB300; écart non expliqué).",
+      "texte": [
+        "3 bâtiments à 220 000 GB300 pour l'entraînement + « Spam » à ~200 000 GB300 pour l'inférence; ~1,2 M de Blackwell d'ici fin 2026 selon Musk (le décompte par bâtiment donne ~860 000 GB300; écart non expliqué). @elonmusk, 31 oct."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 31 oct.",
+          "url": "https://x.com/elonmusk/status/2116587474021691629",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "SpaceX (qui a absorbé xAI) viserait un revenu annualisé > 100 G$ US en décembre 2026 et > 500 G$ US fin 2027, « not a promise »",
+      "chapo": "StarMind (calcul IA en orbite, co-conçu avec NVIDIA) : premiers lancements « probablement » au T3 2027.",
+      "texte": [
+        "StarMind (calcul IA en orbite, co-conçu avec NVIDIA) : premiers lancements « probablement » au T3 2027. TeslaNorth, 6 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "TeslaNorth, 6 nov.",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "TeslaNorth, 6",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "NET vendredi 13 nov. Date donnée sur scène par Kiko Dontchev (VP Launch) à l'UP.Summit le 5 nov. selon Eric",
+      "chapo": "NET vendredi 13 nov.",
+      "texte": [
+        "NET vendredi 13 nov. Date donnée sur scène par Kiko Dontchev (VP Launch) à l'UP.Summit le 5 nov. selon Eric Berger (Ars Technica), cohérente avec le CADENA de la FAA du 5 nov. (12 → 13 nov.). Pas de page de mission SpaceX ni d'heure. Licence FAA (retour au site et capture du vaisseau, survol de zones habitées) non émise. Musk, 6 nov. à 10 h 47 HNE : tentative de capture du booster et du vaisseau; chez Baron : « about a week from now ». B22 / S42, Pad 2, mission d'environ 24 h selon NSF. Historique des délais : « 4 à 6 semaines » (10 oct.), « avant Thanksgiving » (26 nov.), NET 8 puis 12 puis 13 nov. Teslarati, 5 nov. · NASASpaceFlight via DRSS, 6 nov. · @elonmusk, 6 nov."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "NASASpaceFlight via DRSS, 6 nov.",
+          "url": "https://drss.io/reader/npub1yk7mzyd4tc6ae0exglgjc9p8u8rmu0t3qk8qcx2hd0qhrg8wsz5qxm3hqs/715ccc730502dd2f3abd2c9954346bd7869450857b84984621591d7fc3a8bd7f",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118591788701421573",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "Teslarati, 5 nov.",
+          "url": "https://www.teslarati.com/spacex-starship-catch-nov-13/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118732082843435305",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "« So tempting » de faire un Raptor 4 de 500 t de poussée pour l'anneau extérieur du booster (6 nov., 20 h 39 HNE)",
+      "chapo": "Réflexion, pas une décision.",
+      "texte": [
+        "Réflexion, pas une décision. @elonmusk"
+      ],
+      "certitude": "speculation",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "à 19 h 48 HNE (Falcon 9, Vandenberg SLC-4E), booster à son 8e vol récupéré sur OCISLY; 125e lancement SpaceX de 2026 selon le résumé X",
+      "chapo": "à 19 h 48 HNE (Falcon 9, Vandenberg SLC-4E), booster à son 8e vol récupéré sur OCISLY; 125e lancement SpaceX de 2026 selon le résumé X.",
+      "texte": [
+        "à 19 h 48 HNE (Falcon 9, Vandenberg SLC-4E), booster à son 8e vol récupéré sur OCISLY; 125e lancement SpaceX de 2026 selon le résumé X. @SpaceX, décollage · @SpaceX, atterrissage"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX, atterrissage",
+          "url": "https://x.com/SpaceX/status/2118870818021097862",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@SpaceX, décollage",
+          "url": "https://x.com/SpaceX/status/2118868469655433435",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Router 4 (Wi-Fi 7) livré avec les kits Starlink V4 aux É.-U",
+      "chapo": "et au Canada, sur Résidentiel 200 Mbps et Résidentiel Max (6 nov., 14 h 09 HNE).",
+      "texte": [
+        "et au Canada, sur Résidentiel 200 Mbps et Résidentiel Max (6 nov., 14 h 09 HNE). Ne touche pas le Mini. @Starlink, 6 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@Starlink, 6 nov.",
+          "url": "https://x.com/Starlink/status/2118782721581527457",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": ">10× la capacité de V2; capacité globale ×100 d'ici 2–3 ans; V4 avec liens laser ~10 Tb/s, ~100 lasers par satellite",
+      "chapo": ">10× la capacité de V2; capacité globale ×100 d'ici 2–3 ans; V4 avec liens laser ~10 Tb/s, ~100 lasers par satellite.",
+      "texte": [
+        ">10× la capacité de V2; capacité globale ×100 d'ici 2–3 ans; V4 avec liens laser ~10 Tb/s, ~100 lasers par satellite. Possibilité évoquée d'acheter un télécom traditionnel pour son spectre (aucune cible nommée). @elonmusk, 6 nov., 14 h 32 HNE · TeslaNorth, 6 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 6 nov., 14 h 32 HNE",
+          "url": "https://x.com/elonmusk/status/2118788513365954734",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "TeslaNorth, 6 nov.",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118591788701421573",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk, 6 nov.",
+          "url": "https://x.com/elonmusk/status/2118732082843435305",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "TeslaNorth, 6",
+          "url": "https://teslanorth.com/2026/11/06/baron-conference-full-recap/",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starlink Mobile × Qualcomm (stations 5G terrestres aux É.-U",
+      "chapo": "dès 2027, 4 nov.); antenne gratuite pour les clients Gen1 (4 nov., ne touche pas le Mini).",
+      "texte": [
+        "dès 2027, 4 nov.); antenne gratuite pour les clients Gen1 (4 nov., ne touche pas le Mini). Qualcomm, 4 nov. · @elonmusk, 4 nov."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 4 nov.",
+          "url": "https://x.com/elonmusk/status/2117995905525907769",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "Qualcomm, 4",
+          "url": "https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Contrat fédéral canadien Starlink à 28,9 M$ CA (Services partagés Canada, échéance 31 mars 2027); Carney (30 oct.) refuse d'« accrocher » la…",
+      "chapo": "IJF, 4 nov.",
+      "texte": [
+        "IJF, 4 nov."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "IJF, 4 nov.",
+          "url": "https://theijf.org/article/federal-contract-with-starlink-increased-more-than-ten-fold-could-run-until-2029",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "« In the coming years, Neuralink will enable people to walk and use their hands again » (6 nov., 20 h 53 HNE)",
+      "chapo": "Aucune donnée clinique ni échéancier associé.",
+      "texte": [
+        "Aucune donnée clinique ni échéancier associé. @elonmusk"
+      ],
+      "certitude": "speculation",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118880932014997910",
+          "date": "2026-11-07"
+        },
+        {
+          "nom": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2118884500201787770",
+          "date": "2026-11-07"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "Pour un réabonnement, la base actuelle est v14.3.13 à 99 $ CA/mois, toujours en niveau 2 supervisé, sans signal de Transports Canada vers du non supervisé.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Pour le Starlink Mini au Canada, rien ne change : le Router 4 et l'antenne gratuite visent les kits résidentiels.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "(licence FAA d'abord), une date pour le Cybercab à Dallas et l'arrivée de .5.12 au Canada.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  }
+}

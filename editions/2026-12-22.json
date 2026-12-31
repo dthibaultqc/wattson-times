@@ -1,0 +1,905 @@
+{
+  "numero": 13,
+  "date": "2026-12-22",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du 18 déc. (~17 h) au 22 déc. (~7 h 30)",
+  "tsla": {
+    "symbole": "TSLA",
+    "devise": "USD",
+    "prix": 391.54,
+    "variationPct": -0.46,
+    "dateCloture": "2026-12-21"
+  },
+  "manchette": {
+    "section": "Tesla et FSD",
+    "titre": "FSD v15.1.3 passe en déploiement élargi : 8,4 % de la flotte TeslaFi",
+    "chapo": "Contre 0,1 % le 18 décembre, avec une 7e vague signalée le 22 décembre ; aucune build FSD v15 plus récente pour l'Amérique du Nord.",
+    "texte": [
+      "La FSD v15.1.3 (build 2026.44.25.8) est passée en déploiement élargi. Le 18 décembre, la .8 venait tout juste de démarrer, à 0,1 % de la flotte TeslaFi et 10 installations sur Teslascope. Au 22 décembre, Not a Tesla App, à partir des données TeslaFi, la donne à 8,4 % de la flotte, soit 356 véhicules de plus dans la journée.",
+      "Teslascope compte 513 installations (253 le 21 décembre, 125 le 22) et 268 en attente ; 96,3 % de ces véhicules venaient de la v15.1.2. La répartition sur Teslascope : Model Y 54,2 %, Model 3 27,1 %, Cybertruck 18,7 %. La flotte touchée est à 100 % HW4.",
+      "TeslaNewswire a signalé la 7e vague le 22 décembre à 2 h 16 HNE, avec des notes de version inchangées par rapport aux v15.1.1 et v15.1.2. Aucune 2026.44.25.9 ni v15.1.4 n'a été repérée.",
+      "Au Canada, l'historique Teslascope de la .8 compte 16 installations sur 411 véhicules dont le pays est connu, soit 3,9 % (ESTIMATION), dont 14 le 21 décembre."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "Canada",
+      "États-Unis"
+    ],
+    "sources": [
+      {
+        "nom": "Not a Tesla App — versions, 22 déc. 2026",
+        "url": "https://www.notateslaapp.com/software-updates/",
+        "date": "2026-12-22"
+      },
+      {
+        "nom": "Teslascope .25.8, 22 déc. 2026",
+        "url": "https://teslascope.com/software/2026.44.25.8",
+        "date": "2026-12-22"
+      },
+      {
+        "nom": "@TeslaNewswire, 22 déc. 2026",
+        "url": "https://x.com/TeslaNewswire/status/2135273130780151835",
+        "date": "2026-12-22"
+      },
+      {
+        "nom": "Top Car News, 21 déc. 2026",
+        "url": "https://topcarnews.net/en/tesla/teslas-latest-self-driving-update-more-than-doubles-its-tracked-canadian-installations-over-the-weekend-s104369.html",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Tesla Canada Group, 19 déc. 2026",
+        "url": "https://teslacanadagroup.ca/fsd-v15-1-3-canada-snowy-santa-mode-cybertruck/",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "Canada : l'historique Teslascope de .8 compte 16 installations au Canada sur 411 avec pays connu (3,9 %, ESTIMATION), dont 14 le 21 déc",
+      "chapo": "; Top Car News rapportait 24 véhicules canadiens suivis par TeslaFi le 20 déc., contre 9 le 19 déc.",
+      "texte": [
+        "; Top Car News rapportait 24 véhicules canadiens suivis par TeslaFi le 20 déc., contre 9 le 19 déc. (part canadienne du déploiement nord-américain : 6,7 %). Teslascope .25.8 · Top Car News, 21 déc. · Tesla Canada Group, 19 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Tesla Canada Group, 19 déc.",
+          "url": "https://teslacanadagroup.ca/fsd-v15-1-3-canada-snowy-santa-mode-cybertruck/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Top Car News, 21 déc.",
+          "url": "https://topcarnews.net/en/tesla/teslas-latest-self-driving-update-more-than-doubles-its-tracked-canadian-installations-over-the-weekend-s104369.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Teslascope",
+          "url": "https://teslascope.com/software/2026.44.25.8",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Teslascope",
+          "url": "https://teslascope.com/software/2026.44.25.2",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Correctif à venir pour la lenteur du Model Y L en v15",
+      "chapo": "« Fix for the Model YL speed issue is coming.",
+      "texte": [
+        "« Fix for the Model YL speed issue is coming. » Des propriétaires rapportent depuis v15.1.2 que le Y L roule nettement sous la limite, quel que soit le profil. Plusieurs propriétaires de Model 3 et de Cybertruck signalent aussi sur X des profils de vitesse trop lents en v15.1.3 (Hurry/Mad Max comparés au Chill/Standard de v14) — témoignages individuels, non confirmés par Tesla. Phil Duan sur X, 21 déc. · @wholemars, 22 déc. · @TeslaNewswire, 22 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Phil Duan sur X, 21 déc.",
+          "url": "https://x.com/pduan/status/2135211810475368636",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135273130780151835",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135269628502778105",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135347370791755808",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135277303584489915",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@wholemars, 22 déc.",
+          "url": "https://x.com/wholemars/status/2135248285690708313",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Autres comportements signalés en v15.1.3 (témoignages isolés)",
+      "chapo": "arrêts brusques liés à une hésitation devant certains marquages au sol ; profil de conduite qui repasse en Chill à chaque trajet sur Cybertruck (depuis v15.1.2, non corrigé en v15.1.3) ; Home Garage qui stationne trop près des bords ;…",
+      "texte": [
+        "arrêts brusques liés à une hésitation devant certains marquages au sol ; profil de conduite qui repasse en Chill à chaque trajet sur Cybertruck (depuis v15.1.2, non corrigé en v15.1.3) ; Home Garage qui stationne trop près des bords ; ralentissements et alertes caméra sous la bruine projetée par les autres véhicules. Le youtubeur Dirty Tesla juge v15.1.3 bonne avec les piétons mais trop timide aux virages à gauche non protégés, et estime que les véhicules apparaissent plus tard dans Reality View en v15 qu'en v14. @thelonghop, 22 déc. · @Filasophical, 22 déc. · EVXL, 21 déc."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@Filasophical, 22 déc.",
+          "url": "https://x.com/Filasophical/status/2135273364918841665",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@thelonghop, 22 déc.",
+          "url": "https://x.com/thelonghop/status/2135330448117305369",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "EVXL, 21 déc.",
+          "url": "https://evxl.co/2026/12/21/dirty-tesla-fsd-v15-1-3-cybertruck-costco-model-y-died/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "2026.44.25.2 (20 déc.) devient la build majoritaire de la branche des Fêtes (23,9 % TeslaFi), avec « Minor",
+      "chapo": "2026.44.25.2 (20 déc.) devient la build majoritaire de la branche des Fêtes (23,9 % TeslaFi), avec « Minor Fixes » ; 86,5 % des installs Teslascope sont sur HW3 (FSD v14.3 Lite), Canada 5,5 %.",
+      "texte": [
+        "2026.44.25.2 (20 déc.) devient la build majoritaire de la branche des Fêtes (23,9 % TeslaFi), avec « Minor Fixes » ; 86,5 % des installs Teslascope sont sur HW3 (FSD v14.3 Lite), Canada 5,5 %. Nouvelle build 2026.44.100 repérée le 21 déc. (1 Model Y AI4 sur Teslascope, venant de 2026.38.200 ), notes « Minor Fixes » ; ni déployée ni documentée. Not a Tesla App — versions · Teslascope .25.2 · Teslascope .100"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App — versions",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Teslascope .100",
+          "url": "https://teslascope.com/software/2026.44.100",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Teslascope",
+          "url": "https://teslascope.com/software/2026.44.25.8",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Teslascope",
+          "url": "https://teslascope.com/software/2026.44.25.2",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Nouvelle vue caméra arrière et latérale (Holiday Update)",
+      "chapo": "sur Model 3 et Model Y rafraîchis et Cybertruck, glisser vers le bas depuis le haut de l'écran (ou maintenir le bouton caméra arrière du volant) affiche la caméra arrière en conduite ; un toucher ajoute les deux caméras latérales ; zoom…",
+      "texte": [
+        "sur Model 3 et Model Y rafraîchis et Cybertruck, glisser vers le bas depuis le haut de l'écran (ou maintenir le bouton caméra arrière du volant) affiche la caméra arrière en conduite ; un toucher ajoute les deux caméras latérales ; zoom 2x ; option Auto dans Contrôles. Non offerte sur les anciens Model 3/Y ni sur S/X. Not a Tesla App, 21 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Evan (@CarCoder, UI) dit que des améliorations de la carte plein écran sont prévues (consulter la météo ou un",
+      "chapo": "Evan (@CarCoder, UI) dit que des améliorations de la carte plein écran sont prévues (consulter la météo ou un Superchargeur fait actuellement revenir Reality View sur M3/Y/CT) ; il a aussi laissé entendre « SXVXVB4XMAS » (v15 pour S/X…",
+      "texte": [
+        "Evan (@CarCoder, UI) dit que des améliorations de la carte plein écran sont prévues (consulter la météo ou un Superchargeur fait actuellement revenir Reality View sur M3/Y/CT) ; il a aussi laissé entendre « SXVXVB4XMAS » (v15 pour S/X avant Noël). Un ingénieur Grok Voice a raccourci les réponses de Grok lors de l'envoi de textos (correctif côté serveur, sans mise à jour). Not a Tesla App, 19 déc. · Not a Tesla App, 19 déc. · Not a Tesla App, 19 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 19 déc.",
+          "url": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 19 déc.",
+          "url": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Tesla App, 19 déc.",
+          "url": "https://www.notateslaapp.com/news/5218/tesla-engineer-says-full-screen-map-improvements-are-coming",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Europe : la Suisse devient le 13ᵉ pays européen (premier hors UE) à recevoir FSD (Supervised), sous le nom Tesla Assisted Driving, par dérogation…",
+      "chapo": "Rappel : le vote UE du 15 déc.",
+      "texte": [
+        "Rappel : le vote UE du 15 déc. ; le déploiement dans les 27 pays attend l'adoption formelle par la Commission, prévue en janvier. Rien de nouveau côté Transports Canada trouvé. Not a Tesla App, 21 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "reprise partielle et nouvelles informations sur la collision (rappel",
+      "chapo": "reprise partielle et nouvelles informations sur la collision (rappel : collision du 15 déc., retrait des routes ≥ 45 mph).",
+      "texte": [
+        "reprise partielle et nouvelles informations sur la collision (rappel : collision du 15 déc., retrait des routes ≥ 45 mph). Le 20 déc., des captures de passagers montrent que les courses en Cybercab et Model Y sont de nouveau réservables vers certaines destinations de Round Rock, d'autres secteurs restant inaccessibles. Conclusions préliminaires de la police de Round Rock (17 déc.) : le Cybercab, inoccupé, « a fait une manœuvre d'évitement pour éviter une collision potentielle » avant de heurter l'atténuateur d'impact sur RM 620 ; aucun blessé. La NHTSA a demandé de l'information à Tesla, sans ouvrir d'enquête formelle. Drive Tesla, 20 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla, 20 déc.",
+          "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Drive Tesla, 20 déc.",
+          "url": "https://driveteslacanada.ca/news/starlink-mini-2-preorders-uk-europe-australia-new-zealand/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Première livraison d'un Cybercab à un particulier",
+      "chapo": "Matt Holm, parmi les premiers acheteurs (commandes sur invitation depuis novembre, 29 990 $ US + abonnement Autonomie de 299 $ US/mois), dit avoir reçu le 21 déc.",
+      "texte": [
+        "Matt Holm, parmi les premiers acheteurs (commandes sur invitation depuis novembre, 29 990 $ US + abonnement Autonomie de 299 $ US/mois), dit avoir reçu le 21 déc. les instructions de virement et s'attend à être livré d'ici 24 à 48 h, avant Noël. Non confirmé par Tesla. Not a Tesla App, 21 déc."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "App Tesla 4.64.0 (puis 4.64.1 le 22 déc.)",
+      "chapo": "support Cybercab pour propriétaires : carte « Upon Exit » (trouver un stationnement, rentrer à la maison, tourner à proximité, rester stationné — équivalent de Banish), « Pick Me Up » par UWB, envoi autonome à un rendez-vous de service,…",
+      "texte": [
+        "support Cybercab pour propriétaires : carte « Upon Exit » (trouver un stationnement, rentrer à la maison, tourner à proximité, rester stationné — équivalent de Banish), « Pick Me Up » par UWB, envoi autonome à un rendez-vous de service, mode Hold qui désactive l'autonomie. Pour l'instant, Summon reste inchangé sur M3/Y/S/X/CT, mais des éléments du code laissent penser que d'autres Tesla pourraient recevoir ces fonctions plus tard. Not a Tesla App, 20 déc. · @TeslaNewswire, 22 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 20 déc.",
+          "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135273130780151835",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135269628502778105",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135347370791755808",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135277303584489915",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "selon les données du DMV du Texas relayées par Sawyer Merritt (18 déc",
+      "chapo": "selon les données du DMV du Texas relayées par Sawyer Merritt (18 déc., 18 h 37 HNE), Tesla a immatriculé 99 Cybercabs de plus, pour 2 446 Robotaxis immatriculés au Texas (1 712 Cybercabs, 70 %).",
+      "texte": [
+        "selon les données du DMV du Texas relayées par Sawyer Merritt (18 déc., 18 h 37 HNE), Tesla a immatriculé 99 Cybercabs de plus, pour 2 446 Robotaxis immatriculés au Texas (1 712 Cybercabs, 70 %). TeslaNewswire rapporte le 22 déc. que le compteur public du service a dépassé 17 millions de milles autonomes (~27,4 M km), à ~400 000 milles/jour — compteur estimatif tiers, distinct du kilométrage de sécurité publié par Tesla. Un Cybercab a aussi été aperçu en essai de nuit sur autoroute à Dallas (21 déc.). @SawyerMerritt, 18 déc. · @TeslaNewswire, 22 déc. · @TeslaNewswire, 21 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135273130780151835",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135269628502778105",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135347370791755808",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@SawyerMerritt, 18 déc.",
+          "url": "https://x.com/SawyerMerritt/status/2134070703486115984",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 22 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2135277303584489915",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaNewswire, 21 déc.",
+          "url": "https://x.com/TeslaNewswire/status/2134909913042432299",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "aucun nouveau Superchargeur canadien annoncé par @TeslaCharging depuis le 18 déc",
+      "chapo": "aucun nouveau Superchargeur canadien annoncé par @TeslaCharging depuis le 18 déc.",
+      "texte": [
+        "aucun nouveau Superchargeur canadien annoncé par @TeslaCharging depuis le 18 déc. (ouvertures à Houston, Richardson, Dallas, Tampa, Morwell, Göteborg, Hsinchu) ; aucune publication de @teslaenergy ni @Tesla_Megapack dans la fenêtre. Tesla a publié le 19 déc. un bilan de sa présence au Texas (~25 G$ investis, > 25 000 employés, service Robotaxi à Austin, Houston, San Antonio et Dallas-Fort Worth). @TeslaCharging · @Tesla, 19 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@Tesla, 19 déc.",
+          "url": "https://x.com/Tesla/status/2134422369355649485",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@TeslaCharging",
+          "url": "https://x.com/TeslaCharging",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "après la clôture de vendredi 18 déc",
+      "chapo": "après la clôture de vendredi 18 déc.",
+      "texte": [
+        "après la clôture de vendredi 18 déc. à 393,33 $ US, le titre a ouvert lundi 21 déc. à 401,61 $ et touché 406,20 $ en séance, avant de clôturer à 391,54 $ US, soit −0,46 % sur la séance (ESTIMATION : (391,54 − 393,33) / 393,33), volume 27,0 M. Marché fermé le week-end ; séance du 22 déc. pas encore terminée. StockQuote — historique TSLA"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "StockQuote — historique TSLA",
+          "url": "https://www.stockquote.io/stocks/TSLA/history",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Données d'entraînement d'Optimus",
+      "chapo": "le 20 déc., P Equity Research a publié un compte rendu d'« appel d'expert » selon lequel Tesla serait en voie d'atteindre son objectif 2026 de 1 million d'heures de données d'entraînement, avec une cible 2027 de 8 à 10 millions d'heures…",
+      "texte": [
+        "le 20 déc., P Equity Research a publié un compte rendu d'« appel d'expert » selon lequel Tesla serait en voie d'atteindre son objectif 2026 de 1 million d'heures de données d'entraînement, avec une cible 2027 de 8 à 10 millions d'heures ; la part de téléopération serait passée sous 20 %. Source tierce non vérifiée (le post précise lui-même que tout n'est pas forcément exact). Aucune publication de @Tesla_Optimus depuis le 18 déc. Optimist — rumour mill, 20 déc."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Optimist — rumour mill, 20 déc.",
+          "url": "https://optimistbot.com/rumours/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Musk avait annoncé le 17 déc",
+      "chapo": "Musk avait annoncé le 17 déc.",
+      "texte": [
+        "Musk avait annoncé le 17 déc. une sortie « la semaine prochaine ». Au 22 déc. vers 7 h 30 HNE, aucune annonce de sortie de @grok, @xai ni Musk n'a été trouvée ; les discussions sur X restent au stade de l'attente. @elonmusk, 17 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 17 déc.",
+          "url": "https://x.com/elonmusk/status/2133743338071212488",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Limites d'utilisation de Grok Bot",
+      "chapo": "« soit les revenus doivent au moins être à l'équilibre, soit l'utilisateur doit permettre à Grok de s'entraîner sur les données » (19 déc., 18 h 28 HNE).",
+      "texte": [
+        "« soit les revenus doivent au moins être à l'équilibre, soit l'utilisateur doit permettre à Grok de s'entraîner sur les données » (19 déc., 18 h 28 HNE). Le 20 déc., il précise que « s'entraîner sur vos données » signifie surtout repérer les cas où Bot fait des erreurs, et annonce une séance de questions-réponses d'une heure avec l'équipe SpaceX sur Grok Bot le mercredi 23 déc. @elonmusk, 19 déc. · @elonmusk, 20 déc. · @elonmusk, 20 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk, 19 déc.",
+          "url": "https://x.com/elonmusk/status/2134430783687499789",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 20 déc.",
+          "url": "https://x.com/elonmusk/status/2134671113447731499",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 20 déc.",
+          "url": "https://x.com/elonmusk/status/2134718289553346720",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Mac virtuels pour agents de codage (19 déc",
+      "chapo": "Mac virtuels pour agents de codage (19 déc.) : les agents infonuagiques peuvent tourner sur une VM Apple silicon (macOS Tahoe 26, Xcode 27.2, simulateur iOS) pour compiler et tester des apps iPhone ; prise en charge d'émulateur Android…",
+      "texte": [
+        "Mac virtuels pour agents de codage (19 déc.) : les agents infonuagiques peuvent tourner sur une VM Apple silicon (macOS Tahoe 26, Xcode 27.2, simulateur iOS) pour compiler et tester des apps iPhone ; prise en charge d'émulateur Android aussi rapportée. 9to5Mac, 19 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "9to5Mac, 19 déc.",
+          "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "xAI abandonne sa contestation (Premier amendement) de la loi du Colorado sur les outils décisionnels d'IA, la",
+      "chapo": "xAI abandonne sa contestation (Premier amendement) de la loi du Colorado sur les outils décisionnels d'IA, la loi visée ayant été abrogée et remplacée (21 déc.).",
+      "texte": [
+        "xAI abandonne sa contestation (Premier amendement) de la loi du Colorado sur les outils décisionnels d'IA, la loi visée ayant été abrogée et remplacée (21 déc.). Bloomberg Law, 21 déc. · Law360, 21 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Bloomberg Law, 21 déc.",
+          "url": "https://news.bloomberglaw.com/daily-labor-report/x-ai-drops-lawsuit-challenging-colorados-ai-decision-tool-law",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Law360, 21 déc.",
+          "url": "https://www.law360.com/articles/2569988/musk-s-xai-abandons-challenge-to-colo-ai-bias-law",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "selon TechRadar (20 déc.), des chercheurs du MIT ont mesuré avec le satellite TEMPO de la NASA des émissions",
+      "chapo": "selon TechRadar (20 déc.), des chercheurs du MIT ont mesuré avec le satellite TEMPO de la NASA des émissions d'oxydes d'azote allant jusqu'à 1 250 kg/h autour du site, en hausse depuis sa mise en service en janvier 2026 ; seules 14 des…",
+      "texte": [
+        "selon TechRadar (20 déc.), des chercheurs du MIT ont mesuré avec le satellite TEMPO de la NASA des émissions d'oxydes d'azote allant jusqu'à 1 250 kg/h autour du site, en hausse depuis sa mise en service en janvier 2026 ; seules 14 des 69 turbines prévues auraient des dispositifs antipollution. TechRadar, 20 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "TechRadar, 20 déc.",
+          "url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "visé le 20 déc.). Reporté le 20 déc. (Musk : météo, navires près de la trajectoire, « pépins » au pas de tir",
+      "chapo": "visé le 20 déc.).",
+      "texte": [
+        "visé le 20 déc.). Reporté le 20 déc. (Musk : météo, navires près de la trajectoire, « pépins » au pas de tir ; Tesla Oracle évoque une fuite de méthane au sol). Décollage le lundi 21 déc. à 16 h 13 HNE depuis le pas 2 de Starbase (Booster 23 + Ship 43). Booster 23 rattrapé par Mechazilla vers T+6 min 35 s — premier booster V3 lancé puis rattrapé, selon SpaceX. Ship 43 a fait son insertion en orbite (~275 km) et déployé les 24 Starlink V3 (17 h 30 HNE). Le 21 déc. à 23 h 14 HNE, SpaceX indiquait que l'équipe avait voté « go » au point de contrôle mi-Chili et que le vaisseau restait en bonne santé, en voie de revenir à Starbase « demain » (22 déc.). Un suivi tiers situe la désorbitation vers 13 h 49 HNE et le rattrapage vers 14 h 46 HNE le 22 déc. — horaire non confirmé par SpaceX. Si le vaisseau est rattrapé, ce serait la première récupération complète des deux étages d'un lanceur orbital. @SpaceX, 21 déc. — décollage · @SpaceX, 21 déc. — booster rattrapé · @SpaceX, 21 déc. — 24 V3 en orbite · @SpaceX, 21 déc. — go retour Starbase · @elonmusk, 20 déc. — report · Tesla Oracle, 22 déc. · FlightGlobal, 21 déc. · The Space Road — horaires"
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX, 21 déc. — booster rattrapé",
+          "url": "https://x.com/SpaceX/status/2135123539711697034",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@SpaceX, 21 déc. — 24 V3 en orbite",
+          "url": "https://x.com/SpaceX/status/2135140756843069584",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@SpaceX, 21 déc. — décollage",
+          "url": "https://x.com/SpaceX/status/2135121847352004900",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@SpaceX, 21 déc. — go retour",
+          "url": "https://x.com/SpaceX/status/2135227328619819122",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 20 déc. — report",
+          "url": "https://x.com/elonmusk/status/2134756778826990060",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Tesla Oracle, 22 déc.",
+          "url": "https://www.teslaoracle.com/2026/12/22/starship-flight-16-starlink-v3-satellites-booster-catch-ship-return-to-starbase-is-a-go-latest-updates-and-videos/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "FlightGlobal, 21 déc.",
+          "url": "https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 20 déc.",
+          "url": "https://x.com/elonmusk/status/2134671113447731499",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 20 déc.",
+          "url": "https://x.com/elonmusk/status/2134718289553346720",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "The Space Road —",
+          "url": "https://thespaceroad.com/launches/starship-flight-16/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Starbase",
+          "url": "https://x.com/SpaceX/status/2135227328619819122",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "horaires",
+          "url": "https://thespaceroad.com/launches/starship-flight-16/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "la charge utile ajoute « jusqu'à 24 térabits » de capacité ; Musk rappelle que chaque satellite V3 a > 10× la",
+      "chapo": "la charge utile ajoute « jusqu'à 24 térabits » de capacité ; Musk rappelle que chaque satellite V3 a > 10× la bande passante d'un V2 et prévoit ~100 Tb par vol en 2028 grâce aux gains de charge utile de Starship et de bande passante des…",
+      "texte": [
+        "la charge utile ajoute « jusqu'à 24 térabits » de capacité ; Musk rappelle que chaque satellite V3 a > 10× la bande passante d'un V2 et prévoit ~100 Tb par vol en 2028 grâce aux gains de charge utile de Starship et de bande passante des satellites. Tesla Oracle estime à 76 le total de V3 en orbite après ce vol. @Starlink, 21 déc. · @elonmusk, 21 déc. · @elonmusk, 22 déc."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@Starlink, 21 déc.",
+          "url": "https://x.com/Starlink/status/2135133959663296664",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 21 déc.",
+          "url": "https://x.com/elonmusk/status/2135133225840472487",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@elonmusk, 22 déc.",
+          "url": "https://x.com/elonmusk/status/2135210947665125883",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starlink Mini 2 à l'international (19 déc., 9 h 40 HNE)",
+      "chapo": "précommandes ouvertes aux clients Residential Max au Royaume-Uni, en Europe, en Australie et en Nouvelle-Zélande (25 pays selon le centre d'aide).",
+      "texte": [
+        "précommandes ouvertes aux clients Residential Max au Royaume-Uni, en Europe, en Australie et en Nouvelle-Zélande (25 pays selon le centre d'aide). Le Canada n'en fait pas partie, et rien n'est annoncé pour les forfaits Roam. Batterie amovible jusqu'à 4,5 h, 1,6 kg avec batterie, IP67, Wi-Fi 6. @Starlink, 19 déc. · Drive Tesla, 20 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla, 20 déc.",
+          "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Drive Tesla, 20 déc.",
+          "url": "https://driveteslacanada.ca/news/starlink-mini-2-preorders-uk-europe-australia-new-zealand/",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@Starlink, 19 déc.",
+          "url": "https://x.com/Starlink/status/2134297783352045915",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "SpaceX et Musk donnent des actions SpaceX à 9,2 millions d'enfants américains",
+      "chapo": "une action SpaceX + une action de Musk dans chaque compte « Trump Account » réclamé au 17 déc.",
+      "texte": [
+        "une action SpaceX + une action de Musk dans chaque compte « Trump Account » réclamé au 17 déc. (18,4 M d'actions, ~151 $ US l'action). Sans objet au Canada. Not a Tesla App, 21 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App, 21 déc.",
+          "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Aucun développement technique ou clinique notable",
+      "chapo": "@neuralink n'a fait qu'un repartage sur l'interface Telepathy (19 déc.) ; The Boring Company a publié une offre d'emploi pour le centre de contrôle du Vegas Loop (20 déc.).",
+      "texte": [
+        "@neuralink n'a fait qu'un repartage sur l'interface Telepathy (19 déc.) ; The Boring Company a publié une offre d'emploi pour le centre de contrôle du Vegas Loop (20 déc.). @neuralink, 19 déc. · @boringcompany, 20 déc."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@boringcompany, 20 déc.",
+          "url": "https://x.com/boringcompany/status/2134663911970615588",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "@neuralink, 19 déc.",
+          "url": "https://x.com/neuralink/status/2134357074700288161",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "Au Canada, l'historique Teslascope de la .8 compte 16 installations sur 411 véhicules dont le pays est connu, soit 3,9 % (ESTIMATION), dont 14 le 21 décembre.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Au Canada, des Model 3 ont reçu FSD v15.1.3 ( 2026.44.25.8 ) depuis le 21 déc.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Abonnement FSD : aucun changement de prix trouvé (99 $ CA/mois).",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Côté Starlink Mini (Roam), le Mini 2 s'ouvre à l'Europe et à l'Océanie, mais pas encore au Canada.",
+        "certitude": "fait_confirme"
+      }
+    ]
+  },
+  "versions": {
+    "titre": "Versions logicielles",
+    "sousTitre": "22 déc., ~7 h 30 HNE",
+    "lignes": [
+      {
+        "build": "2026.44.25.8",
+        "fsd": "v15.1.3",
+        "sortie": "17 déc.",
+        "teslafi": "8,4 %"
+      },
+      {
+        "build": "2026.44.25.7",
+        "fsd": "v15.1.2",
+        "sortie": "14–15 déc.",
+        "teslafi": "5,7 %"
+      },
+      {
+        "build": "2026.44.25.2",
+        "fsd": "v14.3.13 / Lite (Fêtes)",
+        "sortie": "20 déc.",
+        "teslafi": "23,9 %"
+      },
+      {
+        "build": "2026.44.25.1",
+        "fsd": "Sans v15 (Fêtes)",
+        "sortie": "17 déc.",
+        "teslafi": "10,1 %"
+      },
+      {
+        "build": "2026.44.25",
+        "fsd": "Sans v15 (Fêtes)",
+        "sortie": "12 déc.",
+        "teslafi": "17,6 %"
+      },
+      {
+        "build": "2026.44.100",
+        "fsd": "N/D",
+        "sortie": "21 déc.",
+        "teslafi": "0 %"
+      }
+    ]
+  }
+}
