@@ -12,6 +12,7 @@ Le site public visé est [https://wattson-times.vercel.app](https://wattson-time
 - `/editions/AAAA-MM-JJ` : une édition, avec les liens vers l’édition précédente et la suivante.
 - `/archives` : recherche plein texte, filtres par section, niveau de certitude, Canada et États-Unis.
 - `/a-propos` : méthode, niveaux de certitude, sources datées, estimations.
+- `/derniere-edition.json` : dernière édition publiée, pour la tuile DT Lab. Le fichier est régénéré au build.
 
 ## Ajouter une édition
 

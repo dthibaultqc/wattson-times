@@ -168,7 +168,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "2026.44.25.2 (20 déc.) devient la build majoritaire de la branche des Fêtes (23,9 % TeslaFi), avec « Minor",
-      "chapo": "2026.44.25.2 (20 déc.) devient la build majoritaire de la branche des Fêtes (23,9 % TeslaFi), avec « Minor Fixes » ; 86,5 % des installs Teslascope sont sur HW3 (FSD v14.3 Lite), Canada 5,5 %.",
+      "chapo": "Fixes » ; 86,5 % des installs Teslascope sont sur HW3 (FSD v14.3 Lite), Canada 5,5 %.",
       "texte": [
         "Nouvelle build 2026.44.100 repérée le 21 déc. (1 Model Y AI4 sur Teslascope, venant de 2026.38.200), notes « Minor Fixes » ; ni déployée ni documentée. Not a Tesla App — versions · Teslascope .25.2 · Teslascope .100"
       ],
@@ -461,7 +461,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "Aucun nouveau Superchargeur canadien annoncé par @TeslaCharging depuis le 18 déc",
-      "chapo": "Aucun nouveau Superchargeur canadien annoncé par @TeslaCharging depuis le 18 déc. (ouvertures à Houston, Richardson, Dallas, Tampa, Morwell, Göteborg, Hsinchu) ; aucune publication de @teslaenergy ni @Tesla_Megapack.",
+      "chapo": "Des ouvertures ont eu lieu à Houston, Richardson, Dallas, Tampa, Morwell, Göteborg et Hsinchu, sans nouvelle annonce canadienne.",
       "texte": [
         "Aucun nouveau Superchargeur canadien annoncé par @TeslaCharging depuis le 18 déc. (ouvertures à Houston, Richardson, Dallas, Tampa, Morwell, Göteborg, Hsinchu) ; aucune publication de @teslaenergy ni @Tesla_Megapack dans la fenêtre. Tesla a publié le 19 déc. un bilan de sa présence au Texas (~25 G$ investis, > 25 000 employés, service Robotaxi à Austin, Houston, San Antonio et Dallas-Fort Worth). @TeslaCharging · @Tesla, 19 déc."
       ],
@@ -486,7 +486,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "Après la clôture de vendredi 18 déc",
-      "chapo": "Après la clôture de vendredi 18 déc. à 393,33 $ US, le titre a ouvert lundi 21 déc. à 401,61 $ et touché 406,20 $ en séance, avant de clôturer à 391,54 $ US, soit −0,46 % sur la séance (ESTIMATION : (391,54 − 393,33).)",
+      "chapo": "À 393,33 $ US, le titre a ouvert lundi 21 déc.",
       "texte": [
         "Après la clôture de vendredi 18 déc. à 393,33 $ US, le titre a ouvert lundi 21 déc. à 401,61 $ et touché 406,20 $ en séance, avant de clôturer à 391,54 $ US, soit −0,46 % sur la séance (ESTIMATION : (391,54 − 393,33) / 393,33), volume 27,0 M. Marché fermé le week-end ; séance du 22 déc. pas encore terminée. StockQuote — historique TSLA"
       ],
@@ -524,7 +524,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Musk avait annoncé le 17 déc",
-      "chapo": "Musk avait annoncé le 17 déc. une sortie « la semaine prochaine ». Au 22 déc. vers 7 h 30 HNE, aucune annonce de sortie de @grok, @xai ni Musk n'a été trouvée ; les discussions sur X restent au stade de l'attente..",
+      "chapo": "Une sortie « la semaine prochaine »",
       "texte": [
         "Musk avait annoncé le 17 déc. une sortie « la semaine prochaine ». Au 22 déc. vers 7 h 30 HNE, aucune annonce de sortie de @grok, @xai ni Musk n'a été trouvée ; les discussions sur X restent au stade de l'attente. @elonmusk, 17 déc."
       ],
@@ -591,7 +591,7 @@
     {
       "section": "xAI et Grok",
       "titre": "XAI abandonne sa contestation (Premier amendement) de la loi du Colorado sur les outils décisionnels d'IA, la",
-      "chapo": "XAI abandonne sa contestation (Premier amendement) de la loi du Colorado sur les outils décisionnels d'IA, la loi visée ayant été abrogée et remplacée (21 déc.).",
+      "chapo": "Loi visée ayant été abrogée et remplacée (21 déc.).",
       "texte": [
         "Bloomberg Law, 21 déc. · Law360, 21 déc."
       ],
@@ -615,7 +615,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Selon TechRadar (20 déc.), des chercheurs du MIT ont mesuré avec le satellite TEMPO de la NASA des émissions",
-      "chapo": "Selon TechRadar (20 déc.), des chercheurs du MIT ont mesuré avec le satellite TEMPO de la NASA des émissions d'oxydes d'azote allant jusqu'à 1 250 kg/h autour du site, en hausse depuis sa mise en service en janvier 2026 ; seules 14 des",
+      "chapo": "D'oxydes d'azote allant jusqu'à 1 250 kg/h autour du site, en hausse depuis sa mise en service en janvier 2026 ; seules 14 des.",
       "texte": [
         "69 turbines prévues auraient des dispositifs antipollution. TechRadar, 20 déc."
       ],
@@ -698,7 +698,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "La charge utile ajoute « jusqu'à 24 térabits » de capacité ; Musk rappelle que chaque satellite V3 a > 10× la",
-      "chapo": "La charge utile ajoute « jusqu'à 24 térabits » de capacité ; Musk rappelle que chaque satellite V3 a > 10× la bande passante d'un V2 et prévoit ~100 Tb par vol en 2028 grâce aux gains de charge utile de Starship et de bande passante des",
+      "chapo": "Bande passante d'un V2 et prévoit ~100 Tb par vol en 2028 grâce aux gains de charge utile de Starship et de bande passante des.",
       "texte": [
         "Satellites. Tesla Oracle estime à 76 le total de V3 en orbite après ce vol. @Starlink, 21 déc. · @elonmusk, 21 déc. · @elonmusk, 22 déc."
       ],

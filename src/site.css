@@ -18,15 +18,30 @@
 }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; }
-body {
+html {
+  margin: 0;
+  padding: 0;
+  color-scheme: only light;
   background: var(--paper);
   color: var(--ink);
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: #111111;
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 16.5px;
   line-height: 1.52;
+  opacity: 1;
+  -webkit-text-fill-color: #111111;
 }
-a { color: var(--ink); }
+body, body * {
+  color: #111111;
+  opacity: 1;
+  -webkit-text-fill-color: #111111;
+}
+a { color: #111111; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
 .sheet {
@@ -44,14 +59,7 @@ a { color: var(--ink); }
   padding: 18px 40px 44px;
   position: relative;
 }
-.sheet::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(ellipse at center, transparent 64%, rgba(17, 17, 17, .08) 100%);
-}
-.sheet > * { position: relative; z-index: 1; }
+.sheet > * { position: relative; }
 
 .topbar {
   display: flex;
@@ -129,8 +137,8 @@ a { color: var(--ink); }
   padding: 8px 12px;
   text-align: center;
   min-width: 210px;
-  background: var(--paper);
-  color: var(--ink);
+  background: #f4efe4;
+  color: #111111;
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 13px;
   font-variant-numeric: tabular-nums;
@@ -435,7 +443,6 @@ a { color: var(--ink); }
 .hit a { color: var(--ink); }
 .hit-meta { font-family: "Libre Franklin", sans-serif; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
 
-img, .visuel { filter: grayscale(1) contrast(1.06); }
 
 @media (max-width: 1020px) {
   .sheet { padding: 16px 24px 36px; }
@@ -467,6 +474,18 @@ img, .visuel { filter: grayscale(1) contrast(1.06); }
   .pager, .filters { grid-template-columns: 1fr; }
   .fold-line { margin-left: -16px; margin-right: -16px; }
   .edition-switcher { width: 100%; justify-content: space-between; }
+}
+@media (prefers-color-scheme: dark) {
+  html, body, body * {
+    color-scheme: only light;
+    color: #111111;
+    opacity: 1;
+    -webkit-text-fill-color: #111111;
+  }
+  html, body, .sheet, .bourse, .mini, .canada-box, .ed-arrow, .kiosque-bar button, .region-tab, .pager a, .filters input, .filters select {
+    background-color: #f4efe4;
+  }
+  .canada-box, .mini { background-color: #ebe4d4; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }

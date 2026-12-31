@@ -12,6 +12,7 @@ const BANNED = [
   [/\bStela\b/i, "Stela"],
 ];
 const TUTOIEMENT = /(?<![\p{L}\p{N}’'])(?:ton|ta|tes|toi|te)(?![\p{L}\p{N}])/iu;
+const EMOTICON = /(?:[:;=]-?[)D(])|\p{Extended_Pictographic}/u;
 
 function walkStrings(value, trail, out) {
   if (typeof value === "string") out.push([trail, value]);
@@ -57,6 +58,9 @@ function checkQuality(article, where, errors) {
     if (/\(\s|\s\)/.test(value)) errors.push(`${where} : espace parasite dans le ${label}`);
   }
   if (norm(title) && norm(title) === norm(chapo)) errors.push(`${where} : le chapô répète le titre`);
+  const titleKey = title.trim().toLowerCase();
+  const chapoKey = chapo.trim().toLowerCase();
+  if (titleKey && chapoKey.startsWith(titleKey)) errors.push(`${where} : le chapô commence par le titre`);
   if (/^\s*[;,]/.test(texte)) errors.push(`${where} : le texte commence par une ponctuation`);
 }
 
@@ -90,7 +94,10 @@ export function validateEdition(data, file) {
     if (key) titles.add(key);
   }
   if (!data.manchette) errors.push(`${file} : manchette manquante`);
-  else checkArticle(data.manchette, `${file} manchette`, errors);
+  else {
+    checkArticle(data.manchette, `${file} manchette`, errors);
+    if ((data.manchette.titre || "").length > 110) errors.push(`${file} : manchette de plus de 110 caractères`);
+  }
   if (!Array.isArray(data.articles) || data.articles.length === 0) errors.push(`${file} : aucun article`);
   else data.articles.forEach((a, i) => checkArticle(a, `${file} article ${i + 1}`, errors));
   if (!data.auCanada || !Array.isArray(data.auCanada.items) || data.auCanada.items.length === 0) {
@@ -115,6 +122,7 @@ export function validateEdition(data, file) {
     }
     const visible = stripEnglishQuotes(text);
     if (TUTOIEMENT.test(visible)) errors.push(`${file} ${trail} : tutoiement`);
+    if (!/^https?:\/\//.test(text) && EMOTICON.test(text)) errors.push(`${file} ${trail} : émoticône`);
   }
   return errors;
 }

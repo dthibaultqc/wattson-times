@@ -185,7 +185,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "Tesla Robotaxi LLC passe de 1 080 à 1 204 véhicules, dont 124 ajouts non Cybercab, contre 1 259 pour Waymo le 29 oct",
-      "chapo": "Tesla Robotaxi LLC passe de 1 080 à 1 204 véhicules, dont 124 ajouts non Cybercab, contre 1 259 pour Waymo le 29 oct. Le 28 oct. : 573 Cybercab et 507 Model Y. Ce sont des autorisations, pas des autos en service.",
+      "chapo": ": 573 Cybercab et 507 Model Y.",
       "texte": [
         "Tesla Robotaxi LLC passe de 1 080 à 1 204 véhicules, dont 124 ajouts non Cybercab, contre 1 259 pour Waymo le 29 oct. Le 28 oct. : 573 Cybercab et 507 Model Y. Ce sont des autorisations, pas des autos en service payant. Robotaxi Pulse (listes VIN de la TxDMV) · Supercharged Daily, 28 oct.. Le rapport précédent citait 1 051 véhicules selon EV.com; le nouveau chiffre le remplace."
       ],
@@ -228,7 +228,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "Les cibles du T3 restent des Annonces officielles",
-      "chapo": "Les cibles du T3 restent des Annonces officielles : Cybercab à Dallas en novembre, puis d'autres villes et la vente de flottes d'ici la fin de l'année.",
+      "chapo": "Cybercab à Dallas en novembre, puis d'autres villes et la vente de flottes d'ici la fin de l'année.",
       "texte": [
         "Robotaxi Stats"
       ],
@@ -377,7 +377,7 @@
     {
       "section": "xAI et Grok",
       "titre": "« it's taken longer than expected, but Grok 4",
-      "chapo": "« it's taken longer than expected, but Grok 4.8 will not be a disappointment », sans optimisation pour les benchmarks (30 oct., 1 h 17).",
+      "chapo": "Historique : le 13 sept., Musk avait décrit un modèle de 2,5 billions de paramètres sur une nouvelle pile C++, avec un entraînement qui devait se terminer « cette semaine »",
       "texte": [
         "@elonmusk. Historique : le 13 sept., Musk avait décrit un modèle de 2,5 billions de paramètres sur une nouvelle pile C++, avec un entraînement qui devait se terminer « cette semaine ». Toujours aucune date, aucun identifiant d'API ni aucun benchmark officiel. Grok 4.7 reste le modèle phare documenté. AIbase · FrontierDot"
       ],
@@ -508,7 +508,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "La date de planification de la FAA reste le 8 nov",
-      "chapo": "La date de planification de la FAA reste le 8 nov. (non confirmée par SpaceX). Un résumé X avance le 12 nov., sans source primaire : le 8 nov. est plus fiable, mais ce n'est qu'un repère d'espace aérien. La licence.",
+      "chapo": "Un résumé X avance le 12 nov., sans source primaire : le 8 nov.",
       "texte": [
         "La date de planification de la FAA reste le 8 nov. (non confirmée par SpaceX). Un résumé X avance le 12 nov., sans source primaire : le 8 nov. est plus fiable, mais ce n'est qu'un repère d'espace aérien. La licence de la FAA pour le retour au site et la double capture n'est pas encore émise. Behind The Black · Tech Times, 30 oct."
       ],

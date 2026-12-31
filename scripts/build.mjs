@@ -43,6 +43,7 @@ function layout({ title, body, une = false, edition = false }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(title)}</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -317,6 +318,23 @@ fs.copyFileSync(path.join(ROOT, "src/archives.js"), path.join(DIST, "archives.js
 fs.copyFileSync(path.join(ROOT, "src/une.js"), path.join(DIST, "une.js"));
 
 const latest = editions.at(-1);
+const SITE = "https://wattson-times.vercel.app";
+write(path.join(DIST, "derniere-edition.json"), JSON.stringify({
+  numero: latest.numero,
+  date: latest.date,
+  dateLibelle: dateLong(latest.date),
+  speciale: Boolean(latest.speciale),
+  manchette: latest.manchette.titre,
+  titreCourt: latest.titreCourt,
+  certitude: latest.manchette.certitude,
+  url: `${SITE}/editions/${latest.date}`,
+  tsla: latest.tsla ? {
+    cloture: latest.tsla.prix,
+    date: latest.tsla.dateCloture,
+    variation: latest.tsla.variationPct ?? null,
+    source: latest.tsla.source,
+  } : null,
+}, null, 2) + "\n");
 write(path.join(DIST, "index.html"), editionPage(editions, latest, { home: true }));
 for (const ed of editions) write(path.join(DIST, "editions", `${ed.date}.html`), editionPage(editions, ed));
 write(path.join(DIST, "archives", "index.html"), archivesPage(editions));

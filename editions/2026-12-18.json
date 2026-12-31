@@ -19,8 +19,8 @@
   },
   "manchette": {
     "section": "À la une",
-    "titre": "FSD v15.1 déploie largement sur Model 3 HW4 et au Canada via la mise à jour des Fêtes (2026.44.25.7 / v15.1.2 à 12,4 % de la flotte TeslaFi ;)",
-    "chapo": "FSD v15.1 déploie largement sur Model 3 HW4 et au Canada via la mise à jour des Fêtes (2026.44.25.7 / v15.1.2 à 12,4 % de la flotte TeslaFi ; 2026.44.25.8 / v15.1.3 lancée le 17 déc., 3ᵉ version corrective avec neige dans Reality View)",
+    "titre": "La FSD v15.1 arrive sur Model 3 HW4 et au Canada",
+    "chapo": "La mise à jour des Fêtes porte la v15.1.2 à 12,4 % de la flotte TeslaFi, et la v15.1.3 a été lancée le 17 décembre.",
     "texte": [
       "FSD v15.1 déploie largement sur Model 3 HW4 et au Canada via la mise à jour des Fêtes (2026.44.25.7 / v15.1.2 à 12,4 % de la flotte TeslaFi ; 2026.44.25.8 / v15.1.3 lancée le 17 déc., 3ᵉ version corrective avec neige dans Reality View en mode Père Noël)."
     ],
@@ -220,7 +220,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "La Megafactory de Lathrop (Californie) a produit son 30 000ᵉ Megapack 2 XL la semaine dernière, dépassant 117",
-      "chapo": "La Megafactory de Lathrop (Californie) a produit son 30 000ᵉ Megapack 2 XL la semaine dernière, dépassant 117 GWh cumulés en 4 ans (@Tesla_Megapack, 17 déc., 16 h 51 HNE).",
+      "chapo": "GWh cumulés en 4 ans (@Tesla_Megapack, 17 déc., 16 h 51 HNE).",
       "texte": [
         "En 2026, les propriétaires de Powerwall ont injecté > 66 GWh lors d'événements VPP (@teslaenergy, 17 déc., 21 h 24 HNE). Côté poids lourds : nouveau Megacharger à North Las Vegas (4 stalles, 18 déc.) et expansion à Bloomington, CA (18 stalles, 16 déc.). Aucun nouveau Superchargeur québécois annoncé dans la fenêtre. @Tesla_Megapack, 17 déc. · @teslaenergy, 17 déc. · @TeslaCharging, 18 déc."
       ],
@@ -255,7 +255,7 @@
     {
       "section": "Robotaxi et Cybercab",
       "titre": "Rebond net après le creux post-fusion du 10 déc",
-      "chapo": "Rebond net après le creux post-fusion du 10 déc. (347,87 $ US) : 349,17 $ (11 déc.), 362,57 $ (14 déc.), 366,18 $ (15 déc., vote UE), 363,56 $ (16 déc.), 376,03 $ (17 déc.) et clôture vendredi 18 déc. à 393,33 $ US.",
+      "chapo": "Après le creux de 347,87 $ US le 10 décembre, TSLA a clôturé vendredi 18 décembre à 393,33 $ US.",
       "texte": [
         "Rebond net après le creux post-fusion du 10 déc. (347,87 $ US) : 349,17 $ (11 déc.), 362,57 $ (14 déc.), 366,18 $ (15 déc., vote UE), 363,56 $ (16 déc.), 376,03 $ (17 déc.) et clôture vendredi 18 déc. à 393,33 $ US (+4,60 % sur la séance, volume 57,1 M), soit +13,1 % du 10 au 18 déc. (ESTIMATION à partir des clôtures StockQuote/Yahoo Finance). StockQuote · Yahoo Finance, 18 déc."
       ],
@@ -303,7 +303,7 @@
     {
       "section": "Optimus et robotique",
       "titre": "Résultats chiffrés du pilote Atlas (Boston Dynamics) chez Hyundai",
-      "chapo": "Résultats chiffrés du pilote Atlas (Boston Dynamics) chez Hyundai : le 18 déc., Boston Dynamics a publié le bilan d'une semaine de déploiement d'Atlas en usine (Hyundai Metaplant America, Géorgie) sur du séquençage de pièces de bout en",
+      "chapo": "Le 18 déc., Boston Dynamics a publié le bilan d'une semaine de déploiement d'Atlas en usine (Hyundai Metaplant America, Géorgie) sur du séquençage de pièces de bout en.",
       "texte": [
         "Bout (lecture MES, saisie, scan, chariots, pauses sécurité) : 98 % de complétion, mais 2× trop lent pour la cadence d'usine (1 à 2 min/pièce) et intervention humaine toutes les ~20 min (pile 3 niveaux : RL 50 Hz, modèle action 5 Hz, planificateur ~0,33 Hz sur Gemini ER). Pourquoi c'est significatif : référence industrielle concrète qui mesure l'écart réel entre pilote et production autonome en usine. The Robot Report, 18 déc."
       ],
@@ -322,7 +322,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Rare reconnaissance d'un retard sur 4",
-      "chapo": "Rare reconnaissance d'un retard sur 4.8, compensée par une accélération de cadence sur des modèles looped plus denses.",
+      "chapo": "Musk reconnaît un retard sur Grok 4.8, compensé par une cadence plus rapide sur des modèles looped plus denses.",
       "texte": [
         "@elonmusk, 17 déc."
       ],
@@ -341,7 +341,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Appel en préparation : après le vote 7-2 du 9 déc., des opposants du comté de Cochise ont annoncé leur",
-      "chapo": "Appel en préparation : après le vote 7-2 du 9 déc., des opposants du comté de Cochise ont annoncé leur intention de porter la décision en appel (KTAR), tandis que la procureure générale de l'Arizona Kris Mayes a dénoncé le 13 déc.",
+      "chapo": "Intention de porter la décision en appel (KTAR), tandis que la procureure générale de l'Arizona Kris Mayes a dénoncé le 13 déc.",
       "texte": [
         "L'opacité du dossier (KJZZ). KTAR · KJZZ, 13 déc."
       ],
@@ -418,7 +418,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Trois lancements militaires réussis depuis Vandenberg",
-      "chapo": "trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321 (13 déc. trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321)",
+      "chapo": "NROL-53 (11 déc.), USSF-321 (13 déc. trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321).",
       "texte": [
         "trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321 (13 déc. trois lancements militaires réussis depuis Vandenberg — NROL-53 (11 déc.), USSF-321 (13 déc. soir HNE) et USSF-491 (17 déc.). Décontamination complétée sur le terrain du campus supercalculateur de Starbase (817 tonnes de débris, > 13 900 pneus, 14 déc.). @SpaceX, 14 déc. · @SpaceX, 17 déc.)"
       ],
@@ -477,7 +477,7 @@
     {
       "section": "Neuralink",
       "titre": "Percée de Prufrock-1 à Las Vegas le 11 déc",
-      "chapo": "Percée de Prufrock-1 à Las Vegas le 11 déc. soir HNE (8ᵉ tunnel terminé, ajoutant 2 stations Vegas Loop dont la première sur le campus UNLV). Le 13 déc., démonstration d'un ingénieur pilotant deux tunneliers.",
+      "chapo": "Soir HNE (8ᵉ tunnel terminé, ajoutant 2 stations Vegas Loop dont la première sur le campus UNLV).",
       "texte": [
         "Percée de Prufrock-1 à Las Vegas le 11 déc. soir HNE (8ᵉ tunnel terminé, ajoutant 2 stations Vegas Loop dont la première sur le campus UNLV). Le 13 déc., démonstration d'un ingénieur pilotant deux tunneliers simultanément (San Antonio et Las Vegas) depuis Bastrop, TX ; présentation du simulateur d'assemblage d'anneaux le 15 déc. et embauche à San Antonio le 18 déc. @boringcompany, 11 déc. · @boringcompany, 13 déc. · @boringcompany, 15 déc."
       ],

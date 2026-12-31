@@ -20,7 +20,7 @@
   "manchette": {
     "section": "Tesla et FSD",
     "titre": "Patch incrémental de la branche FSD v14",
-    "chapo": "Patch incrémental de la branche FSD v14.3.13 (HW4) / v14.3 Lite (HW3).",
+    "chapo": "Notes FSD inchangées par rapport à 2026.38.5.11.",
     "texte": [
       "Notes FSD inchangées par rapport à 2026.38.5.11. Déploiement très limité : 10 véhicules, 0,1 % de la flotte suivie, 5 à 10 installations le jour de la vérification. Pourquoi c'est significatif : ce n'est pas une nouvelle version FSD; c'est une rebuild mineure sur la même stack. NotATeslaApp, notes 2026.38.5.12, 4 nov. · NotATeslaApp, liste des mises à jour, 5 nov."
     ],
@@ -69,7 +69,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Approbation de changements au système d'aide à la conduite Tesla",
-      "chapo": "Approbation de changements au système d'aide à la conduite Tesla. Nouveau nom affiché : Tesla Assisted Driving (TAD) (remplace « FSD Supervised » à l'écran et dans le manuel). HW4 et plus. Marge de vitesse max.",
+      "chapo": "Nouveau nom affiché : Tesla Assisted Driving (TAD) (remplace « FSD Supervised » à l'écran et dans le manuel).",
       "texte": [
         "Approbation de changements au système d'aide à la conduite Tesla. Nouveau nom affiché : Tesla Assisted Driving (TAD) (remplace « FSD Supervised » à l'écran et dans le manuel). HW4 et plus. Marge de vitesse max réduite de +50 % à +10 %; au démarrage, la marge revient à 0 % et d'autres fonctions liées à la vitesse sont désactivées par défaut. Le conducteur reste responsable; le type approval existant demeure valide. Neuf États membres déjà informés (Belgique, Croatie, Tchéquie, Danemark, Estonie, Lettonie, Lituanie, Slovaquie, Slovénie). Processus UE (TCMV) toujours en cours, confidentiel. Aucun impact au Canada : le FSD au Canada reste « Supervised », niveau 2. RDW, 3 nov. · Electrek, 3 nov."
       ],
@@ -236,7 +236,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "À 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov",
-      "chapo": "À 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov. à 385,19 $ US (−3,34 %; haut 392,04 $, bas 375,50 $; ~47,7 M). Préouverture 5 nov. vers 378,91 $ US (−1,63 %). Yahoo Finance, 5 nov.",
+      "chapo": "À 385,19 $ US (−3,34 %; haut 392,04 $, bas 375,50 $; ~47,7 M).",
       "texte": [
         "À 398,50 $ US (−1,32 %; haut 406,50 $, bas 396,53 $; ~26,6 M d'actions); 4 nov. à 385,19 $ US (−3,34 %; haut 392,04 $, bas 375,50 $; ~47,7 M). Préouverture 5 nov. vers 378,91 $ US (−1,63 %). Yahoo Finance, 5 nov."
       ],
@@ -260,7 +260,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "141,31 $ US (+3,62 %); 4 nov",
-      "chapo": "141,31 $ US (+3,62 %); 4 nov. 135,92 $ US (−3,81 %; haut 140,50 $, bas 133,14 $; ~135 M d'actions). Préouverture 5 nov. vers 134,54 $ US. StockAnalysis, SPCX",
+      "chapo": "Le 4 novembre, SPCX a clôturé à 135,92 $ US, en baisse de 3,81 %.",
       "texte": [
         "141,31 $ US (+3,62 %); 4 nov. 135,92 $ US (−3,81 %; haut 140,50 $, bas 133,14 $; ~135 M d'actions). Préouverture 5 nov. vers 134,54 $ US. StockAnalysis, SPCX"
       ],
@@ -284,7 +284,7 @@
     {
       "section": "Bourse et entreprise",
       "titre": "Est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la",
-      "chapo": "Est largement attribuée par les flux X aux résultats des midterms américains (gains démocrates) et à la crainte d'un resserrement réglementaire pour les sociétés de Musk.",
+      "chapo": "Crainte d'un resserrement réglementaire pour les sociétés de Musk.",
       "texte": [
         "Corrélation boursière observée, causalité non établie. Résumé X, 4–5 nov."
       ],
@@ -303,7 +303,7 @@
     {
       "section": "xAI et Grok",
       "titre": "Appels téléphoniques et shopping mis de l'avant",
-      "chapo": "Appels téléphoniques et shopping mis de l'avant. Le 4 nov. à 10 h 00 HNE : « Grok Bot will research purchase ideas, bring back a selection, order them, track the purchases and return anything you don't want ». Le 5.",
+      "chapo": "À 10 h 00 HNE : « Grok Bot will research purchase ideas, bring back a selection, order them, track the purchases and return anything you don't want »",
       "texte": [
         "Appels téléphoniques et shopping mis de l'avant. Le 4 nov. à 10 h 00 HNE : « Grok Bot will research purchase ideas, bring back a selection, order them, track the purchases and return anything you don't want ». Le 5 nov. à 2 h 59 HNE : « Grok Bot can call your dentist on the phone! ». Relais intensifs de démos utilisateurs (cartes/pages, appels avec question midcall, usage ~0,2 % pour un appel de 85 s selon un témoignage). @elonmusk, 4 nov. 10 h · @elonmusk, 5 nov. 2 h 59"
       ],
@@ -473,7 +473,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "Toujours aucune date officielle SpaceX",
-      "chapo": "Toujours aucune date officielle SpaceX. NET 12 nov. (données de planification CADENA / FAA) vs 8 nov. encore cité par certains trackers. Licence FAA pour retour au site et double capture non émise. Historique des.",
+      "chapo": "Le NET du 12 novembre vient des données de planification CADENA et de la FAA, alors que certains trackers citent encore le 8 novembre.",
       "texte": [
         "Toujours aucune date officielle SpaceX. NET 12 nov. (données de planification CADENA / FAA) vs 8 nov. encore cité par certains trackers. Licence FAA pour retour au site et double capture non émise. Historique des délais : « 4 à 6 semaines » (10 oct.), « avant Thanksgiving » (26 nov.), « le mois prochain » (20 oct.). Les deux étages ont fait leur static fire (B22 le 25 oct., S42 le 27 oct.). SpaceX France, 4 nov. · Wikipedia Flight 15"
       ],

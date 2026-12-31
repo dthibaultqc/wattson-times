@@ -89,7 +89,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Au matin, aucune installation canadienne de",
-      "chapo": "Au matin, aucune installation canadienne de .5.12 (16 installs, toutes aux É.-U.); 356 autos canadiennes sur environ 4 180 suivies étaient sur .5.11 (v14.3.13).",
+      "chapo": "La build .5.12 compte 16 installations, toutes aux États-Unis ; 356 autos canadiennes suivies étaient encore sur .5.11.",
       "texte": [
         "Le patron habituel (É.-U. d'abord, vague canadienne ensuite) s'applique. Tesla Canada Group, 5 nov."
       ],
@@ -109,7 +109,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Abonnement FSD (Supervised) toujours à 99 $ CA/mois, sans engagement; niveau 2, conducteur responsable",
-      "chapo": "Abonnement FSD (Supervised) toujours à 99 $ CA/mois, sans engagement; niveau 2, conducteur responsable. Aucune décision de Transports Canada sur la conduite non supervisée cette semaine. Tesla Canada, page.",
+      "chapo": "Aucune décision de Transports Canada sur la conduite non supervisée cette semaine.",
       "texte": [
         "Abonnement FSD (Supervised) toujours à 99 $ CA/mois, sans engagement; niveau 2, conducteur responsable. Aucune décision de Transports Canada sur la conduite non supervisée cette semaine. Tesla Canada, page d'abonnement FSD"
       ],
@@ -128,7 +128,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Grok sort de bêta dans l'auto (S, 3, X, Y, Cybertruck), outils de mode Service (isolation haute tension par composant)",
-      "chapo": "Grok sort de bêta dans l'auto (S, 3, X, Y, Cybertruck), outils de mode Service (isolation haute tension par composant). NotATeslaApp, 2026.38.6.2",
+      "chapo": "La version embarquée quitte la bêta sur Model S, 3, X, Y et Cybertruck, avec des outils de mode Service. NotATeslaApp, 2026.38.6.2.",
       "texte": [
         "Grok sort de bêta dans l'auto (S, 3, X, Y, Cybertruck), outils de mode Service (isolation haute tension par composant). NotATeslaApp, 2026.38.6.2"
       ],
@@ -157,7 +157,7 @@
     {
       "section": "Tesla et FSD",
       "titre": "Renommage en Tesla Assisted Driving et marge de vitesse plafonnée à +10 % en Europe",
-      "chapo": "Renommage en Tesla Assisted Driving et marge de vitesse plafonnée à +10 % en Europe. Aucun effet au Canada. RDW, 3 nov.",
+      "chapo": "En Europe, le nom affiché devient Tesla Assisted Driving et la marge de vitesse est plafonnée à +10 %. Aucun effet au Canada. RDW, 3 nov.",
       "texte": [
         "Renommage en Tesla Assisted Driving et marge de vitesse plafonnée à +10 % en Europe. Aucun effet au Canada. RDW, 3 nov."
       ],
@@ -525,7 +525,7 @@
     {
       "section": "Optimus et robotique",
       "titre": "Productivité « minimum » de 5× un humain; 20 à 30 M de robots capables équivaudraient à la production des É",
-      "chapo": "Productivité « minimum » de 5× un humain; 20 à 30 M de robots capables équivaudraient à la production des É.-U.; location plutôt que vente comme modèle probable.",
+      "chapo": "Aucun échéancier de commandes (Musk avait démenti des réservations en décembre).",
       "texte": [
         "Aucun échéancier de commandes (Musk avait démenti des réservations en décembre). Toujours aucune vidéo de la nouvelle version promise « d'ici un à deux mois » fin octobre. TeslaNorth, 6 nov."
       ],
@@ -621,7 +621,7 @@
     {
       "section": "xAI et Grok",
       "titre": "3 bâtiments à 220 000 GB300 pour l'entraînement + « Spam » à ~200 000 GB300 pour l'inférence; ~1,2 M de",
-      "chapo": "3 bâtiments à 220 000 GB300 pour l'entraînement + « Spam » à ~200 000 GB300 pour l'inférence; ~1,2 M de Blackwell d'ici fin 2026 selon Musk (le décompte par bâtiment donne ~860 000 GB300; écart non expliqué).",
+      "chapo": "Blackwell d'ici fin 2026 selon Musk (le décompte par bâtiment donne ~860 000 GB300; écart non expliqué).",
       "texte": [
         "@elonmusk, 31 oct."
       ],
@@ -737,7 +737,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": "À 19 h 48 HNE (Falcon 9, Vandenberg SLC-4E), booster à son 8e vol récupéré sur OCISLY; 125e lancement SpaceX de 2026 selon le résumé X",
-      "chapo": "À 19 h 48 HNE (Falcon 9, Vandenberg SLC-4E), booster à son 8e vol récupéré sur OCISLY; 125e lancement SpaceX de 2026 selon le résumé X. @SpaceX, décollage · @SpaceX, atterrissage",
+      "chapo": "@SpaceX, décollage · @SpaceX, atterrissage.",
       "texte": [
         "À 19 h 48 HNE (Falcon 9, Vandenberg SLC-4E), booster à son 8e vol récupéré sur OCISLY; 125e lancement SpaceX de 2026 selon le résumé X. @SpaceX, décollage · @SpaceX, atterrissage"
       ],
@@ -781,7 +781,7 @@
     {
       "section": "SpaceX et Starlink",
       "titre": ">10× la capacité de V2; capacité globale ×100 d'ici 2–3 ans; V4 avec liens laser ~10 Tb/s, ~100 lasers par satellite",
-      "chapo": ">10× la capacité de V2; capacité globale ×100 d'ici 2–3 ans; V4 avec liens laser ~10 Tb/s, ~100 lasers par satellite. Possibilité évoquée d'acheter un télécom traditionnel pour son spectre (aucune cible nommée)..",
+      "chapo": "Possibilité évoquée d'acheter un télécom traditionnel pour son spectre (aucune cible nommée).",
       "texte": [
         ">10× la capacité de V2; capacité globale ×100 d'ici 2–3 ans; V4 avec liens laser ~10 Tb/s, ~100 lasers par satellite. Possibilité évoquée d'acheter un télécom traditionnel pour son spectre (aucune cible nommée). @elonmusk, 6 nov., 14 h 32 HNE · TeslaNorth, 6 nov."
       ],
