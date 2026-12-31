@@ -37,7 +37,12 @@ Le numéro, la date et le nom de fichier doivent concorder. Le numéro suit l’
     "prix": 391.54,
     "devise": "USD",
     "variationPct": -0.46,
-    "dateCloture": "2026-12-21"
+    "dateCloture": "2026-12-21",
+    "source": {
+      "nom": "StockQuote — historique TSLA",
+      "url": "https://www.stockquote.io/stocks/TSLA/history",
+      "date": "2026-12-22"
+    }
   },
   "manchette": {
     "section": "À la une",
@@ -71,7 +76,7 @@ Niveaux de certitude : `fait_confirme`, `annonce_officielle`, `rumeur_non_confir
 
 Régions : `Canada`, `États-Unis`, `International`. Un article peut en porter plusieurs.
 
-`tsla` est omis seulement si le Radar ne donne aucun cours. `speciale` vaut `true` pour une édition hors calendrier, comme celle du 1er décembre 2026.
+`tsla` est omis seulement si le Radar ne donne aucun cours. Quand il est présent, il porte le prix, la date de clôture et la source citée dans l’édition. Le bandeau « Ligne haute tension » n’affiche que ces champs. Une variation absente n’est pas affichée. Aucun cours n’est lu en direct. `speciale` vaut `true` pour une édition hors calendrier, comme celle du 1er décembre 2026.
 
 Un chiffre calculé reste marqué `ESTIMATION` dans le texte.
 

@@ -100,6 +100,12 @@ export function validateEdition(data, file) {
     if (typeof data.tsla.prix !== "number" || !data.tsla.dateCloture) {
       errors.push(`${file} : cours TSLA incomplet`);
     }
+    const src = data.tsla.source;
+    if (!src || !src.nom || !src.url || !src.date) {
+      errors.push(`${file} : source TSLA incomplète (nom, URL et date requis)`);
+    } else if (!/^https?:\/\//.test(src.url)) {
+      errors.push(`${file} : URL TSLA invalide (${src.url})`);
+    }
   }
   const strings = [];
   walkStrings(data, "", strings);

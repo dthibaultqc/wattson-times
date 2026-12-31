@@ -10,7 +10,12 @@
     "devise": "USD",
     "prix": 390.22,
     "variationPct": -1.82,
-    "dateCloture": "2026-11-13"
+    "dateCloture": "2026-11-13",
+    "source": {
+      "nom": "StockAnalysis, TSLA",
+      "url": "https://stockanalysis.com/stocks/tsla/history/",
+      "date": "2026-11-14"
+    }
   },
   "manchette": {
     "section": "À la une",

@@ -10,7 +10,12 @@
     "prix": 403.82,
     "devise": "USD",
     "variationPct": 1.0,
-    "dateCloture": "2026-11-02"
+    "dateCloture": "2026-11-02",
+    "source": {
+      "nom": "Yahoo Finance, TSLA",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-11-03"
+    }
   },
   "manchette": {
     "section": "Tesla et FSD",

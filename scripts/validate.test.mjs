@@ -50,6 +50,7 @@ fails((d) => { d.manchette.chapo = "Titre"; }, "chapô répète");
 fails((d) => { d.manchette.texte = ["; suite"]; }, "ponctuation");
 fails((d) => { d.manchette.titre = "Round Rock (rappel"; }, "parenthèse");
 fails((d) => { d.articles[0].titre = "Titre"; d.manchette.chapo = "Autre chapô."; }, "double");
+fails((d) => { d.tsla = { prix: 391.54, dateCloture: "2026-12-21" }; }, "source TSLA");
 
 const ok = validateEdition(base, "test.json");
 if (ok.length) {

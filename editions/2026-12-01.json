@@ -10,7 +10,12 @@
     "prix": 413.73,
     "devise": "USD",
     "variationPct": 3.43,
-    "dateCloture": "2026-11-30"
+    "dateCloture": "2026-11-30",
+    "source": {
+      "nom": "Yahoo Finance, historique TSLA, 1er déc., 11 h 03",
+      "url": "https://finance.yahoo.com/quote/TSLA/history/",
+      "date": "2026-12-01"
+    }
   },
   "manchette": {
     "section": "À la une",

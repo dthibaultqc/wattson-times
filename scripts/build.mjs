@@ -11,6 +11,11 @@ const CERT = {
   speculation: "Spéculation",
 };
 const MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const REGIONS = [
+  ["Canada", "canada", "CA"],
+  ["États-Unis", "usa", "US"],
+  ["International", "intl", "INT"],
+];
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -23,9 +28,11 @@ function money(n) {
   return n.toFixed(2).replace(".", ",") + " $ US";
 }
 function pct(n) {
-  if (n === null || n === undefined) return "";
   const sign = n > 0 ? "+" : n < 0 ? "−" : "";
   return `${sign}${Math.abs(n).toFixed(2).replace(".", ",")} %`;
+}
+function accentTitle(title) {
+  return esc(title).replace(/(\d+(?:,\d+)?\s*%)/, '<span class="volt-accent">$1</span>');
 }
 
 function loadEditions() {
@@ -34,7 +41,10 @@ function loadEditions() {
     .sort((a, b) => a.date.localeCompare(b.date));
 }
 
-function layout({ title, body, une = false }) {
+function layout({ title, body, une = false, edition = false }) {
+  const motion = edition
+    ? `<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion-ok")</script>`
+    : "";
   return `<!DOCTYPE html>
 <html lang="fr-CA">
 <head>
@@ -43,13 +53,14 @@ function layout({ title, body, une = false }) {
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(title)}</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${motion}
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<div class="sheet${une ? " une" : ""}">
-<nav class="nav"><a href="/">La une</a><a href="/archives">Archives</a><a href="/a-propos">À propos</a></nav>
+<div class="sheet${une ? " une" : ""}" id="sheet">
 ${body}
 </div>
+${edition ? `<script src="/une.js"></script>` : ""}
 </body>
 </html>`;
 }
@@ -62,70 +73,133 @@ function sources(list) {
 }
 function story(article, id) {
   const paras = (article.texte || []).map((p) => `<p>${esc(p)}</p>`).join("");
-  return `<article class="story" id="${esc(id)}">${stamp(article.certitude)}<h3>${esc(article.titre)}</h3>${article.chapo ? `<p><em>${esc(article.chapo)}</em></p>` : ""}${paras}${sources(article.sources)}</article>`;
+  const regions = (article.regions || []).map((r) => esc(r)).join(" · ");
+  return `<article class="story spark-target" id="${esc(id)}"><div class="story-kicker"><span>${esc(article.section)}</span>${stamp(article.certitude)}</div><h3>${esc(article.titre)}</h3>${article.chapo ? `<p class="chapo">${esc(article.chapo)}</p>` : ""}${paras}${regions ? `<p class="story-regions">${regions}</p>` : ""}${sources(article.sources)}</article>`;
 }
 function canadaBox(edition, cls) {
   const items = edition.auCanada.items.map((it) => `<li>${it.certitude ? stamp(it.certitude) + " " : ""}${esc(it.texte)}</li>`).join("");
-  return `<aside class="canada ${cls}"><h2>${esc(edition.auCanada.titre || "Au Canada")}</h2><p class="sub">${esc(edition.auCanada.sousTitre || "")}</p><ul>${items}</ul></aside>`;
+  return `<aside class="canada-box ${cls}"><div class="canada-head"><h2>${esc(edition.auCanada.titre || "Au Canada")}</h2><span class="canada-badge">Québec et Canada</span></div><p class="canada-sub">${esc(edition.auCanada.sousTitre || "")}</p><ul class="canada-list">${items}</ul></aside>`;
 }
 
-function packColumns(articles) {
-  const groups = [];
-  for (const article of articles) {
-    const last = groups[groups.length - 1];
-    if (!last || last.section !== article.section) groups.push({ section: article.section, articles: [article] });
-    else last.articles.push(article);
-  }
-  const cols = [[], [], []];
-  const weight = [0, 0, 0];
-  for (const group of groups) {
-    let i = 0;
-    if (weight[1] < weight[0]) i = 1;
-    if (weight[2] < weight[i]) i = 2;
-    cols[i].push(group);
-    weight[i] += group.articles.length;
-  }
-  return cols;
+function primaryRegion(article) {
+  const regions = article.regions || [];
+  if (regions.includes("Canada")) return "Canada";
+  if (regions.includes("États-Unis")) return "États-Unis";
+  return "International";
+}
+
+function topbar(editions, edition) {
+  const i = editions.findIndex((e) => e.date === edition.date);
+  const prev = editions[i - 1];
+  const next = editions[i + 1];
+  const prevLink = prev
+    ? `<a class="ed-arrow spark-target" href="/editions/${prev.date}">← n° ${prev.numero}</a>`
+    : `<span class="ed-arrow disabled" aria-disabled="true">←</span>`;
+  const nextLink = next
+    ? `<a class="ed-arrow spark-target" href="/editions/${next.date}">n° ${next.numero} →</a>`
+    : `<span class="ed-arrow disabled" aria-disabled="true">Dernière</span>`;
+  return `<nav class="topbar" aria-label="Navigation principale">
+    <div class="nav-links"><a href="/">La une</a><a href="/archives">Archives</a><a href="/a-propos">À propos</a></div>
+    <div class="edition-switcher" aria-label="Changer d'édition">
+      ${prevLink}
+      <span class="ed-current">Éd. n° ${edition.numero}</span>
+      ${nextLink}
+      <button class="replay-btn spark-target" type="button" id="replayBtn">Rejouer</button>
+    </div>
+  </nav>`;
 }
 
 function masthead(edition) {
-  const tsla = edition.tsla ? `<div class="tsla"><div>Bourse · TSLA</div><div class="px">${esc(money(edition.tsla.prix))}</div><div>${esc(pct(edition.tsla.variationPct))}</div><div>Clôture du ${esc(dateLong(edition.tsla.dateCloture))}</div></div>` : `<div></div>`;
   const special = edition.speciale ? " · Édition spéciale" : "";
-  return `<header>
+  return `<header class="masthead-wrap">
     <div class="ears">
-      <div>Veille sourcée<br>Tesla, xAI, SpaceX</div>
-      ${tsla}
-      <div class="right">Parution : mardi et vendredi, 6 h (heure de l'Est)</div>
+      <div class="ear-box"><strong>Veille sourcée</strong>Tesla, xAI, SpaceX</div>
+      <div class="watt-emblem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2L4 13.5h6.5L9.5 22 20 10.5h-6.5L13.5 2z"/></svg><span>Sous haute tension</span></div>
+      <div class="ear-box right"><strong>Parution</strong>Mardi et vendredi, 6 h (heure de l'Est)</div>
     </div>
-    <div class="mast-rule"></div>
     <h1 class="masthead">Le Wattson Times</h1>
     <p class="tagline">L’écosystème Musk, avec un regard canadien et québécois</p>
-    <p class="parution">Parution : mardi et vendredi, 6 h (heure de l'Est)</p>
-    <div class="folio">Musk Radar · Édition n° ${edition.numero}${special} · ${esc(dateLong(edition.date))} · Québec</div>
+    <div class="folio-bar">
+      <span class="edition-pill"><span class="live-dot" aria-hidden="true"></span> Musk Radar · Édition n° ${edition.numero}${special}</span>
+      <span>${esc(dateLong(edition.date))}</span>
+      <span>${esc(edition.lieu || "Québec")}</span>
+    </div>
   </header>`;
+}
+
+function tickerItems(edition) {
+  const t = edition.tsla;
+  if (!t) return [];
+  const items = [];
+  if (t.symbole) items.push(`<div class="hv-item"><span class="hv-sym">${esc(t.symbole)}</span></div>`);
+  if (typeof t.prix === "number" && t.dateCloture) {
+    items.push(`<div class="hv-item"><span class="hv-sym">Clôture</span><span class="hv-val">${esc(money(t.prix))}</span><span class="hv-delta muted">${esc(dateLong(t.dateCloture))}</span></div>`);
+  }
+  if (typeof t.variationPct === "number") {
+    const dir = t.variationPct > 0 ? "up" : t.variationPct < 0 ? "down" : "muted";
+    items.push(`<div class="hv-item"><span class="hv-sym">Variation</span><span class="hv-delta ${dir}">${esc(pct(t.variationPct))}</span></div>`);
+  }
+  if (t.source?.nom && t.source?.url && t.source?.date) {
+    items.push(`<div class="hv-item"><span class="hv-sym">Source</span><a class="hv-val" href="${esc(t.source.url)}" rel="noopener noreferrer">${esc(t.source.nom)}</a><span class="hv-delta muted">${esc(t.source.date)}</span></div>`);
+  }
+  return items;
+}
+
+function ticker(edition) {
+  const items = tickerItems(edition);
+  if (!items.length) return "";
+  const dup = items.map((item) => item.replace('class="hv-item"', 'class="hv-item hv-dup" aria-hidden="true"')).join("");
+  return `<section class="hv-band" aria-label="Ligne haute tension">
+    <div class="hv-label"><span class="bolt-icon" aria-hidden="true">⚡</span><span>Ligne haute tension</span></div>
+    <div class="hv-track-wrap" tabindex="0"><div class="hv-track">${items.join("")}${dup}</div></div>
+  </section>`;
 }
 
 function lead(edition) {
   const m = edition.manchette;
-  const paras = m.texte.map((p, i) => `<p class="${i === 0 && /^\p{L}/u.test(p) ? "drop lettrine" : ""}">${esc(p)}</p>`).join("");
-  const versions = edition.versions ? `<aside class="versions"><h3>${esc(edition.versions.titre)}</h3><table><thead><tr><th>Build</th><th>FSD</th><th>Sortie</th><th>TeslaFi</th></tr></thead><tbody>${edition.versions.lignes.map((r) => `<tr><td>${esc(r.build)}</td><td>${esc(r.fsd)}</td><td>${esc(r.sortie)}</td><td class="num">${esc(r.teslafi)}</td></tr>`).join("")}</tbody></table></aside>` : "";
-  return `<section class="lead" id="manchette">
-    <div class="kicker">${esc(m.section)}</div>
-    ${stamp(m.certitude)}
-    <h2>${esc(m.titre)}</h2>
-    <p class="deck">${esc(m.chapo)}</p>
-    <div class="lead-grid"><div><div class="lead-text">${paras}</div>${sources(m.sources)}</div>${versions}</div>
+  const paras = m.texte.map((p, i) => `<p class="${i === 0 && /^\p{L}/u.test(p) ? "dropcap" : ""}">${esc(p)}</p>`).join("");
+  const versions = edition.versions ? `<aside class="versions-box"><h3>${esc(edition.versions.titre)}</h3><table class="versions-table"><thead><tr><th>Build</th><th>FSD</th><th>Sortie</th><th class="num">TeslaFi</th></tr></thead><tbody>${edition.versions.lignes.map((r) => `<tr><td>${esc(r.build)}</td><td>${esc(r.fsd)}</td><td>${esc(r.sortie)}</td><td class="num">${esc(r.teslafi)}</td></tr>`).join("")}</tbody></table></aside>` : "";
+  return `<section class="lead-section" id="manchette">
+    <div class="lead-header">
+      <div class="kicker-row"><span class="kicker">${esc(m.section)}</span>${stamp(m.certitude)}</div>
+      <div class="arc-stage">
+        <svg class="arc-svg" viewBox="0 0 1100 110" preserveAspectRatio="none" aria-hidden="true">
+          <path class="arc-glow" d="M 8 56 L 96 42 L 152 68 L 244 26 L 312 72 L 420 30 L 492 64 L 610 22 L 690 70 L 798 34 L 876 66 L 984 28 L 1092 54 M 244 26 L 280 8 M 610 22 L 642 4 M 690 70 L 724 94"/>
+          <path class="arc-core" d="M 8 56 L 96 42 L 152 68 L 244 26 L 312 72 L 420 30 L 492 64 L 610 22 L 690 70 L 798 34 L 876 66 L 984 28 L 1092 54 M 244 26 L 280 8 M 610 22 L 642 4 M 690 70 L 724 94"/>
+          <path class="arc-white" d="M 8 56 L 96 42 L 152 68 L 244 26 L 312 72 L 420 30 L 492 64 L 610 22 L 690 70 L 798 34 L 876 66 L 984 28 L 1092 54"/>
+        </svg>
+        <h2 class="manchette">${accentTitle(m.titre)}</h2>
+      </div>
+      <p class="deck ink-reveal">${esc(m.chapo)}</p>
+    </div>
+    <div class="lead-grid">
+      <div class="ink-reveal"><div class="lead-copy">${paras}</div>${sources(m.sources)}</div>
+      <div class="lead-aside ink-reveal canada-desktop">${canadaBox(edition, "")}${versions}</div>
+    </div>
   </section>`;
 }
 
-function columns(edition) {
-  const cols = packColumns(edition.articles);
+function regions(edition) {
   const indexOf = new Map(edition.articles.map((a, i) => [a, i]));
-  return `<div class="cols">${cols.map((groups, idx) => {
-    const canada = idx === 2 ? canadaBox(edition, "canada-desktop") : "";
-    const html = groups.map((g) => `<div class="section">${esc(g.section)}</div>${g.articles.map((a) => story(a, `article-${indexOf.get(a)}`)).join("")}`).join("");
-    return `<div class="col">${canada}${html}</div>`;
-  }).join("")}</div>`;
+  const cols = REGIONS.map(([label, key, code]) => {
+    const articles = edition.articles.filter((a) => primaryRegion(a) === label);
+    const body = articles.length
+      ? articles.map((a) => story(a, `article-${indexOf.get(a)}`)).join("")
+      : `<p class="region-empty">Aucun article classé dans cette région pour cette édition.</p>`;
+    return `<div class="region-col" data-region-col="${key}"><div class="region-title"><span>${esc(label)}</span><span class="r-code">${code} / ${String(articles.length).padStart(2, "0")}</span></div>${body}</div>`;
+  }).join("");
+  return `<section class="regions" id="regions">
+    <div class="regions-header">
+      <div class="section-eyebrow">Couverture par région</div>
+      <div class="region-tabs" role="tablist" aria-label="Filtrer par région">
+        <button class="region-tab active" type="button" data-region="all" role="tab" aria-selected="true">Toutes</button>
+        <button class="region-tab" type="button" data-region="canada" role="tab" aria-selected="false">Canada</button>
+        <button class="region-tab" type="button" data-region="usa" role="tab" aria-selected="false">États-Unis</button>
+        <button class="region-tab" type="button" data-region="intl" role="tab" aria-selected="false">International</button>
+      </div>
+    </div>
+    <div class="regions-grid">${cols}</div>
+  </section>`;
 }
 
 function legend() {
@@ -133,37 +207,47 @@ function legend() {
   <footer class="colophon">Le Wattson Times · Musk Radar · les estimations sont marquées ESTIMATION.</footer>`;
 }
 
-function kiosque(editions) {
-  const cards = [...editions].reverse().map((ed) => `<a class="mini" href="/editions/${ed.date}">
+function kiosque(editions, current) {
+  const cards = [...editions].reverse().map((ed) => `<a class="mini spark-target${ed.date === current.date ? " current" : ""}" href="${ed.date === current.date ? "/" : `/editions/${ed.date}`}">
+    ${ed.date === current.date ? `<span class="mini-badge">Édition en cours</span>` : ""}
     <div class="m-title">Le Wattson Times</div>
     <div class="m-folio">Musk Radar · n° ${ed.numero}<br>${esc(dateLong(ed.date))}</div>
     <p class="m-hed">${esc(ed.titreCourt || ed.manchette.titre)}</p>
   </a>`).join("");
-  return `<section class="kiosque"><h2>Le kiosque</h2>
-    <div class="kiosque-bar"><button type="button" data-kiosque-prev aria-label="Éditions précédentes">←</button><button type="button" data-kiosque-next aria-label="Éditions suivantes">→</button></div>
-    <div class="rail" data-kiosque>${cards}</div></section>
-    <script src="/kiosque.js"></script>`;
+  return `<section class="kiosque" id="kiosque"><h2>Le kiosque</h2>
+    <div class="kiosque-bar"><button type="button" class="spark-target" data-kiosque-prev aria-label="Édition précédente du kiosque">Préc.</button><button type="button" class="spark-target" data-kiosque-next aria-label="Édition suivante du kiosque">Suiv.</button></div>
+    <div class="rail" data-kiosque>${cards}</div></section>`;
 }
 
 function pager(editions, edition) {
   const i = editions.findIndex((e) => e.date === edition.date);
   const prev = editions[i - 1];
   const next = editions[i + 1];
-  return `<nav class="pager">${prev ? `<a href="/editions/${prev.date}">← Édition précédente</a>` : "<span></span>"}${next ? `<a href="/editions/${next.date}">Édition suivante →</a>` : "<span></span>"}</nav>`;
+  return `<nav class="pager">
+    ${prev ? `<a class="spark-target" href="/editions/${prev.date}"><span>Édition précédente</span><strong>n° ${prev.numero} · ${esc(dateLong(prev.date))}</strong></a>` : "<span></span>"}
+    ${next ? `<a class="spark-target" href="/editions/${next.date}"><span>Édition suivante</span><strong>n° ${next.numero} · ${esc(dateLong(next.date))}</strong></a>` : `<a class="spark-target" href="/"><span>La une</span><strong>Édition n° ${editions.at(-1).numero}</strong></a>`}
+  </nav>`;
 }
 
 function editionPage(editions, edition, { home = false } = {}) {
-  const body = `${masthead(edition)}
+  const body = `${topbar(editions, edition)}
+    ${masthead(edition)}
+    ${ticker(edition)}
     ${lead(edition)}
     ${canadaBox(edition, "canada-mobile")}
-    ${home ? kiosque(editions) : ""}
-    ${columns(edition)}
-    ${home ? "" : pager(editions, edition)}
+    <div class="fold-line" aria-hidden="true"><span class="fold-label">Pli de la une</span></div>
+    ${regions(edition)}
+    ${home ? kiosque(editions, edition) : ""}
+    ${pager(editions, edition)}
     ${legend()}`;
   const title = home
     ? `Le Wattson Times — Musk Radar, ${dateLong(edition.date)}`
     : `Musk Radar · Édition n° ${edition.numero} · ${dateLong(edition.date)}`;
-  return layout({ title, body, une: home });
+  return layout({ title, body, une: home, edition: true });
+}
+
+function simpleNav() {
+  return `<nav class="topbar" aria-label="Navigation principale"><div class="nav-links"><a href="/">La une</a><a href="/archives">Archives</a><a href="/a-propos">À propos</a></div></nav>`;
 }
 
 function archivesPage(editions) {
@@ -187,7 +271,13 @@ function archivesPage(editions) {
     ed.articles.forEach((a, i) => push(a, `article-${i}`));
   }
   const sections = [...new Set(index.map((i) => i.section))].sort();
-  const body = `<header>${masthead({ numero: editions.at(-1).numero, date: editions.at(-1).date, tsla: null, speciale: false }).replace(/<div class="folio">[\s\S]*<\/div>/, "")}</header>
+  const latest = editions.at(-1);
+  const body = `${simpleNav()}
+  <header class="masthead-wrap">
+    <h1 class="masthead">Le Wattson Times</h1>
+    <p class="tagline">L’écosystème Musk, avec un regard canadien et québécois</p>
+    <div class="folio-bar"><span>Musk Radar · Édition n° ${latest.numero}</span><span>${esc(dateLong(latest.date))}</span><span>Québec</span></div>
+  </header>
   <main class="prose" style="max-width:none">
     <h2>Archives</h2>
     <p>Recherche plein texte dans toutes les éditions. Les filtres Canada et États-Unis suivent la région de chaque article.</p>
@@ -206,7 +296,8 @@ function archivesPage(editions) {
 }
 
 function aboutPage() {
-  const body = `<header>
+  const body = `${simpleNav()}
+  <header class="masthead-wrap">
     <h1 class="masthead">Le Wattson Times</h1>
     <p class="tagline">Veille de l’écosystème Musk, avec un regard canadien et québécois</p>
     <p class="parution">Parution : mardi et vendredi, 6 h (heure de l'Est)</p>
@@ -223,6 +314,8 @@ function aboutPage() {
     <p>Chaque article cite ses sources, avec le nom, le lien et la date. Une source sans date dans le Radar porte la date de l’édition, soit le jour où elle a été consultée.</p>
     <h2>Estimations</h2>
     <p>Un chiffre calculé, et non publié tel quel par la source, est marqué ESTIMATION dans le texte.</p>
+    <h2>Ligne haute tension</h2>
+    <p>Le bandeau reprend uniquement le cours TSLA enregistré dans l’édition affichée, avec sa date de clôture et sa source. Il n’interroge aucune API boursière.</p>
   </main>`;
   return layout({ title: "À propos — Le Wattson Times", body });
 }
@@ -249,17 +342,11 @@ copyDir(path.join(ROOT, "fonts"), path.join(DIST, "fonts"));
 copyDir(path.join(ROOT, "public"), DIST);
 fs.copyFileSync(path.join(ROOT, "src/site.css"), path.join(DIST, "site.css"));
 fs.copyFileSync(path.join(ROOT, "src/archives.js"), path.join(DIST, "archives.js"));
-fs.copyFileSync(path.join(ROOT, "src/kiosque.js"), path.join(DIST, "kiosque.js"));
+fs.copyFileSync(path.join(ROOT, "src/une.js"), path.join(DIST, "une.js"));
 
 const latest = editions.at(-1);
 write(path.join(DIST, "index.html"), editionPage(editions, latest, { home: true }));
-for (const ed of editions) {
-  // Ancres stables pour les archives.
-  const html = editionPage(editions, ed, { home: false })
-    .replace('class="lead"', 'class="lead" id="manchette"')
-    .replace(/<article class="story" id="[^"]*"/g, (m, offset, full) => m);
-  write(path.join(DIST, "editions", `${ed.date}.html`), editionPage(editions, ed));
-}
+for (const ed of editions) write(path.join(DIST, "editions", `${ed.date}.html`), editionPage(editions, ed));
 write(path.join(DIST, "archives", "index.html"), archivesPage(editions));
 write(path.join(DIST, "a-propos", "index.html"), aboutPage());
 console.log(`Site généré : ${editions.length} éditions.`);
