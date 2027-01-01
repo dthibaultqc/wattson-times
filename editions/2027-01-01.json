@@ -1,0 +1,865 @@
+{
+  "numero": 15,
+  "date": "2027-01-01",
+  "speciale": false,
+  "nom": "Musk Radar",
+  "lieu": "Québec",
+  "periode": "du mercredi 30 déc. 2026, ~21 h 30, au vendredi 1er janv. 2027, ~16 h 15 (HNE, heure de Toronto).",
+  "tsla": {
+    "symbole": "TSLA",
+    "devise": "USD",
+    "prix": 389.99,
+    "variationPct": 0.63,
+    "dateCloture": "2026-12-31",
+    "source": {
+      "nom": "StockAnalysis — historique TSLA, clôture du 31 déc. 2026",
+      "url": "https://stockanalysis.com/stocks/tsla/history/",
+      "date": "2027-01-01"
+    }
+  },
+  "manchette": {
+    "section": "Tesla et FSD",
+    "titre": "FSD v15.2.1 atteint 6,5 % de la flotte TeslaFi ; des propriétaires rapportent l'option de recharge à domicile",
+    "chapo": "La 2026.44.25.16 passe de 0 % à 6,5 % de la flotte suivie par TeslaFi depuis le 30 décembre, avec une 4e vague signalée dans la nuit du 31 décembre.",
+    "texte": [
+      "La FSD (Supervised) v15.2.1, livrée dans la mise à jour 2026.44.25.16, a poursuivi son déploiement auprès des testeurs Early Access HW4 (AI4) aux États-Unis et au Canada. Selon Not a Tesla App, à partir des données TeslaFi, la .16 est à 6,5 % de la flotte au 1er janvier, contre 0 % dans l'édition du 30 décembre, avec 80 installations dans la journée. Teslascope compte 352 installations, toutes sur HW4, dont 130 le 31 décembre et 222 le 1er janvier, et 76 véhicules en attente. Répartition par modèle sur Teslascope : Model Y 39,8 %, Cybertruck 28,7 %, Model 3 12,5 %, Model X 11,4 %, Model S 7,7 %. Parmi les installations, 77,3 % venaient de la v15.2 (2026.44.25.15) et 18,5 % de la v15.1.6 (2026.44.25.12). Le compte @NowRollingOut a signalé une 2e vague le 31 décembre vers 0 h 08 HNE, une 3e vers 5 h 58 HNE et une 4e le 31 décembre vers 19 h 18 HNE.",
+      "Les notes de version de la v15.2.1 reprennent celles de la v15.2, y compris la ligne « Added Home Garage to Arrival Options », déjà présente depuis la v15.1.1. Le responsable de l'ingénierie FSD, Phil Duan, avait confirmé le 30 décembre qu'une option de recharge à domicile arriverait, pour que la voiture se stationne alignée sur le chargeur. Des propriétaires rapportent sur X avoir essayé en v15.2.1 une option de stationnement au chargeur qui recule dans l'entrée, attend l'ouverture de la porte de garage, puis recule dans le garage ; d'autres disent ne pas encore voir l'option. Ces témoignages ne sont pas confirmés par Tesla. TeslaNewswire indique que les améliorations de vitesse, surtout sur le Model Y L, et de stationnement ne sont pas décrites dans les notes.",
+      "Au Canada, Teslascope indiquait au début du déploiement que 12,5 % des véhicules en attente de la .16 étaient canadiens, sur un échantillon de 8 véhicules. Au 1er janvier, 98,01 % des installations de la .16 dont le pays est connu sont américaines et 1,70 % sont dans d'autres pays, sans ventilation canadienne publiée. Pour la v15.2 (2026.44.25.15), Teslascope compte 643 installations, dont 24 le 31 décembre et 3 le 1er janvier, et 17 véhicules en attente, dont 11,8 % au Canada."
+    ],
+    "certitude": "fait_confirme",
+    "regions": [
+      "Canada",
+      "États-Unis"
+    ],
+    "sources": [
+      {
+        "nom": "Not a Tesla App — versions logicielles, 1er janv. 2027",
+        "url": "https://www.notateslaapp.com/software-updates/",
+        "date": "2027-01-01"
+      },
+      {
+        "nom": "Not a Tesla App — notes de version 2026.44.25.16",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+        "date": "2027-01-01"
+      },
+      {
+        "nom": "Teslascope — 2026.44.25.16",
+        "url": "https://teslascope.com/software/2026.44.25.16",
+        "date": "2027-01-01"
+      },
+      {
+        "nom": "Teslascope — 2026.44.25.15",
+        "url": "https://teslascope.com/software/2026.44.25.15",
+        "date": "2027-01-01"
+      },
+      {
+        "nom": "FSD News — FSD 15.2.1 starts rolling out on 2026.44.25.16, 30 déc. 2026",
+        "url": "https://www.fsdupdate.com/fsd-news/fsd-15-2-1-software-2026-44-25-16",
+        "date": "2026-12-30"
+      },
+      {
+        "nom": "@NowRollingOut — 4e vague de la v15.2.1, 31 déc. 2026",
+        "url": "https://x.com/NowRollingOut/status/2138791866246017331",
+        "date": "2026-12-31"
+      },
+      {
+        "nom": "Not a Tesla App — Tesla FSD V15.2.1 to Add Home Charger Parking Option, 30 déc. 2026",
+        "url": "https://www.notateslaapp.com/news/5277/tesla-fsd-v1521-will-include-a-new-home-charger-option-that-will-back-your-vehicle-in",
+        "date": "2026-12-30"
+      },
+      {
+        "nom": "@TeslaNewswire — 3e lot de la v15.2.1, 1er janv. 2027",
+        "url": "https://x.com/TeslaNewswire/status/2138921362005672005",
+        "date": "2027-01-01"
+      },
+      {
+        "nom": "@The505PhD — essai de l'option de stationnement au chargeur, 1er janv. 2027",
+        "url": "https://x.com/The505PhD/status/2139087784979931542",
+        "date": "2027-01-01"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "section": "Tesla et FSD",
+      "titre": "Ashok Elluswamy confirme que la FSD pourra bientôt klaxonner d'elle-même",
+      "chapo": "Le responsable de l'IA de Tesla répond « Coming soon » à une suggestion d'ajouter un klaxon automatique, deux ans après avoir dit que Tesla y travaillait.",
+      "texte": [
+        "Le 31 décembre, en réponse à Blake Scholl, chef de la direction de Boom Supersonic, qui suggérait sur X que la FSD ajoute un klaxon automatique (« auto-honk »), Ashok Elluswamy a répondu « Coming soon. ». Il n'a donné ni date ni numéro de version. Selon Not a Tesla App, il avait déjà dit fin 2024 que la FSD finirait par pouvoir klaxonner, au moment où Tesla commençait à recueillir de l'audio pour détecter les sirènes. Le klaxon serait le premier moyen pour la FSD de communiquer avec les autres conducteurs et les piétons."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App — Tesla FSD Will Soon Honk at Other Drivers and Pedestrians, 1er janv. 2027",
+          "url": "https://www.notateslaapp.com/news/5284/tesla-fsd-will-soon-honk-at-other-drivers-and-pedestrians",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Drive Tesla — Tesla AI chief says auto-honk is coming soon to Full Self-Driving, 31 déc. 2026",
+          "url": "https://driveteslacanada.ca/news/tesla-fsd-auto-honk/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Branche des Fêtes : la 2026.44.25.4 atteint 45,6 % de la flotte TeslaFi",
+      "chapo": "La version majoritaire gagne 1,2 point depuis le 30 décembre, tandis que la v15.2 recule à 6,4 % à mesure que des voitures passent à la v15.2.1.",
+      "texte": [
+        "Selon Not a Tesla App, à partir des données TeslaFi, la 2026.44.25.4 est à 45,6 % de la flotte au 1er janvier, contre 44,4 % le 30 décembre. La 2026.44.25.2 est à 11,1 %. La 2026.44.25.15 (FSD v15.2) est descendue à 6,4 %, avec 153 installations de moins dans la journée, et la 2026.44.25.12 (FSD v15.1.6) à 3,5 %. En Europe, la 2026.45.100.1 (FSD v14.3.13) atteint 3,5 %. Une nouvelle version, la 2026.46.25.4 (FSD 14.3.13, Amérique du Sud), est apparue le 31 décembre ; TeslaFi l'a détectée sur un Model 3 Highland Performance à Santiago, au Chili. Dirty Tesla relève que Tesla a publié 31 versions distinctes de la FSD en Amérique du Nord en 2026, dont neuf en décembre."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App — versions logicielles, 1er janv. 2027",
+          "url": "https://www.notateslaapp.com/software-updates/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaFi — 2026.46.25.4 au Chili, 31 déc. 2026",
+          "url": "https://x.com/teslafi/status/2138860775649288589",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "@DirtyTesLa — 31 versions FSD en Amérique du Nord en 2026, 1er janv. 2027",
+          "url": "https://x.com/DirtyTesLa/status/2138871810821116068",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Tesla et FSD",
+      "titre": "Corée du Sud : peines proposées allant jusqu'à 10 ans de prison pour les cyberattaques contre des véhicules",
+      "chapo": "Après la répression contre l'activation non autorisée de la FSD, le ministère des Transports propose de durcir les lois sur la cybersécurité des véhicules.",
+      "texte": [
+        "Selon Drive Tesla, la Corée du Sud a déposé à l'Assemblée nationale, les 29 et 30 décembre, des modifications proposées à ses lois sur la cybersécurité des véhicules. D'après le ministère du Territoire, des Infrastructures et des Transports, toute personne, y compris le propriétaire, qui mène une cyberattaque sans motif légitime pourrait encourir jusqu'à 10 ans de prison ou une amende de 100 millions de wons (108 600 $ CA selon Drive Tesla). La loi actuelle punit déjà les modifications logicielles non autorisées qui touchent la sécurité, jusqu'à deux ans de prison ou 20 millions de wons. En octobre, la police de Séoul avait renvoyé 80 propriétaires de Tesla devant les procureurs pour avoir activé la FSD avec des appareils non autorisés."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla — South Korea Proposes Tougher Penalties Following Tesla FSD Crackdown, 1er janv. 2027",
+          "url": "https://driveteslacanada.ca/news/south-korea-vehicle-hacking-penalties/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Electrek — Korean police book 80 Tesla drivers over illegal FSD unlock devices, 27 oct. 2026",
+          "url": "https://electrek.co/2026/10/27/tesla-fsd-south-korea-police-80-illegal-unlock-devices/",
+          "date": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "Des Robotaxi et des Cybercab s'immobilisent dans trois villes le soir du Nouvel An",
+      "chapo": "Des passagers à Austin, Miami et Fort Worth ont filmé des véhicules arrêtés, parfois feux de détresse allumés ; Tesla n'avait pas commenté au matin du 1er janvier.",
+      "texte": [
+        "Le soir du 31 décembre, des passagers et des témoins à Austin, Miami et Fort Worth ont publié des photos et des vidéos de Robotaxi Tesla immobiles dans la rue, dont plusieurs Cybercab sans volant ni pédales. À Fort Worth, un passager sortant d'un concert à l'Ariat Arena a rapporté six Robotaxi, surtout des Model Y, qui bloquaient les deux voies ; la police serait arrivée peu avant 22 h HNE et une personne qui semblait être un employé de Tesla aurait ensuite déplacé certains véhicules. À Austin, un passager a dit que des Cybercab « ne bougeaient pas » sur Rainey Street. À Miami, un passager a signalé au moins cinq Cybercab arrêtés après leur course. La cause n'est pas confirmée : certains utilisateurs ont parlé d'une panne de réseau, tandis que l'application indiquait à un passager d'Austin une demande plus forte que d'habitude. Selon EVXL, ni Tesla ni la police des trois villes n'avaient commenté au début du 1er janvier."
+      ],
+      "certitude": "rumeur_non_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "EVXL — Tesla Robotaxi Riders Report Cars Stopped in 3 Cities New Year's Eve, 1er janv. 2027",
+          "url": "https://evxl.co/2027/01/01/tesla-robotaxi-cybercabs-stopped-streets-new-years-eve-austin-miami-fort-worth/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Tesla News Wire — Tesla Robotaxis Stop in Streets Across 3 Cities on New Year's Eve, 1er janv. 2027",
+          "url": "https://teslanewswire.com/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "CybercabTrackr — Riders report stopped Cybercabs in Austin and Miami on New Year's Eve",
+          "url": "https://cybercabtrackr.com/news/riders-report-stopped-cybercabs-austin-miami-new-years-eve/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Robotaxi et Cybercab",
+      "titre": "La flotte Robotaxi dépasse 21 millions de milles autonomes et 3 081 véhicules enregistrés au Texas",
+      "chapo": "Le compteur de Tesla a été mis à jour pour tenir compte d'une flotte plus grande, qui parcourt maintenant environ 423 000 milles par jour.",
+      "texte": [
+        "Le 1er janvier, Sawyer Merritt a rapporté que Tesla avait mis à jour son compteur de milles Robotaxi pour tenir compte d'une flotte plus grande : la flotte parcourt en moyenne 423 000 milles par jour, soit 11 % de plus que les 380 000 précédents, et a franchi près de 21,3 millions de milles. TeslaNewswire avait signalé plus tôt dans la journée le cap des 21 millions de milles (33,8 millions de km). Le 31 décembre vers 20 h 35 HNE, Sawyer Merritt a aussi rapporté l'enregistrement de 219 Cybercab supplémentaires au Texas, portant la flotte Robotaxi enregistrée dans l'État à 3 081 véhicules, dont 76 % de Cybercab. Le bilan 2026 de Tesla indique plus de 1 200 Cybercab enregistrés à Austin seulement, et un service Robotaxi dans 8 villes."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@SawyerMerritt — compteur Robotaxi, près de 21,3 millions de milles, 1er janv. 2027",
+          "url": "https://x.com/SawyerMerritt/status/2139070849420517803",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — 21 millions de milles autonomes, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2138993458920526205",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@SawyerMerritt — 3 081 Robotaxi enregistrés au Texas, 31 déc. 2026",
+          "url": "https://x.com/SawyerMerritt/status/2138811346380898393",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "@Tesla — This was our 2026, 31 déc. 2026",
+          "url": "https://x.com/Tesla/status/2138741568387600579",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Livraisons du T4 2026 : publication attendue le samedi 2 janvier, consensus à 481 871 véhicules",
+      "chapo": "Il faudrait 483 901 livraisons au trimestre pour que 2026 dépasse le record annuel de 2023 ; ce sera aussi le premier rapport incluant le Cybercab.",
+      "texte": [
+        "Au 1er janvier, les chiffres de production et de livraisons du quatrième trimestre 2026 n'étaient pas encore publiés. Not a Tesla App et Sawyer Merritt indiquent une publication le samedi 2 janvier. Le consensus compilé par Tesla auprès de 28 analystes prévoit 481 871 livraisons au T4, dont 475 961 Model 3 et Model Y et 8 174 autres modèles, contre 486 532 au T3 et 418 227 au T4 2025. Pour l'année, le consensus est de 1 805 986 livraisons, juste sous le record de 2023 (1 808 581), qui serait battu avec au moins 483 901 livraisons au trimestre. Le stockage d'énergie est attendu à 16,8 GWh. Selon Not a Tesla App, ce sera le premier rapport de livraisons à inclure le Cybercab, dans la catégorie des autres modèles."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Not a Tesla App — Tesla Q4 2026 Deliveries: What to Expect on Jan. 2, 31 déc. 2026",
+          "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "@SawyerMerritt — résultats du T4 attendus le 2 janvier, 1er janv. 2027",
+          "url": "https://x.com/SawyerMerritt/status/2139046744919069176",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — consensus du T4 2026, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2139051330475855978",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Tesla publie son bilan 2026 : plus de 1,7 million d'abonnés payants à la FSD et 20 millions de milles Robotaxi",
+      "chapo": "Le récapitulatif mois par mois rappelle le 10 millionième véhicule, la fin des Model S et Model X et la première livraison d'un Cybercab à un particulier.",
+      "texte": [
+        "Le 31 décembre, Tesla a publié sur X « This was our 2026 ». Parmi les jalons : les premières courses Robotaxi sans superviseur à Austin en janvier, le premier Cybercab de série à Giga Texas en février, l'annonce de Terafab avec SpaceXAI en mars, la fin de production des Model S et Model X à Fremont en mai, le 10 millionième véhicule en juillet, le début de production du Megapack 3 au Texas en août, la FSD v15 en novembre et, en décembre, la première livraison d'un Cybercab à un particulier. Pour décembre, Tesla indique plus de 1,7 million d'abonnés payants à la FSD, un lancement dans huit pays dont l'Allemagne, la Suède et l'Arabie saoudite, un vote d'approbation à l'échelle de l'UE, une autorisation pour certaines versions en Chine, 20 millions de milles sans superviseur pour la flotte Robotaxi et un service dans 8 villes. Le bilan ne donne pas les livraisons de l'année."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@Tesla — This was our 2026, 31 déc. 2026",
+          "url": "https://x.com/Tesla/status/2138741568387600579",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Tesla North — Tesla Had a Wild 2026. Here's Every Big Moment, Month by Month, 31 déc. 2026",
+          "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Records de ventes en France et aux Pays-Bas, repli en Norvège",
+      "chapo": "Tesla signe sa meilleure année en France, le Model Y est la voiture la plus vendue aux Pays-Bas, et la Norvège reste fidèle à Tesla malgré une baisse.",
+      "texte": [
+        "Selon TeslaNewswire, Tesla aurait immatriculé environ 70 600 véhicules en France en 2026 (+177 % sur un an), un record, avec environ 13 750 immatriculations en décembre (+608 %). Sawyer Merritt précise que le Model Y a été la voiture la plus vendue en France en décembre, toutes motorisations confondues. Aux Pays-Bas, le Model Y a été la voiture la plus vendue de 2026 avec 11 677 immatriculations (+8,2 %). En Norvège, Tesla reste la marque la plus vendue avec 30 572 immatriculations, en baisse de 10,8 %, selon Tesla North. TeslaNewswire rapporte aussi une hausse de 75,2 % des immatriculations en Suède, à 12 734, et un Model Y première voiture de Colombie en 2026 avec 18 202 immatriculations. En Thaïlande, les prix des Model 3 et Model Y ont augmenté d'environ 45 % le 1er janvier, et la Corée du Sud a aussi relevé certains prix, selon Drive Tesla."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaNewswire — meilleure année de Tesla en France, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2138926956955807976",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@SawyerMerritt — Model Y no 1 en France en décembre, 1er janv. 2027",
+          "url": "https://x.com/SawyerMerritt/status/2139022399509008493",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — Model Y no 1 aux Pays-Bas en 2026, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2138999831607591376",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Tesla North — Tesla Won Norway Again in 2026, but Toyota Is Closing In Fast, 1er janv. 2027",
+          "url": "https://teslanorth.com/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Drive Tesla — archives des nouvelles, 1er janv. 2027",
+          "url": "https://driveteslacanada.ca/news/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Véhicules et production",
+      "titre": "Tesla offre un ensemble piste à 4 950 $ US pour le Model 3 Performance",
+      "chapo": "L'ensemble comprend un deuxième jeu de jantes Warp de 20 pouces chaussées de Pirelli P Zero Trofeo RS, avec un délai de deux à trois mois.",
+      "texte": [
+        "Le 31 décembre, Not a Tesla App a rapporté qu'un ensemble jantes et pneus pour la piste est offert dans la boutique Tesla aux États-Unis à 4 950 $ US, pour les Model 3 Performance 2024 et plus récents. Il comprend un deuxième jeu de jantes Warp de 20 pouces, des pneus Pirelli P Zero Trofeo RS et des capteurs de pression, avec un délai de deux à trois mois. Aucune disponibilité canadienne ni prix en dollars canadiens n'ont été trouvés."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "@NotATeslaApp — Tesla Launches New Track Package for Model 3 Performance, 31 déc. 2026",
+          "url": "https://x.com/NotATeslaApp/status/2138768988163523007",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "EVXL — Tesla Model 3 Performance Gets a $4,950 Pirelli Track Wheel Package, 31 déc. 2026",
+          "url": "https://evxl.co/2026/12/31/tesla-model-3-performance-track-package-4950-pirelli-trofeo-rs/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Deux nouveaux Superchargeurs de 8 bornes ouvrent en Ontario, à Windsor et à Kingston",
+      "chapo": "Windsor a ouvert sa deuxième station le 30 décembre et Kingston sa station de la rue Princess le 31 décembre, toutes deux avec des bornes allant jusqu'à 325 kW.",
+      "texte": [
+        "@TeslaCharging a annoncé le 30 décembre vers 21 h 48 HNE le Superchargeur de Windsor, en Ontario (Howard Avenue, 8 bornes), puis le 31 décembre vers 22 h 04 HNE celui de Kingston (rue Princess, 8 bornes). Selon Drive Tesla, la station de Windsor se trouve au Devonshire Mall, au 3100, avenue Howard, avec 8 bornes V4 allant jusqu'à 325 kW ; la recharge y coûte 0,34 $/kWh de 22 h à 10 h et 0,50 $/kWh de 10 h à 22 h. Celle de Kingston est au Cataraqui Woods Square, au 2810, rue Princess, avec 8 bornes allant jusqu'à 325 kW, ouvertes aux Tesla et aux autres VÉ ; le tarif de base est de 0,40 $/kWh pour les Tesla et de 0,55 $/kWh pour les autres marques. Avec Orangeville le 29 décembre, cela fait trois ouvertures en Ontario en trois jours. Drive Tesla indique que des stations restent en construction à Guelph, Richmond Hill, Madoc et London, et que Port Hope passe de 8 à 16 bornes."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaCharging — Windsor, ON, Howard Avenue (8 stalls), 30 déc. 2026",
+          "url": "https://x.com/TeslaCharging/status/2138829737774747872",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "@TeslaCharging — Kingston, ON, Princess Street (8 stalls), 31 déc. 2026",
+          "url": "https://x.com/TeslaCharging/status/2138833589903270353",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Drive Tesla — Tesla Opens Another Supercharger in Windsor, 31 déc. 2026",
+          "url": "https://driveteslacanada.ca/news/windsor-devonshire-supercharger/",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Drive Tesla — Tesla Opens New Supercharger in Kingston, 1er janv. 2027",
+          "url": "https://driveteslacanada.ca/news/kingston-princess-street-supercharger/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Superchargeurs au T4 2026 : 2,4 TWh livrés, en hausse de 26 % sur un an",
+      "chapo": "Tesla fait état d'une croissance de 14 % du réseau et de 27 % des sessions de recharge, avec environ 9 à 10 sessions par borne par jour.",
+      "texte": [
+        "Le 1er janvier, l'équipe Tesla Charging a publié ses chiffres du quatrième trimestre : le réseau a crû de 14 % sur un an, l'énergie livrée de 26 % et les sessions trimestrielles de 27 %, selon TeslaNewswire. Le graphique mis à jour indique 2,4 TWh livrés au T4 2026 et 31,3 TWh depuis le début. Sawyer Merritt rapporte une moyenne de 739 000 sessions de recharge par jour pour l'ensemble du parc Tesla au T4 (+27 %). Tesla Charging indique aussi que l'utilisation atteint de nouveaux sommets, avec environ 9 à 10 sessions par borne par jour, alors que la part de conducteurs en attente est à son plus bas, autour de 0,3 à 0,4 %. En Europe, la France a dépassé l'Allemagne pour devenir le plus grand marché Superchargeur en nombre de bornes, avec 4 251 bornes contre 4 057."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@TeslaNewswire — chiffres Superchargeur du T4 2026, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2139102366599381420",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — 2,4 TWh au T4, 31,3 TWh au total, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2139105633542734335",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — utilisation et files d'attente, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2139103333180727454",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@SawyerMerritt — 739 000 sessions par jour au T4, 1er janv. 2027",
+          "url": "https://x.com/SawyerMerritt/status/2139089420213215466",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaCharging — Christmas travel: busier stalls with fewer waiters, 1er janv. 2027",
+          "url": "https://x.com/TeslaCharging/status/2139090833450139677",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — la France dépasse l'Allemagne en bornes, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2138904306560733189",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Recharge et énergie",
+      "titre": "Tesla signe en Allemagne son plus gros contrat d'achat d'énergie pour Autobidder",
+      "chapo": "L'équipe Autobidder EMEA obtient aussi un mandat pour agir comme pupitre de négociation d'énergie en Allemagne et aux Pays-Bas.",
+      "texte": [
+        "Selon Drive Tesla, Swagath Bhat, membre de l'équipe Autobidder Europe, Moyen-Orient et Afrique de Tesla, a annoncé sur LinkedIn le 31 décembre un contrat d'achat d'énergie record pour l'équipe en Allemagne, mesuré en mégawatts-années, et a dit croire qu'il pourrait être le plus gros du genre en Europe, tous acheteurs confondus. L'équipe a aussi obtenu un mandat officiel pour entrer en Allemagne et aux Pays-Bas comme pupitre de négociation d'énergie. Autobidder est la plateforme de Tesla qui négocie automatiquement l'électricité sur les marchés de gros pour les exploitants de stockage."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla — Tesla Signs Record Autobidder Energy Offtake Agreement in Germany, 1er janv. 2027",
+          "url": "https://driveteslacanada.ca/energy/tesla-autobidder-germany/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Canada",
+      "titre": "Ottawa publie le règlement final qui abroge la norme fédérale de vente de véhicules zéro émission",
+      "chapo": "Le règlement, en vigueur depuis son enregistrement le 11 décembre, est paru dans la Gazette du Canada du 30 décembre.",
+      "texte": [
+        "Le gouvernement fédéral a publié le règlement final abrogeant la Norme sur la disponibilité des véhicules électriques, qui obligeait les constructeurs à vendre une part croissante de véhicules zéro émission : 20 % des ventes pour l'année modèle 2026, 60 % en 2030 et 100 % en 2035. Selon Drive Tesla, le règlement a été publié le 30 décembre dans la Gazette du Canada, Partie II (DORS/2026-273), mais l'abrogation est en vigueur depuis l'enregistrement du 11 décembre 2026. Le gouvernement estime que l'abrogation seule entraînera 335 mégatonnes de réductions d'émissions non réalisées entre 2026 et 2050, pour un coût net de 78,6 milliards de dollars pour la société. Ottawa entend remplacer la norme par des normes d'émissions neutres sur le plan technologique, visant 75 % de ventes de VÉ en 2035 et 90 % en 2040."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla — Canada officially ends EV sales mandate with publication of final regulations, 31 déc. 2026",
+          "url": "https://driveteslacanada.ca/news/canada-ev-mandate-repeal-final/",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Gazette du Canada, Partie II — DORS/2026-273, 30 déc. 2026",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/sor-dors273-eng.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Tesla News Wire — Canada Officially Ends Federal EV Sales Mandate in Final Rules, 31 déc. 2026",
+          "url": "https://teslanewswire.com/articles/canada-officially-ends-federal-ev-sales-mandate-final-regulations-dec-31-2026",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Canada",
+      "titre": "Washington porte de 25 % à 35 % les droits sur les voitures particulières importées du Canada",
+      "chapo": "Les pièces automobiles essentielles canadiennes seront aussi taxées à 35 % ; pour les produits conformes à l'ACEUM, le droit ne vise que la teneur non américaine.",
+      "texte": [
+        "Le 31 décembre, la Maison-Blanche a annoncé que le président Donald Trump avait signé une proclamation faisant passer de 25 % à 35 % les droits sur les voitures particulières canadiennes importées aux États-Unis, et fixant à 35 % ceux sur les pièces automobiles essentielles canadiennes. Pour les véhicules et pièces admissibles au traitement préférentiel de l'Accord Canada–États-Unis–Mexique, le droit ne s'applique qu'à la valeur de la teneur non américaine. Les droits entreront en vigueur dans la semaine suivant la publication d'un avis du département du Commerce au Federal Register. La Maison-Blanche présente la mesure comme une réponse aux droits de rétorsion du Canada. Aucune réaction officielle canadienne ni estimation d'impact sur Tesla n'a été trouvée dans la période."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Maison-Blanche — Fact Sheet: Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts, 31 déc. 2026",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "CBS News — Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "@DriveTeslaca — Trump raises tariffs on Canadian passenger vehicles to 35 %, 1er janv. 2027",
+          "url": "https://x.com/DriveTeslaca/status/2139057595587699189",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Canada",
+      "titre": "Affaires mondiales Canada avertit que certains véhicules de fabrication chinoise pourraient être refusés à la frontière américaine",
+      "chapo": "La Connected Vehicle Security Act, signée le 30 décembre, s'applique depuis le 1er janvier ; Ottawa conseille de vérifier auprès du poste frontalier visé.",
+      "texte": [
+        "Affaires mondiales Canada a mis à jour ses conseils aux voyageurs vers les États-Unis : depuis le 1er janvier 2027, certains véhicules principalement conçus ou fabriqués dans des pays visés par la Connected Vehicle Security Act pourraient être empêchés d'entrer aux États-Unis. Le gouvernement conseille de communiquer avec le bureau des douanes américain du poste frontalier prévu avant le départ. La loi, signée par Donald Trump le 30 décembre, interdit l'importation et la vente de certains véhicules liés à la Chine, à la Russie, à l'Iran et à la Corée du Nord, ainsi que de certains logiciels et matériels de véhicules connectés. Drive Tesla note que les Model 3 vendus au Canada sont importés de Shanghai, alors que les Model Y viennent de Berlin, et que 20 868 véhicules de fabrication chinoise ont été importés au Canada dans le cadre du quota de 49 000 de la première année. Global News rapporte que des responsables canadiens disent que la loi ne change pas l'entente de quota avec la Chine."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "Canada",
+        "États-Unis"
+      ],
+      "sources": [
+        {
+          "nom": "Drive Tesla — Canada warns drivers of possible US border restrictions on Chinese-built vehicles, 1er janv. 2027",
+          "url": "https://driveteslacanada.ca/news/chinese-vehicles-us-border-canada/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Global News — U.S. ban on Chinese vehicles won't impact Canada, officials say, 31 déc. 2026",
+          "url": "https://globalnews.ca/news/12211552/us-china-vehicle-ban/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Bourse et entreprise",
+      "titre": "TSLA termine 2026 à 389,99 $ US, en baisse de 13,3 % sur l'année",
+      "chapo": "Le titre a gagné 0,63 % le 31 décembre, dernière séance de l'année, mais signe sa première baisse annuelle depuis 2022.",
+      "texte": [
+        "TSLA a clôturé le jeudi 31 décembre 2026 à 389,99 $ US, en hausse de 2,45 $ ou 0,63 % par rapport aux 387,54 $ US du 30 décembre, selon StockAnalysis. La séance a ouvert à 387,48 $, avec un sommet de 393,19 $ et un creux de 383,60 $, et 24,2 millions de titres échangés. Les marchés sont fermés le 1er janvier ; c'est donc la dernière clôture. Selon Drive Tesla, l'action a perdu 13,3 % en 2026, sa première baisse annuelle depuis 2022 et la troisième depuis son entrée en Bourse en 2010, soit 59,73 $ US de moins que la clôture de 2025 à 449,72 $ US. Le S&P 500 a gagné 6,1 % sur l'année."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "StockAnalysis — historique TSLA, clôture du 31 déc. 2026",
+          "url": "https://stockanalysis.com/stocks/tsla/history/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Drive Tesla — Tesla ($TSLA) loses 13% in 2026, its first yearly drop since 2022, 31 déc. 2026",
+          "url": "https://driveteslacanada.ca/news/tesla-stock-2026-annual-decline/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Tesla dévoile Optimus Gen 3 dans une vidéo où deux robots jouent au soccer sans téléopération",
+      "chapo": "Tesla affirme que tout est autonome, à partir des caméras et du calcul embarqué ; d'autres robots transportent un sofa, garnissent des tablettes et travaillent près de Cybercab.",
+      "texte": [
+        "Le 31 décembre, Tesla a présenté Optimus Gen 3 sur X : « Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself. » Un match de soccer un contre un d'environ trois minutes, sans coupure, se termine 3 à 1. La vidéo montre aussi deux robots portant un sofa, des robots qui garnissent des tablettes et d'autres qui se déplacent autour de Cybercab, avant de rejoindre des stations d'accueil murales. Ashok Elluswamy a qualifié Optimus 3 de « huge step up » par rapport aux générations précédentes, avec beaucoup plus de degrés de liberté au torse et aux mains, et une conception pensée pour la production à grande échelle. Il dit qu'Optimus commencera par des tâches dangereuses en usine, en construction et dans les mines avant d'entrer dans les maisons. Le lendemain, il a répondu à ceux qui croyaient voir deux humains déguisés que c'était « the best praise »."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@Tesla — Optimus Gen 3, 31 déc. 2026",
+          "url": "https://x.com/Tesla/status/2138675713834365309",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Not a Tesla App — Tesla Unveils Optimus 3 Playing Soccer on Its Own, 31 déc. 2026",
+          "url": "https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "@aelluswamy — Optimus 3 is a huge step up, 31 déc. 2026",
+          "url": "https://x.com/aelluswamy/status/2138713381699715213",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "@DriveTeslaca — Tesla Targets Construction and Mining for Optimus Before Household Work, 1er janv. 2027",
+          "url": "https://x.com/DriveTeslaca/status/2139057607394660663",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@aelluswamy — réponse sur la vidéo de soccer, 1er janv. 2027",
+          "url": "https://x.com/aelluswamy/status/2138922253752602709",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Optimus et robotique",
+      "titre": "Musk détaille l'architecture d'Optimus : une action toutes les 55 ms environ, 110 ms de latence visuelle",
+      "chapo": "Le traitement est réparti en pipeline entre les deux puces AI4, avec l'essentiel de l'intelligence dans l'encodeur et un décodeur beaucoup plus petit.",
+      "texte": [
+        "Le 1er janvier, en réponse à Yann LeCun sur l'architecture d'Optimus Gen 3, Elon Musk a écrit qu'aucun grand modèle ne peut fonctionner avec une consommation et une latence assez faibles pour commander un robot en temps réel. Selon lui, le vrai défi est de compresser sémantiquement un grand volume de contexte vidéo et de le traiter environ toutes les 50 ms. Il décrit des blocs convolutifs pour la compression initiale, puis une série de petits transformateurs à très forte densité d'intelligence, l'essentiel de l'intelligence étant du côté de l'encodeur. Il a précisé qu'une action est prise environ toutes les 55 ms, mais que la latence du traitement visuel est d'environ 110 ms, parce que le traitement est en pipeline de la puce AI4 SoC A vers la SoC B. Musk a aussi dit qu'Optimus pourra probablement jouer au soccer au niveau élite d'ici environ un an."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@elonmusk — réponse à Yann LeCun sur l'architecture d'Optimus, 1er janv. 2027",
+          "url": "https://x.com/elonmusk/status/2139032942047318245",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@elonmusk — latence visuelle d'environ 110 ms, 1er janv. 2027",
+          "url": "https://x.com/elonmusk/status/2139085798461042874",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@TeslaNewswire — détails de l'architecture d'Optimus, 1er janv. 2027",
+          "url": "https://x.com/TeslaNewswire/status/2139101814746173545",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@elonmusk — Optimus au niveau élite d'ici environ un an, 31 déc. 2026",
+          "url": "https://x.com/elonmusk/status/2138763675439968460",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "section": "xAI et Grok",
+      "titre": "Grok 5 passe en bêta fermée le 31 décembre, avec un score de 60 à l'indice d'Artificial Analysis",
+      "chapo": "L'accès est réservé aux testeurs approuvés et aux abonnés Ultra ; xAI décrit un transformateur en boucle de 1 800 milliards de paramètres.",
+      "texte": [
+        "Musk a relayé le 31 décembre vers 17 h 31 HNE le message du compte @grok « Introducing Grok 5, now available in beta ». Selon LLMs Ranked, la bêta est fermée : elle est ouverte aux testeurs approuvés et aux abonnés Ultra, et l'API est limitée à certaines équipes d'entreprise. xAI décrit un transformateur en boucle de 1 800 milliards de paramètres entraîné sur 100 000 milliards de jetons, contre 2 100 milliards de paramètres pour Grok 4.7. Artificial Analysis lui attribue 60 à l'Intelligence Index v5.1.1, contre 34 pour Grok 4.7, et 119 jetons de sortie par seconde. Le prix catalogue est de 2 $ US par million de jetons en entrée et de 6 $ US en sortie, réduit de moitié pendant la bêta ; la fenêtre de contexte annoncée est de 576 000 jetons. Aucune date de disponibilité générale n'est donnée. Le 1er janvier, Musk a relayé un message d'un membre de l'équipe présentant Grok 5 comme le premier modèle sur une nouvelle pile en C++, entraîné en 11 jours sur 220 000 GPU."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "LLMs Ranked — Grok 5 closed beta scores 60, up from 34 for Grok 4.7, 1er janv. 2027",
+          "url": "https://llmsranked.com/news/grok-5-launch/",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@grok — Grok 5 en bêta depuis le 31 décembre, 1er janv. 2027",
+          "url": "https://x.com/grok/status/2139106181670928390",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@SawyerMerritt — demande d'accès à la bêta de Grok 5, 31 déc. 2026",
+          "url": "https://x.com/SawyerMerritt/status/2138740513515995246",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Tesla North — Grok 5 Just Launched. Musk Says a Model Twice the Size Is Already 35% Trained, 1er janv. 2027",
+          "url": "https://teslanorth.com/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "SpaceX clôt 2026 avec 136 missions Falcon et cinq vols Starship",
+      "chapo": "L'année comprend 133 Falcon 9 et trois Falcon Heavy, un premier étage lancé et récupéré 37 fois, et la première récupération complète d'un système orbital.",
+      "texte": [
+        "Le 31 décembre, SpaceX a félicité ses équipes pour 136 missions Falcon et cinq vols Starship en 2026, soit 133 Falcon 9 et trois Falcon Heavy. Selon SpaceX, un premier étage de Falcon 9 est devenu le premier à être lancé et récupéré 37 fois, et Dragon a transporté huit astronautes vers la Station spatiale internationale et effectué deux missions de ravitaillement pour la NASA. Drive Tesla rappelle que Starship a réalisé en 2026 sa première mission orbitale, ses premiers déploiements de satellites Starlink V3 et la première récupération du vaisseau, puis, lors du dernier vol de l'année, la récupération du Super Heavy et du vaisseau. Drive Tesla compte 141 lancements au total, contre 170 en 2025. SpaceX indique aussi que Starmind a reçu l'approbation de la FCC."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@SpaceX — 136 missions Falcon et cinq vols Starship en 2026, 31 déc. 2026",
+          "url": "https://x.com/SpaceX/status/2138757863585546620",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Drive Tesla — SpaceX Wraps Up 2026 With 136 Falcon Missions and Five Starship Flights, 31 déc. 2026",
+          "url": "https://driveteslacanada.ca/news/spacex-2026-launches/",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Tesla North — SpaceX Launched Fewer Rockets in 2026, but Starship Made History, 1er janv. 2027",
+          "url": "https://teslanorth.com/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starlink rappelle que les précommandes du Mini 2 excluent toujours le Canada",
+      "chapo": "Le 1er janvier, Starlink limite encore les précommandes aux clients Residential Max des États-Unis, du Royaume-Uni, de l'Europe, de l'Australie et de la Nouvelle-Zélande.",
+      "texte": [
+        "Le 1er janvier, Starlink a écrit que les précommandes du Mini 2 restent ouvertes aux clients Residential Max aux États-Unis, au Royaume-Uni, en Europe, en Australie et en Nouvelle-Zélande. Le Canada ne figure pas dans la liste. Aucune date ni aucun prix canadien pour le Mini 2 n'ont été annoncés."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "Canada",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@Starlink — Mini 2 preorders remain open, 1er janv. 2027",
+          "url": "https://x.com/Starlink/status/2139058945218273531",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Drive Tesla — Starlink opens Mini 2 preorders in the UK, Europe, Australia and New Zealand, 20 déc. 2026",
+          "url": "https://driveteslacanada.ca/news/starlink-mini-2-preorders-uk-europe-australia-new-zealand/",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "section": "SpaceX et Starlink",
+      "titre": "Starcloud obtient l'accord de la FCC pour jusqu'à 88 000 satellites de centres de données en orbite",
+      "chapo": "Le projet de centres de données d'IA en orbite prévoit des lancements sur les fusées de SpaceX.",
+      "texte": [
+        "Le 1er janvier, Drive Tesla a rapporté que Starcloud a reçu l'approbation de la FCC pour déployer jusqu'à 88 000 satellites de centres de données d'IA, et que l'entreprise prévoit de les lancer sur les fusées de SpaceX. Tesla North présente le projet comme un rival qui veut 88 000 satellites d'IA d'ici 2040."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "États-Unis",
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@DriveTeslaca — Starcloud receives FCC approval to deploy 88,000 AI data centre satellites, 1er janv. 2027",
+          "url": "https://x.com/DriveTeslaca/status/2139065105354781152",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Neuralink",
+      "titre": "Neuralink publie sa rétrospective interne de 2026",
+      "chapo": "La vidéo, d'abord interne, est rendue publique le 1er janvier ; Musk l'a relayée le même jour.",
+      "texte": [
+        "Le 1er janvier, Neuralink a publié sur X sa vidéo interne de bilan de l'année : « Sharing our internal year in review video with the rest of the world. It's been a fun one. » Un second message rappelle que les dispositifs Neuralink sont limités à un usage expérimental par la FDA et d'autres autorités, et que les témoignages viennent de participants volontaires à des essais cliniques. Elon Musk a relayé la vidéo le même jour. Aucun nouveau chiffre de participants n'accompagne la publication."
+      ],
+      "certitude": "annonce_officielle",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "@neuralink — bilan interne de 2026, 1er janv. 2027",
+          "url": "https://x.com/neuralink/status/2139063365633036634",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@neuralink — usage expérimental, 1er janv. 2027",
+          "url": "https://x.com/neuralink/status/2139063368371917282",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "@elonmusk — Neuralink, 1er janv. 2027",
+          "url": "https://x.com/elonmusk/status/2139084892512088446",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "section": "Concurrence",
+      "titre": "Waymo commence 2027 sans autorisation de taxi sans conducteur à Londres",
+      "chapo": "Waymo visait Londres avant la fin de 2026, mais ne peut toujours pas y rouler sans conducteur de sécurité.",
+      "texte": [
+        "Selon AVwhere, qui cite The Telegraph, Londres commence 2027 sans taxi sans conducteur approuvé. Waymo avait prévu d'ouvrir à Londres avant la fin de 2026, mais ne peut toujours pas y conduire sans conducteur de sécurité. Un permis gouvernemental serait attendu dans les semaines à venir, pour des essais seulement ; les courses payantes sans conducteur nécessitent aussi Transport for London, qui doit donner sa position au cours de la nouvelle année. Pour l'instant, les seuls robotaxis réservables à Londres sont 15 voitures Wayve sur Uber."
+      ],
+      "certitude": "fait_confirme",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "nom": "AVwhere — London starts 2027 with no driverless taxis approved, 1er janv. 2027",
+          "url": "https://avwhere.com/updates/",
+          "date": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "auCanada": {
+    "titre": "Au Canada",
+    "sousTitre": "Disponibilité, prix et décisions qui touchent le Canada et le Québec",
+    "items": [
+      {
+        "texte": "FSD v15.2.1 (2026.44.25.16) : déploiement Early Access aux États-Unis et au Canada. Au début du déploiement, 12,5 % des véhicules en attente étaient canadiens selon Teslascope (8 véhicules). Au 1er janvier, 1,70 % des installations dont le pays est connu sont hors États-Unis, sans ventilation canadienne publiée.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Superchargeurs : Windsor (Howard Avenue) a ouvert le 30 décembre et Kingston (rue Princess) le 31 décembre, 8 bornes allant jusqu'à 325 kW chacune. Tarifs relevés : 0,34 $ à 0,50 $/kWh à Windsor selon l'heure ; 0,40 $/kWh pour les Tesla et 0,55 $/kWh pour les autres marques à Kingston.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Norme fédérale sur la disponibilité des VÉ : le règlement final d'abrogation (DORS/2026-273) a été publié le 30 décembre ; l'abrogation est en vigueur depuis le 11 décembre. Ottawa vise plutôt des normes d'émissions neutres, avec 75 % de ventes de VÉ en 2035.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Droits de douane américains : les voitures particulières canadiennes passent de 25 % à 35 %, et les pièces essentielles canadiennes à 35 %, en vigueur dans la semaine suivant l'avis au Federal Register ; pour les produits conformes à l'ACEUM, seul le contenu non américain est visé.",
+        "certitude": "annonce_officielle"
+      },
+      {
+        "texte": "Frontière américaine : Affaires mondiales Canada avertit que certains véhicules de fabrication chinoise pourraient être refusés depuis le 1er janvier 2027. Les Model 3 vendus au Canada viennent de Shanghai, les Model Y de Berlin.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Québec : la contribution annuelle de 125 $ pour les VÉ et de 62,50 $ pour les hybrides rechargeables est en vigueur depuis le 1er janvier 2027, comme annoncé précédemment.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Abonnement FSD (Supervised) : aucun changement de prix canadien trouvé dans la période.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Transports Canada : aucune nouvelle décision sur la FSD trouvée dans la période.",
+        "certitude": "fait_confirme"
+      },
+      {
+        "texte": "Starlink Mini 2 : les précommandes restent fermées au Canada au 1er janvier.",
+        "certitude": "annonce_officielle"
+      }
+    ]
+  },
+  "versions": {
+    "titre": "Versions logicielles",
+    "sousTitre": "1er janv., ~16 h 15 HNE",
+    "lignes": [
+      {
+        "build": "2026.44.25.16",
+        "fsd": "v15.2.1",
+        "sortie": "30 déc.",
+        "teslafi": "6,5 %"
+      },
+      {
+        "build": "2026.44.25.15",
+        "fsd": "v15.2 (Am. du Nord)",
+        "sortie": "24 déc.",
+        "teslafi": "6,4 %"
+      },
+      {
+        "build": "2026.44.25.12",
+        "fsd": "v15.1.6 (Am. du Nord)",
+        "sortie": "23 déc.",
+        "teslafi": "3,5 %"
+      },
+      {
+        "build": "2026.44.25.4",
+        "fsd": "Branche des Fêtes",
+        "sortie": "24 déc.",
+        "teslafi": "45,6 %"
+      },
+      {
+        "build": "2026.44.25.2",
+        "fsd": "Branche des Fêtes",
+        "sortie": "20 déc.",
+        "teslafi": "11,1 %"
+      },
+      {
+        "build": "2026.45.100.1",
+        "fsd": "v14.3.13 (Europe)",
+        "sortie": "29 déc.",
+        "teslafi": "3,5 %"
+      }
+    ]
+  },
+  "titreCourt": "FSD v15.2.1 à 6,5 % de la flotte, Optimus Gen 3 dévoilé"
+}

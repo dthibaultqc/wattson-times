@@ -31,7 +31,7 @@ const expected = {
 const problems = [];
 if (data.numero !== expected.numero) problems.push("numero");
 if (data.date !== expected.date) problems.push("date");
-if (typeof data.dateLibelle !== "string" || !data.dateLibelle.includes("2026")) problems.push("dateLibelle");
+if (typeof data.dateLibelle !== "string" || !data.dateLibelle.includes(latest.date.slice(0, 4))) problems.push("dateLibelle");
 if (data.speciale !== expected.speciale) problems.push("speciale");
 if (data.manchette !== expected.manchette) problems.push("manchette");
 if (data.titreCourt !== expected.titreCourt) problems.push("titreCourt");
